@@ -3,7 +3,7 @@
 
     QEDMARKET_TOKEN=px_live_… python3 -I scripts/create_markets.py \
         --base https://staging.qedmarket.com --commit <full sha of this repository> --due 2027-12-31 \
-        [--verifier lean] [--write] [--wait 900] (THEOREM | MODULE | tag:TAG) …
+        [--verifier SLUG] [--write] [--wait 900] (THEOREM | MODULE | tag:TAG) …
 
 - Selects the entries whose theorem or module is named, or that have the tag (`tag:erdos problems`).
 - Without `--write` it only prints what it would send. With it, for each entry it posts `POST /api/v1/markets` with a
@@ -81,7 +81,7 @@ def main():
     ap.add_argument("--base", required=True, help="the site, e.g. https://staging.qedmarket.com")
     ap.add_argument("--commit", required=True, help="full commit of this repository to pin the challenges to")
     ap.add_argument("--due", required=True, help="due date, ISO 8601 (a date means its end in UTC)")
-    ap.add_argument("--verifier", default="lean", help="the verifier's id or slug (default: lean)")
+    ap.add_argument("--verifier", help="the verifier's id or slug (default: the site's official verifier that is ready)")
     ap.add_argument("--write", action="store_true", help="really create the markets")
     ap.add_argument("--wait", type=int, default=0, help="seconds to wait for each checked challenge to open")
     ap.add_argument("--limit", type=int, default=20, help="at most this many markets per run (default 20)")
@@ -106,11 +106,20 @@ def main():
     if a.write and not token:
         sys.exit("set QEDMARKET_TOKEN")
 
+    verifier = a.verifier
+    if not verifier:
+        _, res = call(base, token, "GET", "/verifiers")
+        official = [v for v in (res or {}).get("items", []) if v.get("official") and v.get("state") == "ready"]
+        if len(official) != 1:
+            sys.exit("can't tell the official verifier; pass --verifier")
+        verifier = official[0]["slug"]
+        print(f"verifier: {verifier} ({official[0]['name']})", file=sys.stderr)
+
     for e in entries:
         body = {"newChallenge": {"title": e["title"], "description": description(e),
                                  "locator": {"git": {"repoUrl": REPO_URL, "commit": a.commit},
                                              "params": {"module": e["module"], "theorem": e["theorem"]}}},
-                "verifier": a.verifier, "dueAt": due}
+                "verifier": verifier, "dueAt": due}
         if not a.write:
             print(json.dumps(body, indent=1, ensure_ascii=False))
             continue
