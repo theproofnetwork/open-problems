@@ -1,18 +1,23 @@
 #!/usr/bin/env python3
 """Copy formal-conjectures' open statements into this repository.
 
-    python3 -I scripts/import_formal_conjectures.py <formal-conjectures checkout> [--drop FILE ...]
+    python3 -I scripts/import_formal_conjectures.py <formal-conjectures checkout> \
+        [--support <open-problems-support checkout>] [--drop FILE ...]
 
 What it copies, from the checkout's current commit:
-- every file under `FormalConjectures/` with a `@[category research open …]` declaration, and every
+- here: every file under `FormalConjectures/` with a `@[category research open …]` declaration, and every
   statement file those import (their closure);
-- all of `FormalConjecturesUtil/` and `FormalConjecturesForMathlib/` and their root files.
+- into the support repository (theproofnetwork/open-problems-support, by default a checkout next to this one): all
+  of `FormalConjecturesUtil/` and `FormalConjecturesForMathlib/` and their root files. It is a package of its own so
+  that the verifier compiles it once into a shared archive, not again for every challenge. After changing it, commit
+  and push it there, and point `rev` in this repository's lakefile.toml (and lake-manifest.json) at that commit.
 
 Module names are made plain dotted identifiers, as the official verifier and the platform take them
 (`[A-Za-z_][A-Za-z0-9_]*` per segment): `ErdosProblems/61.lean` becomes `ErdosProblems/Erdos61.lean`,
 `Arxiv/2610.08796/` becomes `Arxiv/arXiv_2610_08796/`. Imports are rewritten to match; nothing else in a file
-changes, except for the patches in `patches/formal-conjectures/`, applied in order, which port the library to this
-repository's Mathlib. `upstream.json` records the commit and, per copied file, its upstream path.
+changes, except for the patches (`patches/formal-conjectures/` here, `patches/` in the support repository), applied
+in order, which port the files to this Mathlib. Each repository's `upstream.json` records the commit and, per copied
+file, its upstream path.
 
 `--drop` leaves out a statement file (its upstream path) and every statement file that imports it, for files
 that don't compile on this repository's Mathlib. Existing copies are replaced: the folders are deleted first.
@@ -80,6 +85,11 @@ def main(argv):
     drop = set()
     if "--drop" in argv:
         drop = {Path(p) for p in argv[argv.index("--drop") + 1:]}
+        argv = argv[:argv.index("--drop")]
+    support = (Path(argv[argv.index("--support") + 1]) if "--support" in argv
+               else ROOT.parent / "open-problems-support").resolve()
+    if not (support / "lakefile.toml").exists():
+        sys.exit(f"no support repository at {support}; pass --support")
     commit = subprocess.run(["git", "-C", str(src), "rev-parse", "HEAD"], check=True,
                             capture_output=True, text=True).stdout.strip()
     files = {}  # module segments → upstream path, relative
@@ -112,9 +122,13 @@ def main(argv):
     new = {m: tuple(plain(list(m))) for m in files}
     if len(set(new.values())) != len(new):
         sys.exit("two modules got the same name")
+    def home(m):
+        return ROOT if m[0] == "FormalConjectures" else support
+
     for lib in LIBS:
-        shutil.rmtree(ROOT / lib, ignore_errors=True)
-        (ROOT / f"{lib}.lean").unlink(missing_ok=True)
+        for base in (ROOT, support):
+            shutil.rmtree(base / lib, ignore_errors=True)
+            (base / f"{lib}.lean").unlink(missing_ok=True)
 
     def rewrite(line):
         m = IMPORT.match(line)
@@ -125,19 +139,25 @@ def main(argv):
             return line
         return m.group(1) + ".".join(new[segs]) + m.group(3)
 
-    record = {}
+    record, lib_record = {}, {}
     for m in sorted(keep):
         if any(i in dropped for i in imports(text[m])):
             continue  # a library file importing a dropped statement: never happens upstream
-        out = ROOT / Path(*new[m]).with_suffix(".lean")
+        out = home(m) / Path(*new[m]).with_suffix(".lean")
         out.parent.mkdir(parents=True, exist_ok=True)
         body = "\n".join(rewrite(line) for line in text[m].split("\n"))
         out.write_text(body)
-        record[".".join(new[m])] = str(files[m])
-    # The fixes that port the files to this repository's Mathlib, made by hand: `git diff > patches/…` after a fix.
-    for patch in sorted((ROOT / "patches/formal-conjectures").glob("*.patch")):
-        subprocess.run(["git", "apply", "--whitespace=nowarn", str(patch)], cwd=ROOT, check=True)
-        print(f"applied {patch.name}")
+        (record if home(m) == ROOT else lib_record)[".".join(new[m])] = str(files[m])
+    # The fixes that port the files to this Mathlib, made by hand: `git diff > patches/…` after a fix.
+    for base, folder in ((support, support / "patches"), (ROOT, ROOT / "patches/formal-conjectures")):
+        for patch in sorted(folder.glob("*.patch")):
+            subprocess.run(["git", "apply", "--whitespace=nowarn", str(patch)], cwd=base, check=True)
+            print(f"applied {patch.relative_to(base)} in {base.name}")
+    (support / "upstream.json").write_text(json.dumps({
+        "repository": "https://github.com/google-deepmind/formal-conjectures",
+        "commit": commit,
+        "modules": lib_record,
+    }, indent=1, ensure_ascii=False) + "\n")
     (ROOT / "upstream.json").write_text(json.dumps({
         "repository": "https://github.com/google-deepmind/formal-conjectures",
         "commit": commit,

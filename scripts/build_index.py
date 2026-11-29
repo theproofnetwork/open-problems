@@ -35,7 +35,7 @@ SOURCE_TAG = {"ErdosProblems": "erdos problems", "OEIS": "oeis", "Wikipedia": "w
 
 def ams_names():
     """AMS class number → its name, from the constructors' docstrings."""
-    text = (ROOT / "FormalConjecturesUtil/Attributes/AMS.lean").read_text()
+    text = (ROOT / ".lake/packages/open_problems_support/FormalConjecturesUtil/Attributes/AMS.lean").read_text()
     return {int(n): d.strip() for d, n in re.findall(r"/--\s*(.*?)\s*-/\s*\|\s*«(\d+)»", text, re.S)}
 
 

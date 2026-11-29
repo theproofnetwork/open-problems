@@ -15,6 +15,18 @@
    "configFile": "lakefile.lean"
   },
   {
+   "url": "https://github.com/theproofnetwork/open-problems-support",
+   "type": "git",
+   "subDir": null,
+   "scope": "",
+   "rev": "a19a4133bcecbada21abc64a45e30c4fab30dc3d",
+   "name": "open_problems_support",
+   "manifestFile": "lake-manifest.json",
+   "inputRev": "a19a4133bcecbada21abc64a45e30c4fab30dc3d",
+   "inherited": false,
+   "configFile": "lakefile.toml"
+  },
+  {
    "url": "https://github.com/leanprover-community/plausible",
    "type": "git",
    "subDir": null,

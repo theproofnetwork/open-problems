@@ -1,12 +1,19 @@
 name = "open_problems"
 keywords = ["math"]
-defaultTargets = ["FormalConjecturesForMathlib", "FormalConjecturesUtil", "FormalConjectures", "Prove2Me"]
+defaultTargets = ["FormalConjectures", "Prove2Me"]
 
 # The official Lean verifier's Lean (v4.34.0-rc2) and Mathlib. Change both only together with a verifier release.
 [[require]]
 name = "mathlib"
 git = "https://github.com/leanprover-community/mathlib4"
 rev = "85e3a25e006c35636f0e53b0e9296caca2685bc0"
+
+# FormalConjecturesUtil and FormalConjecturesForMathlib, ported to this Mathlib. Written by
+# scripts/import_formal_conjectures.py; move `rev` (and lake-manifest.json) after pushing a change there.
+[[require]]
+name = "open_problems_support"
+git = "https://github.com/theproofnetwork/open-problems-support"
+rev = "a19a4133bcecbada21abc64a45e30c4fab30dc3d"
 
 [leanOptions]
 pp.unicode.fun = true
@@ -17,14 +24,8 @@ weak.linter.style.namespace = true
 weak.linter.style.stubs = true
 weak.linter.style.openClassical = true
 
-# Copied from google-deepmind/formal-conjectures (see upstream.json).
-[[lean_lib]]
-name = "FormalConjecturesForMathlib"
-
-[[lean_lib]]
-name = "FormalConjecturesUtil"
-globs = ["FormalConjecturesUtil.*"]
-
+# Copied from google-deepmind/formal-conjectures (see upstream.json). Its support library is a package of its own,
+# compiled once into a shared archive by the verifier instead of for every challenge.
 [[lean_lib]]
 name = "FormalConjectures"
 globs = ["FormalConjectures.+"]

@@ -9,7 +9,7 @@ name. A market on it asks whether anyone submits a proof of exactly that stateme
 | Folder | From | Licence of the statements |
 |---|---|---|
 | `FormalConjectures/` | [google-deepmind/formal-conjectures](https://github.com/google-deepmind/formal-conjectures), at the commit in [`upstream.json`](upstream.json) | CC-BY 4.0; CC BY-SA 4.0 for material from Wikipedia, MathOverflow and the OEIS; for arXiv, the paper's licence |
-| `FormalConjecturesUtil/`, `FormalConjecturesForMathlib/` | the same repository's support library | Apache-2.0 |
+| [open-problems-support](https://github.com/theproofnetwork/open-problems-support) (a dependency) | the same repository's support library, `FormalConjecturesUtil` and `FormalConjecturesForMathlib` | Apache-2.0 |
 | `Prove2Me/` | the main theorems of [Prove2Me](https://prove2.me)'s open-problem missions, with the definitions they import, see [`Prove2Me/upstream.json`](Prove2Me/upstream.json) | Apache-2.0, as Prove2Me's terms grant it ("to the extent you own them"); some files carry their own notice |
 | `scripts/` | ours | Apache-2.0 |
 
@@ -20,6 +20,10 @@ The licence texts are in [`LICENSES/`](LICENSES/). Each index entry names its li
 One Lake package on **Lean v4.34.0-rc2** and **Mathlib `85e3a25`**, the official verifier's. Mathlib fixes its
 toolchain, so a challenge built for any other Lean is refused by the verifier. Both pins change only with a new
 verifier release.
+
+formal-conjectures' support library is the package
+[open-problems-support](https://github.com/theproofnetwork/open-problems-support), required at a pinned commit: the
+verifier then compiles it once into a shared archive, as it does Mathlib, and a challenge compiles only its own files.
 
 formal-conjectures follows Mathlib's monthly releases, so its files are ported. The importer only renames modules and
 rewrites imports: `ErdosProblems/61.lean` becomes `ErdosProblems/Erdos61.lean`, because the verifier and the platform
@@ -69,7 +73,9 @@ so keep those unchanged. Other `sorry`s in the copied file don't matter as long 
 
 ## Updating
 
-    python3 -I scripts/import_formal_conjectures.py <formal-conjectures checkout> [--drop <upstream path> …]
+    python3 -I scripts/import_formal_conjectures.py <formal-conjectures checkout> \
+        [--support <open-problems-support checkout>] [--drop <upstream path> …]
+    # if open-problems-support changed: commit and push it, then move its `rev` in lakefile.toml and lake-manifest.json
     python3 -I scripts/import_prove2me.py            # needs a Prove2Me API key in ~/.config/proofexchange/prove2me/token
     lake build
     python3 -I scripts/build_index.py
