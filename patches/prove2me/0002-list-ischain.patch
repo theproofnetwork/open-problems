@@ -1,0 +1,13 @@
+diff --git a/Prove2Me/Definitions/Def_opg434_weak_pentagon.lean b/Prove2Me/Definitions/Def_opg434_weak_pentagon.lean
+index 9c4d71f..be46732 100644
+--- a/Prove2Me/Definitions/Def_opg434_weak_pentagon.lean
++++ b/Prove2Me/Definitions/Def_opg434_weak_pentagon.lean
+@@ -40,7 +40,7 @@ def HasWeakPentagonColoring {V : Type u} (G : SimpleGraph V) : Prop :=
+ def IsCycleList {V : Type u} (G : SimpleGraph V) (vs : List V) : Prop :=
+   ∃ x y : V, ∃ middle : List V,
+     vs = x :: (middle ++ [y]) ∧ 3 ≤ vs.length ∧
+-    vs.Nodup ∧ vs.Chain' G.Adj ∧ G.Adj y x
++    vs.Nodup ∧ vs.IsChain G.Adj ∧ G.Adj y x  -- ported: `List.Chain'` is `List.IsChain` now
+ 
+ /-- Two vertices occur consecutively in the cyclic order of `vs`. -/
+ def ConsecutiveInCycle {V : Type u} (vs : List V) (x y : V) : Prop :=

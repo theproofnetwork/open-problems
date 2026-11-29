@@ -1,0 +1,2548 @@
+[
+ {
+  "module": "FormalConjectures.Arxiv.arXiv_0805_3777.TensorRank",
+  "theorem": "Arxiv.0805.3777.isGenericRank_of_le_critical",
+  "reasons": [
+   "theorem name not supported"
+  ]
+ },
+ {
+  "module": "FormalConjectures.Arxiv.arXiv_0805_3777.TensorRank",
+  "theorem": "Arxiv.0805.3777.isMaxRank_cube",
+  "reasons": [
+   "theorem name not supported",
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.Arxiv.arXiv_0912_2382.CurlingNumberConjecture",
+  "theorem": "Arxiv.0912.2382.curling_number_conjecture",
+  "reasons": [
+   "theorem name not supported"
+  ]
+ },
+ {
+  "module": "FormalConjectures.Arxiv.arXiv_1207_5099.SubprimeFibonacci",
+  "theorem": "Arxiv.1207.5099.conjecture",
+  "reasons": [
+   "theorem name not supported"
+  ]
+ },
+ {
+  "module": "FormalConjectures.Arxiv.arXiv_1601_03081.UniqueCrystalComponents",
+  "theorem": "Arxiv.1601.03081.crystals_components_unique",
+  "reasons": [
+   "theorem name not supported"
+  ]
+ },
+ {
+  "module": "FormalConjectures.Arxiv.arXiv_1609_08688.sIncreasingrTuples",
+  "theorem": "Arxiv.1609.08688.maximalLength_le_strong",
+  "reasons": [
+   "theorem name not supported"
+  ]
+ },
+ {
+  "module": "FormalConjectures.Arxiv.arXiv_1701_08900.SecondMoment",
+  "theorem": "Arxiv.1701.08900.second_moment",
+  "reasons": [
+   "theorem name not supported"
+  ]
+ },
+ {
+  "module": "FormalConjectures.Arxiv.arXiv_1701_08900.SecondMoment",
+  "theorem": "Arxiv.1701.08900.second_moment_one_extra_worker",
+  "reasons": [
+   "theorem name not supported"
+  ]
+ },
+ {
+  "module": "FormalConjectures.Arxiv.arXiv_2106_03214.StabilizerRank",
+  "theorem": "Arxiv.2106.03214.StabilizerRank.superpolynomial_stabilizer_rank",
+  "reasons": [
+   "theorem name not supported"
+  ]
+ },
+ {
+  "module": "FormalConjectures.Arxiv.arXiv_2107_12475.CollatzLike",
+  "theorem": "Arxiv.2107.12475.CollatzLike",
+  "reasons": [
+   "theorem name not supported"
+  ]
+ },
+ {
+  "module": "FormalConjectures.Arxiv.arXiv_2110_04263.MultiplicativePersistence",
+  "theorem": "Arxiv.2110.04263.multiplicative_persistence_conjecture",
+  "reasons": [
+   "theorem name not supported"
+  ]
+ },
+ {
+  "module": "FormalConjectures.Arxiv.arXiv_2211_10788.LucasFibonacciSumPrimes",
+  "theorem": "Arxiv.2211.10788.infinitely_many_lucas_fibonacci_sum_primes",
+  "reasons": [
+   "theorem name not supported"
+  ]
+ },
+ {
+  "module": "FormalConjectures.Arxiv.arXiv_2406_10319.StableMatchingHyperbola",
+  "theorem": "Arxiv.2406.10319.pittel_hyperbola_threshold",
+  "reasons": [
+   "theorem name not supported"
+  ]
+ },
+ {
+  "module": "FormalConjectures.Arxiv.arXiv_2501_03234.ArithmeticSumS",
+  "theorem": "Arxiv.2501.03234.conjecture_1_1",
+  "reasons": [
+   "theorem name not supported"
+  ]
+ },
+ {
+  "module": "FormalConjectures.Arxiv.arXiv_2501_03234.ArithmeticSumS",
+  "theorem": "Arxiv.2501.03234.conjecture_4_1",
+  "reasons": [
+   "theorem name not supported"
+  ]
+ },
+ {
+  "module": "FormalConjectures.Arxiv.arXiv_2501_03234.ArithmeticSumS",
+  "theorem": "Arxiv.2501.03234.conjecture_4_2",
+  "reasons": [
+   "theorem name not supported"
+  ]
+ },
+ {
+  "module": "FormalConjectures.Arxiv.arXiv_2501_03234.ArithmeticSumS",
+  "theorem": "Arxiv.2501.03234.conjecture_4_3",
+  "reasons": [
+   "theorem name not supported"
+  ]
+ },
+ {
+  "module": "FormalConjectures.Arxiv.arXiv_2501_03234.ArithmeticSumS",
+  "theorem": "Arxiv.2501.03234.conjecture_4_4",
+  "reasons": [
+   "theorem name not supported"
+  ]
+ },
+ {
+  "module": "FormalConjectures.Arxiv.arXiv_2507_17780.arXiv_3",
+  "theorem": "Arxiv.2507.17780.tx_graffiti_conjecture_3",
+  "reasons": [
+   "theorem name not supported"
+  ]
+ },
+ {
+  "module": "FormalConjectures.Arxiv.arXiv_2602_02349.IntegralBoxUniqueness",
+  "theorem": "Arxiv.2602.02349.minimum_surface_box_unique",
+  "reasons": [
+   "theorem name not supported"
+  ]
+ },
+ {
+  "module": "FormalConjectures.Arxiv.arXiv_2605_02731.DeanCycles",
+  "theorem": "Arxiv.2605.02731.dean_conjecture",
+  "reasons": [
+   "theorem name not supported"
+  ]
+ },
+ {
+  "module": "FormalConjectures.Arxiv.arXiv_2605_02731.DeanCycles",
+  "theorem": "Arxiv.2605.02731.dean_conjecture.variants.five",
+  "reasons": [
+   "theorem name not supported"
+  ]
+ },
+ {
+  "module": "FormalConjectures.Arxiv.arXiv_2606_03696.BondyLongestCycles",
+  "theorem": "Arxiv.2606.03696.bondy_conjecture",
+  "reasons": [
+   "theorem name not supported"
+  ]
+ },
+ {
+  "module": "FormalConjectures.Arxiv.arXiv_2607_05739.TanArctanSum",
+  "theorem": "Arxiv.2607.05739.tan_arctan_sum_not_integer",
+  "reasons": [
+   "theorem name not supported"
+  ]
+ },
+ {
+  "module": "FormalConjectures.Arxiv.arXiv_2607_06396.AlonTarsi",
+  "theorem": "Arxiv.2607.06396.alon_tarsi_short_cycle_cover",
+  "reasons": [
+   "theorem name not supported"
+  ]
+ },
+ {
+  "module": "FormalConjectures.Arxiv.arXiv_2607_08366.MinModulus",
+  "theorem": "Arxiv.2607.08366.min_modulus",
+  "reasons": [
+   "theorem name not supported"
+  ]
+ },
+ {
+  "module": "FormalConjectures.Arxiv.arXiv_2607_08630.BalisterGyoriSchelp",
+  "theorem": "Arxiv.2607.08630.balister_gyori_schelp_conjecture",
+  "reasons": [
+   "theorem name not supported"
+  ]
+ },
+ {
+  "module": "FormalConjectures.Arxiv.arXiv_2607_27197.MaxwellConjecture",
+  "theorem": "Arxiv.2607.27197.maxwell_conjecture.variants.three_charges",
+  "reasons": [
+   "theorem name not supported"
+  ]
+ },
+ {
+  "module": "FormalConjectures.Arxiv.arXiv_2607_27197.MaxwellConjecture",
+  "theorem": "Arxiv.2607.27197.maxwell_conjecture.variants.polynomial_bound",
+  "reasons": [
+   "theorem name not supported"
+  ]
+ },
+ {
+  "module": "FormalConjectures.Arxiv.arXiv_2610_08796.BayesianSecurityGames",
+  "theorem": "Arxiv.2610.08796.exists_isPolyTime_bayesNash",
+  "reasons": [
+   "theorem name not supported"
+  ]
+ },
+ {
+  "module": "FormalConjectures.Arxiv.math_0110202.BanachMazurRotation",
+  "theorem": "Arxiv.math.0110202.banach_mazur_rotation_problem",
+  "reasons": [
+   "theorem name not supported"
+  ]
+ },
+ {
+  "module": "FormalConjectures.Arxiv.math_0608009.DixmierConjecture",
+  "theorem": "Arxiv.math.0608009.dixmier_conjecture.variants.dimension_one",
+  "reasons": [
+   "theorem name not supported"
+  ]
+ },
+ {
+  "module": "FormalConjectures.Arxiv.math_0608009.DixmierConjecture",
+  "theorem": "Arxiv.math.0608009.dixmier_conjecture.variants.dimension_two",
+  "reasons": [
+   "theorem name not supported"
+  ]
+ },
+ {
+  "module": "FormalConjectures.Arxiv.math_0608009.PoissonConjecture",
+  "theorem": "Arxiv.math.0608009.poisson_conjecture.variants.dimension_one",
+  "reasons": [
+   "theorem name not supported"
+  ]
+ },
+ {
+  "module": "FormalConjectures.Arxiv.math_0703548.FarrellJonesConsequences",
+  "theorem": "Arxiv.math.0703548.projective_module_isStablyFree",
+  "reasons": [
+   "theorem name not supported"
+  ]
+ },
+ {
+  "module": "FormalConjectures.Arxiv.math_0703548.FarrellJonesConsequences",
+  "theorem": "Arxiv.math.0703548.bass_conjecture_integral_domain",
+  "reasons": [
+   "theorem name not supported"
+  ]
+ },
+ {
+  "module": "FormalConjectures.Books.UniformDistributionOfSequences.Equidistribution",
+  "theorem": "Equidistribution.isAccumulationPoint_three_halves_pow",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos1013",
+  "theorem": "Erdos1013.erdos_1013.parts.i",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos1017",
+  "theorem": "Erdos1017.erdos_1017.lower_bound",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos1017",
+  "theorem": "Erdos1017.erdos_1017.upper_bound",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos1038",
+  "theorem": "Erdos1038.erdos_1038.parts.i",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos1055",
+  "theorem": "Erdos1055.erdos_1055.variants.erdos_limit",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos1055",
+  "theorem": "Erdos1055.erdos_1055.variants.selfridge_limit",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos1063",
+  "theorem": "Erdos1063.erdos_1063.better_upper",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos1066",
+  "theorem": "Erdos1066.erdos_1066",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos1070",
+  "theorem": "Erdos1070.erdos_1070.parts.i",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos1074",
+  "theorem": "Erdos1074.erdos_1074.parts.ii",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos1074",
+  "theorem": "Erdos1074.erdos_1074.parts.iv",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos1086",
+  "theorem": "Erdos1086.erdos_1086",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos1100",
+  "theorem": "Erdos1100.erdos_1100.parts.iii",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos1157",
+  "theorem": "Erdos1157.erdos_1157",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos1162",
+  "theorem": "Erdos1162.erdos_1162",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos1182",
+  "theorem": "Erdos1182.erdos_1182.parts.i",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos1183",
+  "theorem": "Erdos1183.erdos_1183.parts.i",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos1183",
+  "theorem": "Erdos1183.erdos_1183.parts.ii",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos1186",
+  "theorem": "Erdos1186.erdos_1186",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos1189",
+  "theorem": "Erdos1189.erdos_1189.parts.i",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos1189",
+  "theorem": "Erdos1189.erdos_1189.parts.ii",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos1189",
+  "theorem": "Erdos1189.erdos_1189.parts.iii",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos1194",
+  "theorem": "Erdos1194.erdos_1194",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos1204",
+  "theorem": "Erdos1204.erdos_1204.parts.ii",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos142",
+  "theorem": "Erdos142.erdos_142",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos142",
+  "theorem": "Erdos142.erdos_142.variants.isTheta",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos142",
+  "theorem": "Erdos142.erdos_142.variants.three",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos148",
+  "theorem": "Erdos148.erdos_148",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos153",
+  "theorem": "Erdos153.erdos_153",
+  "reasons": [
+   "rests on private declarations _private.FormalConjectures.ErdosProblems.Erdos153.0.Erdos153.f._proof_1"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos160",
+  "theorem": "Erdos160.erdos_160.better_upper",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos160",
+  "theorem": "Erdos160.erdos_160.better_lower",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos161",
+  "theorem": "Erdos161.erdos_161.parts.i",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos165",
+  "theorem": "Erdos165.erdos_165",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos168",
+  "theorem": "Erdos168.erdos_168.parts.i",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos170",
+  "theorem": "Erdos170.erdos170",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "rests on private declarations _private.FormalConjectures.ErdosProblems.Erdos170.0.Erdos170.trivial_ruler_is_perfect._simp_1_2, _private.FormalConjectures.ErdosProblems.Erdos170.0.Erdos170.trivial_ruler_is_perfect._simp_1_3, _private.FormalConjectures.ErdosProblems.Erdos170.0.Erdos170.trivial_ruler_is_perfect._simp_1_4",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos174",
+  "theorem": "Erdos174.erdos_174",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos188",
+  "theorem": "Erdos188.erdos_188",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos195",
+  "theorem": "Erdos195.erdos_195",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos217",
+  "theorem": "Erdos217.erdos_217",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos272",
+  "theorem": "Erdos272.erdos_272",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos282",
+  "theorem": "Erdos282.erdos_282.variants.general",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos287",
+  "theorem": "Erdos287.erdos_287",
+  "reasons": [
+   "rests on private declarations _private.FormalConjectures.ErdosProblems.Erdos287.0.Erdos287.max_gap._proof_3, _private.FormalConjectures.ErdosProblems.Erdos287.0.Erdos287.erdos_287._proof_1, _private.FormalConjectures.ErdosProblems.Erdos287.0.Erdos287.max_gap._proof_1"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos302",
+  "theorem": "Erdos302.erdos_302.parts.i",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos319",
+  "theorem": "Erdos319.erdos_319",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos321",
+  "theorem": "Erdos321.erdos_321",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos321",
+  "theorem": "Erdos321.erdos_321.variants.isTheta",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos321",
+  "theorem": "Erdos321.erdos_321.variants.isBigO",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos321",
+  "theorem": "Erdos321.erdos_321.variants.isLittleO",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos329",
+  "theorem": "Erdos329.erdos_329",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos33",
+  "theorem": "Erdos33.erdos_33",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos332",
+  "theorem": "Erdos332.erdos_332",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos338",
+  "theorem": "Erdos338.erdos_338",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos338",
+  "theorem": "Erdos338.erdos_338.variants.eq_order",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos340",
+  "theorem": "Erdos340.erdos_340.variants.isTheta",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos349",
+  "theorem": "Erdos349.erdos_349",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos357",
+  "theorem": "Erdos357.erdos_357.parts.ii.bigO_version",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos357",
+  "theorem": "Erdos357.erdos_357.parts.ii.bigO_version_symm",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos357",
+  "theorem": "Erdos357.erdos_357.parts.ii.bigTheta_version",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos357",
+  "theorem": "Erdos357.erdos_357.parts.ii.littleO_version",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos357",
+  "theorem": "Erdos357.erdos_357.parts.ii.littleO_version_symm",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos357",
+  "theorem": "Erdos357.erdos_357.variants.monotone.parts.ii.bigO_version",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos357",
+  "theorem": "Erdos357.erdos_357.variants.monotone.parts.ii.bigO_version_symm",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos357",
+  "theorem": "Erdos357.erdos_357.variants.monotone.parts.ii.bigTheta_version",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos357",
+  "theorem": "Erdos357.erdos_357.variants.monotone.parts.ii.littleO_version",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos357",
+  "theorem": "Erdos357.erdos_357.variants.monotone.parts.ii.littleO_version_symm",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos36",
+  "theorem": "Erdos36.erdos_36.variants.lower",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos36",
+  "theorem": "Erdos36.erdos_36.variants.upper",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos36",
+  "theorem": "Erdos36.erdos_36",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos361",
+  "theorem": "Erdos361.erdos_361",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos388",
+  "theorem": "Erdos388.erdos_388.variants.classification",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos40",
+  "theorem": "Erdos40.erdos_40",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos409",
+  "theorem": "Erdos409.erdos_409.parts.i",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos409",
+  "theorem": "Erdos409.erdos_409.parts.i.isTheta",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos409",
+  "theorem": "Erdos409.erdos_409.parts.i.isBigO",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos409",
+  "theorem": "Erdos409.erdos_409.parts.i.isLittleO",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos409",
+  "theorem": "Erdos409.erdos_409.parts.iii",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos409",
+  "theorem": "Erdos409.erdos_409.variants.sigma",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos409",
+  "theorem": "Erdos409.erdos_409.variants.sigma_isTheta",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos409",
+  "theorem": "Erdos409.erdos_409.variants.sigma_isBigO",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos409",
+  "theorem": "Erdos409.erdos_409.variants.sigma_isLittleO",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos416",
+  "theorem": "Erdos416.erdos_416.parts.ii",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos422",
+  "theorem": "Erdos422.erdos_422.variants.growth_rate",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos450",
+  "theorem": "Erdos450.erdos_450",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos452",
+  "theorem": "Erdos452.erdos_452",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos500",
+  "theorem": "Erdos500.erdos_500",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos500",
+  "theorem": "Erdos500.erdos_500.variants.asymptotic",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos503",
+  "theorem": "Erdos503.erdos_503",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos506",
+  "theorem": "Erdos506.erdos_506",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos506",
+  "theorem": "Erdos506.erdos_506.variants.small_n",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos507",
+  "theorem": "Erdos507.erdos_507.equivalent",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos507",
+  "theorem": "Erdos507.erdos_507.lower",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos507",
+  "theorem": "Erdos507.erdos_507.upper",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos508",
+  "theorem": "Erdos508.HadwigerNelsonProblem",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos513",
+  "theorem": "Erdos513.erdos_513",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos538",
+  "theorem": "Erdos538.erdos_538",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos539",
+  "theorem": "Erdos539.erdos_539",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos545",
+  "theorem": "Erdos545.erdos_545",
+  "reasons": [
+   "rests on private declarations _private.FormalConjectures.ErdosProblems.Erdos545.0.Erdos545.knPlusTEdges._simp_3"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos552",
+  "theorem": "Erdos552.erdos_552.parts.i",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos555",
+  "theorem": "Erdos555.erdos_555",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos560",
+  "theorem": "Erdos560.erdos_560",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos569",
+  "theorem": "Erdos569.erdos_569",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos592",
+  "theorem": "Erdos592.erdos_592",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos593",
+  "theorem": "Erdos593.erdos_593",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos596",
+  "theorem": "Erdos596.erdos_596",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos601",
+  "theorem": "Erdos601.erdos_601",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos609",
+  "theorem": "Erdos609.erdos_609",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos611",
+  "theorem": "Erdos611.erdos_611.parts.ii",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos614",
+  "theorem": "Erdos614.erdos_614",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos616",
+  "theorem": "Erdos616.erdos_616",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos629",
+  "theorem": "Erdos629.erdos_629",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos643",
+  "theorem": "Erdos643.erdos_643.parts.i",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos669",
+  "theorem": "Erdos669.erdos_669.parts.i",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos669",
+  "theorem": "Erdos669.erdos_669.parts.ii",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos687",
+  "theorem": "Erdos687.erdos_687.parts.i",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos688",
+  "theorem": "Erdos688.erdos_688.parts.i",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos691",
+  "theorem": "Erdos691.erdos_691",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos692",
+  "theorem": "Erdos692.erdos_692.parts.ii",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos700",
+  "theorem": "Erdos700.erdos_700.parts.i",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos700",
+  "theorem": "Erdos700.erdos_700.variants.prime_power_divisor",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos709",
+  "theorem": "Erdos709.erdos_709",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos710",
+  "theorem": "Erdos710.erdos_710",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos712",
+  "theorem": "Erdos712.erdos_712",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos725",
+  "theorem": "Erdos725.erdos_725",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos731",
+  "theorem": "Erdos731.erdos_731",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos732",
+  "theorem": "Erdos732.erdos_732.parts.i",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos757",
+  "theorem": "Erdos757.erdos_757",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos766",
+  "theorem": "Erdos766.erdos_766.parts.i",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos766",
+  "theorem": "Erdos766.erdos_766.variants.minExtremalNumber_estimate",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos77",
+  "theorem": "Erdos77.erdos_77",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos787",
+  "theorem": "Erdos787.erdos_787",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos789",
+  "theorem": "Erdos789.erdos_789",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos790",
+  "theorem": "Erdos790.erdos_790.parts.i",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos792",
+  "theorem": "Erdos792.erdos_792",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos805",
+  "theorem": "Erdos805.erdos_805.parts.i",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos819",
+  "theorem": "Erdos819.erdos_819",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos827",
+  "theorem": "Erdos827.erdos_827",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos831",
+  "theorem": "Erdos831.erdos_831",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos837",
+  "theorem": "Erdos837.erdos_837",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos838",
+  "theorem": "Erdos838.erdos_838.parts.i",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos840",
+  "theorem": "Erdos840.erdos_840",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos854",
+  "theorem": "Erdos854.erdos_854.parts.i",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos856",
+  "theorem": "Erdos856.erdos_856",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos857",
+  "theorem": "Erdos857.erdos_857",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos860",
+  "theorem": "Erdos860.erdos_860",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos875",
+  "theorem": "Erdos875.erdos_875",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos876",
+  "theorem": "Erdos876.erdos_876.parts.ii",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos878",
+  "theorem": "Erdos878.erdos_878.parts.iv",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos878",
+  "theorem": "Erdos878.erdos_878.parts.v",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos887",
+  "theorem": "Erdos887.erdos_887.parts.i",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos901",
+  "theorem": "Erdos901.erdos_901",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos902",
+  "theorem": "Erdos902.erdos_902",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos929",
+  "theorem": "Erdos929.erdos_929.parts.i",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos934",
+  "theorem": "Erdos934.erdos_934",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos959",
+  "theorem": "Erdos959.erdos_959",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos961",
+  "theorem": "Erdos961.erdos_961",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos963",
+  "theorem": "Erdos963.erdos_963.parts.i",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos969",
+  "theorem": "Erdos969.erdos_969",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos976",
+  "theorem": "Erdos976.erdos_976",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos983",
+  "theorem": "Erdos983.erdos_983.parts.ii",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.GreensOpenProblems.Green14",
+  "theorem": "Green14.green_14_variant_2r2",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.GreensOpenProblems.Green16",
+  "theorem": "Green16.green_16",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.GreensOpenProblems.Green17",
+  "theorem": "Green17.green_17.parts.i",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.GreensOpenProblems.Green21",
+  "theorem": "Green21.green_21.variants.fox_kleitman_sharp",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.GreensOpenProblems.Green22",
+  "theorem": "Green22.green_22",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.GreensOpenProblems.Green24",
+  "theorem": "Green24.green_24",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.GreensOpenProblems.Green25",
+  "theorem": "Green25.green_25",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.GreensOpenProblems.Green25",
+  "theorem": "Green25.green_25.upper",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.GreensOpenProblems.Green25",
+  "theorem": "Green25.green_25.lower",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.GreensOpenProblems.Green27",
+  "theorem": "Green27.green_27.equivalent",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.GreensOpenProblems.Green27",
+  "theorem": "Green27.green_27.upper",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.GreensOpenProblems.Green31",
+  "theorem": "Green31.green_31.lower",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.GreensOpenProblems.Green31",
+  "theorem": "Green31.green_31.variants.lower_eventually",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.GreensOpenProblems.Green31",
+  "theorem": "Green31.green_31.upper",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.GreensOpenProblems.Green31",
+  "theorem": "Green31.green_31.variants.upper_eventually",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.GreensOpenProblems.Green35",
+  "theorem": "Green35.green_35.lower",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.GreensOpenProblems.Green37",
+  "theorem": "Green37.green_37",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.GreensOpenProblems.Green37",
+  "theorem": "Green37.green_37_asymptotic",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.GreensOpenProblems.Green37",
+  "theorem": "Green37.green_37_theta",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.GreensOpenProblems.Green38",
+  "theorem": "Green38.green_38.upper",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.GreensOpenProblems.Green4",
+  "theorem": "Green4.green_4",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.GreensOpenProblems.Green41",
+  "theorem": "Green41.green_41",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.GreensOpenProblems.Green46",
+  "theorem": "Green46.green_46.improve_lower",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.GreensOpenProblems.Green5",
+  "theorem": "Green5.green_5",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.GreensOpenProblems.Green5",
+  "theorem": "Green5.green_5.variants.sl_two",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.GreensOpenProblems.Green51",
+  "theorem": "Green51.green_51",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.GreensOpenProblems.Green72",
+  "theorem": "Green72.NoKInLine",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.GreensOpenProblems.Green74",
+  "theorem": "Green74.green_74",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.GreensOpenProblems.Green74",
+  "theorem": "Green74.green_74.variants.order",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.GreensOpenProblems.Green82",
+  "theorem": "Green82.green_82",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.GreensOpenProblems.Green92",
+  "theorem": "Green92.green_92",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.GreensOpenProblems.Green97",
+  "theorem": "Green97.green_97",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.GreensOpenProblems.Green97",
+  "theorem": "Green97.green_97.variants.alpha",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.GreensOpenProblems.Green97",
+  "theorem": "Green97.green_97.variants.toroidal",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.Kourovka.Kourovka1_35c",
+  "theorem": "Kourovka.1.35c.kourovka_1_35c",
+  "reasons": [
+   "theorem name not supported"
+  ]
+ },
+ {
+  "module": "FormalConjectures.Kourovka.Kourovka1_40",
+  "theorem": "Kourovka.1.40.kourovka_1_40",
+  "reasons": [
+   "theorem name not supported"
+  ]
+ },
+ {
+  "module": "FormalConjectures.Kourovka.Kourovka1_74",
+  "theorem": "Kourovka.1.74.kourovka_1_74",
+  "reasons": [
+   "theorem name not supported",
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.Kourovka.Kourovka20_51",
+  "theorem": "Kourovka.20.51.kourovka_20_51",
+  "reasons": [
+   "theorem name not supported"
+  ]
+ },
+ {
+  "module": "FormalConjectures.Kourovka.Kourovka8_8",
+  "theorem": "Kourovka.8.8.kourovka_8_8b",
+  "reasons": [
+   "theorem name not supported"
+  ]
+ },
+ {
+  "module": "FormalConjectures.Mathoverflow.MO75792",
+  "theorem": "Mathoverflow75792.complexity_two_pow",
+  "reasons": [
+   "rests on private declarations _private.FormalConjectures.Mathoverflow.MO75792.0.Mathoverflow75792.reachable_iff_of_two_le._proof_1_15, _private.FormalConjectures.Mathoverflow.MO75792.0.Mathoverflow75792.reachable_iff_of_two_le._proof_1_18, _private.FormalConjectures.Mathoverflow.MO75792.0.Mathoverflow75792.reachable_iff_of_two_le._proof_1_23, _private.FormalConjectures.Mathoverflow.MO75792.0.Mathoverflow75792.reachable_iff_of_two_le._proof_1_8, _private.FormalConjectures.Mathoverflow.MO75792.0.Mathoverflow75792.reachable_iff_of_two_le._proof_1_3, _private.FormalConjectures.Mathoverflow.MO75792.0.Mathoverflow75792.reachable_iff_of_two_le._proof_1_24, _private.FormalConjectures.Mathoverflow.MO75792.0.Mathoverflow75792.reachable_iff_of_two_le._proof_1_17, _private.FormalConjectures.Mathoverflow.MO75792.0.Mathoverflow75792.reachable_iff_of_two_le.match_1_1, _private.FormalConjectures.Mathoverflow.MO75792.0.Mathoverflow75792.reachable_iff_of_two_le._proof_1_19, _private.FormalConjectures.Mathoverflow.MO75792.0.Mathoverflow75792.reachable_iff_of_two_le._proof_1_16, _private.FormalConjectures.Mathoverflow.MO75792.0.Mathoverflow75792.reachable_iff_of_two_le._proof_1_13, _private.FormalConjectures.Mathoverflow.MO75792.0.Mathoverflow75792.Reachable.decAux._proof_7, _private.FormalConjectures.Mathoverflow.MO75792.0.Mathoverflow75792.reachable_iff_of_two_le._proof_1_4, _private.FormalConjectures.Mathoverflow.MO75792.0.Mathoverflow75792.Reachable.decAux._proof_5, _private.FormalConjectures.Mathoverflow.MO75792.0.Mathoverflow75792.reachable_iff_of_two_le._proof_1_26, _private.FormalConjectures.Mathoverflow.MO75792.0.Mathoverflow75792.reachable_iff_of_two_le._proof_1_20, _private.FormalConjectures.Mathoverflow.MO75792.0.Mathoverflow75792.Reachable.decAux._proof_9, _private.FormalConjectures.Mathoverflow.MO75792.0.Mathoverflow75792.reachable_iff_of_two_le._proof_1_25, _private.FormalConjectures.Mathoverflow.MO75792.0.Mathoverflow75792.reachable_iff_of_two_le._proof_1_10, _private.FormalConjectures.Mathoverflow.MO75792.0.Mathoverflow75792.reachable_iff_of_two_le._proof_1_6, _private.FormalConjectures.Mathoverflow.MO75792.0.Mathoverflow75792.reachable_iff_of_two_le._proof_1_14, _private.FormalConjectures.Mathoverflow.MO75792.0.Mathoverflow75792.reachable_iff_of_two_le._proof_1_11, _private.FormalConjectures.Mathoverflow.MO75792.0.Mathoverflow75792.reachable_iff_of_two_le._proof_1_22, _private.FormalConjectures.Mathoverflow.MO75792.0.Mathoverflow75792.reachable_iff_of_two_le._proof_1_7, _private.FormalConjectures.Mathoverflow.MO75792.0.Mathoverflow75792.reachable_iff_of_two_le._proof_1_5, _private.FormalConjectures.Mathoverflow.MO75792.0.Mathoverflow75792.reachable_iff_of_two_le._proof_1_21, _private.FormalConjectures.Mathoverflow.MO75792.0.Mathoverflow75792.Reachable.decAux._proof_3, _private.FormalConjectures.Mathoverflow.MO75792.0.Mathoverflow75792.reachable_iff_of_two_le._proof_1_12, _private.FormalConjectures.Mathoverflow.MO75792.0.Mathoverflow75792.reachable_iff_of_two_le._proof_1_9"
+  ]
+ },
+ {
+  "module": "FormalConjectures.Millennium.BSD",
+  "theorem": "WeierstrassCurve.Affine.NumberField.strongBSD",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx"
+  ]
+ },
+ {
+  "module": "FormalConjectures.Millennium.BSD",
+  "theorem": "WeierstrassCurve.Affine.Rat.strongBSD",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx"
+  ]
+ },
+ {
+  "module": "FormalConjectures.OEIS.A102847",
+  "theorem": "OeisA102847.conjecture",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.OEIS.A107247",
+  "theorem": "OeisA107247.conjecture",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.OEIS.A113257",
+  "theorem": "OeisA113257.conjecture1",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.OEIS.A113257",
+  "theorem": "OeisA113257.conjecture2",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.OEIS.A113271",
+  "theorem": "OeisA113271.conjecture1",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.OEIS.A116150",
+  "theorem": "OeisA116150.conjecture",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.OEIS.A229232",
+  "theorem": "OeisA229232.conjecture_2",
+  "reasons": [
+   "rests on private declarations _private.FormalConjectures.OEIS.A229232.0.OeisA229232.conjecture_2._proof_1"
+  ]
+ },
+ {
+  "module": "FormalConjectures.OEIS.A229232",
+  "theorem": "OeisA229232.conjecture_4",
+  "reasons": [
+   "rests on private declarations _private.FormalConjectures.OEIS.A229232.0.OeisA229232.conjecture_4._proof_1"
+  ]
+ },
+ {
+  "module": "FormalConjectures.OEIS.A229232",
+  "theorem": "OeisA229232.conjecture_5",
+  "reasons": [
+   "rests on private declarations _private.FormalConjectures.OEIS.A229232.0.OeisA229232.conjecture_4._proof_1"
+  ]
+ },
+ {
+  "module": "FormalConjectures.OEIS.A53067",
+  "theorem": "OeisA53067.conjecture",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.OEIS.A67836",
+  "theorem": "OeisA67836.conjecture",
+  "reasons": [
+   "rests on private declarations _private.FormalConjectures.OEIS.A67836.0.OeisA67836.primeCandidates_nonempty._simp_1_4, _private.FormalConjectures.OEIS.A67836.0.OeisA67836.primeCandidates_nonempty._proof_1_5, _private.FormalConjectures.OEIS.A67836.0.OeisA67836.primeCandidates_nonempty._simp_1_3, _private.FormalConjectures.OEIS.A67836.0.OeisA67836.primeCandidates_nonempty._proof_1_1"
+  ]
+ },
+ {
+  "module": "FormalConjectures.OEIS.A70518",
+  "theorem": "OeisA70518.conjecture",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.OEIS.A71532",
+  "theorem": "OeisA71532.conjecture3_value",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.OEIS.A86766",
+  "theorem": "OeisA86766.conjecture1",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.OEIS.A86766",
+  "theorem": "OeisA86766.conjecture3",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.OpenQuantumProblems.OQP13",
+  "theorem": "OpenQuantumProblem13.mutuallyUnbiasedBases_dim6",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.OpenQuantumProblems.OQP13",
+  "theorem": "OpenQuantumProblem13.mutuallyUnbiasedBases_dim10",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.OpenQuantumProblems.OQP13",
+  "theorem": "OpenQuantumProblem13.mutuallyUnbiasedBases_dim12",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.OpenQuantumProblems.OQP13",
+  "theorem": "OpenQuantumProblem13.mutuallyUnbiasedBases_dim14",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.OpenQuantumProblems.OQP13",
+  "theorem": "OpenQuantumProblem13.mutuallyUnbiasedBases_dim15",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.OpenQuantumProblems.OQP13",
+  "theorem": "OpenQuantumProblem13.mutuallyUnbiasedBases",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.OpenQuantumProblems.OQP35",
+  "theorem": "OpenQuantumProblem35.ame_8_4_open",
+  "reasons": [
+   "rests on private declarations _private.FormalConjectures.OpenQuantumProblems.OQP35.0.OpenQuantumProblem35.combineFirst._proof_1"
+  ]
+ },
+ {
+  "module": "FormalConjectures.OpenQuantumProblems.OQP35",
+  "theorem": "OpenQuantumProblem35.ame_8_6_open",
+  "reasons": [
+   "rests on private declarations _private.FormalConjectures.OpenQuantumProblems.OQP35.0.OpenQuantumProblem35.combineFirst._proof_1"
+  ]
+ },
+ {
+  "module": "FormalConjectures.OpenQuantumProblems.OQP35",
+  "theorem": "OpenQuantumProblem35.ame_8_10_open",
+  "reasons": [
+   "rests on private declarations _private.FormalConjectures.OpenQuantumProblems.OQP35.0.OpenQuantumProblem35.combineFirst._proof_1"
+  ]
+ },
+ {
+  "module": "FormalConjectures.OpenQuantumProblems.OQP35",
+  "theorem": "OpenQuantumProblem35.ame_10_6_open",
+  "reasons": [
+   "rests on private declarations _private.FormalConjectures.OpenQuantumProblems.OQP35.0.OpenQuantumProblem35.combineFirst._proof_1"
+  ]
+ },
+ {
+  "module": "FormalConjectures.OpenQuantumProblems.OQP35",
+  "theorem": "OpenQuantumProblem35.ame_10_10_open",
+  "reasons": [
+   "rests on private declarations _private.FormalConjectures.OpenQuantumProblems.OQP35.0.OpenQuantumProblem35.combineFirst._proof_1"
+  ]
+ },
+ {
+  "module": "FormalConjectures.OpenQuantumProblems.OQP35",
+  "theorem": "OpenQuantumProblem35.ame_11_3_open",
+  "reasons": [
+   "rests on private declarations _private.FormalConjectures.OpenQuantumProblems.OQP35.0.OpenQuantumProblem35.combineFirst._proof_1"
+  ]
+ },
+ {
+  "module": "FormalConjectures.OpenQuantumProblems.OQP35",
+  "theorem": "OpenQuantumProblem35.ame_11_6_open",
+  "reasons": [
+   "rests on private declarations _private.FormalConjectures.OpenQuantumProblems.OQP35.0.OpenQuantumProblem35.combineFirst._proof_1"
+  ]
+ },
+ {
+  "module": "FormalConjectures.OpenQuantumProblems.OQP35",
+  "theorem": "OpenQuantumProblem35.ame_12_6_open",
+  "reasons": [
+   "rests on private declarations _private.FormalConjectures.OpenQuantumProblems.OQP35.0.OpenQuantumProblem35.combineFirst._proof_1"
+  ]
+ },
+ {
+  "module": "FormalConjectures.OpenQuantumProblems.OQP35",
+  "theorem": "OpenQuantumProblem35.ame_12_10_open",
+  "reasons": [
+   "rests on private declarations _private.FormalConjectures.OpenQuantumProblems.OQP35.0.OpenQuantumProblem35.combineFirst._proof_1"
+  ]
+ },
+ {
+  "module": "FormalConjectures.OpenQuantumProblems.OQP35",
+  "theorem": "OpenQuantumProblem35.oqp_35",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "rests on private declarations _private.FormalConjectures.OpenQuantumProblems.OQP35.0.OpenQuantumProblem35.combineFirst._proof_1",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.OptimizationConstants.C1a",
+  "theorem": "Constant1a.mem_Ico_c1a",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.OptimizationConstants.C1a",
+  "theorem": "Constant1a.mem_Ioc_c1a",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.OptimizationConstants.C1a",
+  "theorem": "Constant1a.c1a_eq",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.Other.SymbolLengthMilnorKTheory",
+  "theorem": "SymbolLengthMilnorKTheory.symbol_length_problem",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.Paper.CardinalityLindelof",
+  "theorem": "CardinalityLindelof.HasGδSingletons.lindelof_card",
+  "reasons": [
+   "theorem name not supported"
+  ]
+ },
+ {
+  "module": "FormalConjectures.Paper.FiniteLocallyFreeGroupSchemeExponent",
+  "theorem": "FiniteLocallyFreeGroupSchemeExponent.optimal_exponent",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.Paper.KaplanskyUInvariant",
+  "theorem": "KaplanskyUInvariant.u_invariant_values",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.Paper.LatinSquare",
+  "theorem": "LatinSquare.molsExistenceProblem",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.Paper.PfisterPythagorasNumber",
+  "theorem": "PfisterPythagorasNumber.pfister_problem",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.Paper.ReedOmegaDeltaChi",
+  "theorem": "ReedOmegaDeltaChi.reed_conjecture_Δ_6_ω_2",
+  "reasons": [
+   "theorem name not supported"
+  ]
+ },
+ {
+  "module": "FormalConjectures.Paper.RiemannZetaMoments",
+  "theorem": "RiemannZetaMoments.moment_isEquiv₃",
+  "reasons": [
+   "theorem name not supported"
+  ]
+ },
+ {
+  "module": "FormalConjectures.Paper.RiemannZetaMoments",
+  "theorem": "RiemannZetaMoments.moment_isEquiv₄",
+  "reasons": [
+   "theorem name not supported"
+  ]
+ },
+ {
+  "module": "FormalConjectures.Paper.RiemannZetaMoments",
+  "theorem": "RiemannZetaMoments.moment_isEquivₖ",
+  "reasons": [
+   "theorem name not supported"
+  ]
+ },
+ {
+  "module": "FormalConjectures.Wikipedia.BusyBeaver",
+  "theorem": "BusyBeaver.BB_6",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.Wikipedia.DedekindNumber",
+  "theorem": "DedekindNumber.M_eq",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.Wikipedia.DedekindNumber",
+  "theorem": "DedekindNumber.Dedekind_10",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.Wikipedia.FortuneConjecture",
+  "theorem": "FortuneConjecture.fortune_conjecture",
+  "reasons": [
+   "rests on private declarations _private.FormalConjectures.Wikipedia.FortuneConjecture.0.FortuneConjecture.exists_one_lt_prime_add._proof_1_2, _private.FormalConjectures.Wikipedia.FortuneConjecture.0.FortuneConjecture.exists_one_lt_prime_add._proof_1_1"
+  ]
+ },
+ {
+  "module": "FormalConjectures.Wikipedia.Hadamard",
+  "theorem": "Hadamard.HadamardConjecture.variants.167",
+  "reasons": [
+   "theorem name not supported"
+  ]
+ },
+ {
+  "module": "FormalConjectures.Wikipedia.MoserWorm",
+  "theorem": "MoserWorm.mosers_worm_problem",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.Wikipedia.MoserWorm",
+  "theorem": "MoserWorm.convex_mosers_worm_problem",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.Wikipedia.RamseyNumbers",
+  "theorem": "RamseyNumbers.ramsey_number_five_five",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.Wikipedia.RamseyNumbers",
+  "theorem": "RamseyNumbers.ramsey_number_six_six",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.Wikipedia.SkewesNumber",
+  "theorem": "SkewesNumber.skewes_number",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.Wikipedia.SnakeInTheBox",
+  "theorem": "SnakeInBox.snake_dim_nine",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.Wikipedia.SquarePacking",
+  "theorem": "SquarePacking.least_eleven_square_packing_in_square",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.Wikipedia.SquarePacking",
+  "theorem": "SquarePacking.least_seventeen_square_packing_in_square",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.Wikipedia.SquarePacking",
+  "theorem": "SquarePacking.least_twenty_one_circle_packing_in_square",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.Wikipedia.SquarePacking",
+  "theorem": "SquarePacking.least_fifteen_circle_packing_in_circle",
+  "reasons": [
+   "rests on sorry",
+   "rests on axioms sorryAx",
+   "asks for a value (the answer is left as sorry)"
+  ]
+ }
+]

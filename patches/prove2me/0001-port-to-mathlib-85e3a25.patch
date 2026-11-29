@@ -1,0 +1,75 @@
+diff --git a/Prove2Me/Definitions/Def_Rank2Sha_AbsoluteGaloisGroup.lean b/Prove2Me/Definitions/Def_Rank2Sha_AbsoluteGaloisGroup.lean
+index 096e5c5..595971f 100644
+--- a/Prove2Me/Definitions/Def_Rank2Sha_AbsoluteGaloisGroup.lean
++++ b/Prove2Me/Definitions/Def_Rank2Sha_AbsoluteGaloisGroup.lean
+@@ -36,55 +36,5 @@ verbatim from `Mathlib.FieldTheory.AbsoluteGaloisGroup` at the merged commit
+ `7e604dbff1442ed4b05a0b9a4b15c5207584f116`.
+ -/
+ 
+-noncomputable section
+-
+-namespace Field
+-
+-variable (K L : Type*) [Field K] [Field L]
+-
+-local notation "G_K" => absoluteGaloisGroup
+-
+-section
+-
+-variable [Algebra K L] [Algebra (AlgebraicClosure K) (AlgebraicClosure L)]
+-  [IsScalarTower K (AlgebraicClosure K) (AlgebraicClosure L)]
+-
+-open IntermediateField in
+-/-- A commuting square of two fields and their algebraic closures induces a continuous homomorphism
+-of their absolute Galois groups. -/
+-@[simps!]
+-noncomputable def absoluteGaloisGroup.mapOfAlgebra : G_K L →ₜ* G_K K :=
+-  letI F : G_K L →* G_K K := (AlgEquiv.restrictNormalHom _).comp (AlgEquiv.restrictScalarsHom K)
+-  { __ := F
+-    continuous_toFun := by
+-      classical
+-      let f := IsScalarTower.toAlgHom K (AlgebraicClosure K) (AlgebraicClosure L)
+-      apply continuous_of_continuousAt_one F
+-      rw [ContinuousAt, map_one]
+-      refine ((galGroupBasis L (AlgebraicClosure L)).nhds_one_hasBasis.tendsto_iff
+-        (galGroupBasis K (AlgebraicClosure K)).nhds_one_hasBasis).mpr ?_
+-      rintro _ ⟨_, ⟨F, hF : FiniteDimensional _ _, rfl⟩, rfl⟩
+-      refine ⟨_, ⟨_, ⟨adjoin L (F.map f), ?_, rfl⟩, rfl⟩, fun σ hσ x ↦ ?_⟩
+-      · suffices Algebra.EssFiniteType L (adjoin L (F.map f : Set (AlgebraicClosure L))) by
+-          apply Algebra.finite_of_essFiniteType_of_isAlgebraic
+-        replace hF : Algebra.EssFiniteType K F := inferInstance
+-        rw [essFiniteType_iff] at hF ⊢
+-        obtain ⟨s, rfl⟩ := hF
+-        use s.image f
+-        rw [adjoin_map, adjoin_adjoin_right, Finset.coe_image]
+-      · exact f.injective <| ((σ.restrictScalarsHom K).restrictNormal_commutes
+-          (AlgebraicClosure K) x).trans <| hσ ⟨f x, subset_adjoin _ _ ⟨_, x.2, rfl⟩⟩ }
+-
+-end
+-
+-variable {K L} in
+-/-- An embedding of fields induces a continuous homomorphism of absolute Galois groups.
+-Note that this depends on an arbitrary choice of embedding of the algebraic closures. -/
+-@[simps!]
+-noncomputable def absoluteGaloisGroup.map (f : K →+* L) : G_K L →ₜ* G_K K :=
+-  letI : Algebra K L := f.toAlgebra
+-  letI g : AlgebraicClosure K →ₐ[K] AlgebraicClosure L := IsAlgClosed.lift
+-  letI : Algebra (AlgebraicClosure K) (AlgebraicClosure L) := g.toAlgebra
+-  absoluteGaloisGroup.mapOfAlgebra K L
+-
+-end Field
++-- Ported to Mathlib 85e3a25: it has these definitions (`Field.absoluteGaloisGroup.mapOfAlgebra`,
++-- `Field.absoluteGaloisGroup.map`), so this module only imports them.
+diff --git a/Prove2Me/Definitions/Def_opg169_planar_dichromatic.lean b/Prove2Me/Definitions/Def_opg169_planar_dichromatic.lean
+index 81f70ba..a2711e5 100644
+--- a/Prove2Me/Definitions/Def_opg169_planar_dichromatic.lean
++++ b/Prove2Me/Definitions/Def_opg169_planar_dichromatic.lean
+@@ -42,7 +42,7 @@ least three vertices. -/
+ def IsDirectedCycle {V : Type u} (D : Digraph V) (vs : List V) : Prop :=
+   ∃ x y : V, ∃ middle : List V,
+     vs = x :: (middle ++ [y]) ∧ 3 ≤ vs.length ∧
+-    vs.Nodup ∧ vs.Chain' D ∧ D y x
++    vs.Nodup ∧ vs.IsChain D ∧ D y x  -- ported: `List.Chain'` is `List.IsChain` now
+ 
+ /-- The vertices of one color induce an acyclic digraph. -/
+ def ColorClassAcyclic {V : Type u} (D : Digraph V)

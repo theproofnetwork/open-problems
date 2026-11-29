@@ -1,0 +1,149 @@
+#!/usr/bin/env python3
+"""Write index.json: every open problem in this repository that can be a challenge for the official Lean verifier.
+
+    lake build && python3 -I scripts/build_index.py
+
+Runs `lake exe index` over all modules of FormalConjectures/ and Prove2Me/, then keeps a theorem only if
+- its module and name are names the platform and the verifier take (dotted ASCII identifiers);
+- nothing it rests on has `sorry`, an axiom beyond propext, Quot.sound and Classical.choice, or a private
+  declaration of its own module;
+- it has no formal proof recorded upstream, and isn't a question for a value (`<theorem>.answer := sorry`, which no
+  proof can fill).
+Everything left out is in `excluded.json` with the reasons.
+"""
+import json
+import re
+import subprocess
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+REPO = "https://github.com/theproofnetwork/open-problems"
+IDENT = r"[A-Za-z_][A-Za-z0-9_]*"
+MODULE = re.compile(rf"^{IDENT}(\.{IDENT})*$")
+NAME = re.compile(r"^[A-Za-z_][A-Za-z0-9_'!?]*(\.[A-Za-z_][A-Za-z0-9_'!?]*)*$")
+# formal-conjectures' README: CC-BY 4.0, except material from Wikipedia, MathOverflow and the OEIS (CC BY-SA 4.0)
+# and from arXiv (the paper's licence, at the URL in the file).
+SHARE_ALIKE = {"Wikipedia", "Mathoverflow", "OEIS"}
+SOURCE_TAG = {"ErdosProblems": "erdos problems", "OEIS": "oeis", "Wikipedia": "wikipedia",
+              "GreensOpenProblems": "greens open problems", "Arxiv": "arxiv", "Paper": "paper",
+              "Mathoverflow": "mathoverflow", "Millennium": "millennium problems", "HilbertProblems": "hilbert problems",
+              "Kourovka": "kourovka notebook", "OpenQuantumProblems": "quantum", "Books": "books",
+              "OptimizationConstants": "optimization constants", "WrittenOnTheWallII": "written on the wall",
+              "LittProblems": "litt problems", "Other": None, "Subsets": None}
+
+
+def ams_names():
+    """AMS class number → its name, from the constructors' docstrings."""
+    text = (ROOT / "FormalConjecturesUtil/Attributes/AMS.lean").read_text()
+    return {int(n): d.strip() for d, n in re.findall(r"/--\s*(.*?)\s*-/\s*\|\s*«(\d+)»", text, re.S)}
+
+
+def tag(text):
+    """One tag as the platform spells it (lib/tags.ts): lower case, letters and digits, at most 40 characters."""
+    t = re.sub(r"[-_]", " ", text.lower())
+    t = re.sub(r"[^a-z0-9 ]", "", t)
+    return re.sub(r" +", " ", t).strip()[:40].strip()
+
+
+def title_of(module_doc, theorem, siblings):
+    """The module docstring's first heading, with the variant when the module has several open theorems."""
+    m = re.search(r"^#\s+(.+)$", module_doc or "", re.M)
+    base = m.group(1).strip() if m else theorem.split(".")[0]
+    base = re.sub(r"\s+--\s+", " – ", base)
+    if siblings > 1:
+        base += f" ({theorem.split('.', 1)[-1] if '.' in theorem else theorem})"
+    return base[:300]
+
+
+def reasons(row):
+    out = []
+    if not MODULE.match(row["module"]):
+        out.append("module name not supported")
+    if not NAME.match(row["theorem"]):
+        out.append("theorem name not supported")
+    if row["sorry"]:
+        out.append("rests on sorry")
+    if row["axioms"]:
+        out.append("rests on axioms " + ", ".join(row["axioms"]))
+    if row["private"]:
+        out.append("rests on private declarations " + ", ".join(row["private"]))
+    if row["formalProofs"]:
+        out.append("has a formal proof: " + ", ".join(p["link"] for p in row["formalProofs"]))
+    if row["question"] == "value":
+        out.append("asks for a value (the answer is left as sorry)")
+    return out
+
+
+def main():
+    upstream = json.loads((ROOT / "upstream.json").read_text())
+    p2m_path = ROOT / "Prove2Me/upstream.json"
+    p2m = json.loads(p2m_path.read_text()) if p2m_path.exists() else {"theorems": {}}
+    # One run per library: their declarations needn't have distinct names across libraries.
+    raw = {"theorems": [], "moduleDocs": {}}
+    (ROOT / ".lake").mkdir(exist_ok=True)
+    for lib, names in (("FormalConjectures", []), ("Prove2Me", sorted(p2m["theorems"]))):
+        mods = sorted(".".join(p.with_suffix("").relative_to(ROOT).parts) for p in (ROOT / lib).glob("**/*.lean"))
+        if not mods:
+            continue
+        (ROOT / ".lake/index-modules.txt").write_text("\n".join(mods) + "\n")
+        (ROOT / ".lake/index-names.txt").write_text("\n".join(names) + "\n")
+        out = subprocess.run(["lake", "exe", "index", ".lake/index-modules.txt", ".lake/index-names.txt"], cwd=ROOT,
+                             check=True, stdout=subprocess.PIPE, text=True).stdout
+        part = json.loads(out)
+        raw["theorems"] += part["theorems"]
+        raw["moduleDocs"].update(part["moduleDocs"])
+    ams = ams_names()
+    per_module = {}
+    for row in raw["theorems"]:
+        if not reasons(row):
+            per_module[row["module"]] = per_module.get(row["module"], 0) + 1
+
+    entries, excluded = [], []
+    for row in sorted(raw["theorems"], key=lambda r: (r["module"], r["line"] or 0)):
+        why = reasons(row)
+        if why:
+            excluded.append({"module": row["module"], "theorem": row["theorem"], "reasons": why})
+            continue
+        file = Path(*row["module"].split(".")).with_suffix(".lean")
+        lines = (ROOT / file).read_text().split("\n")
+        statement = "\n".join(lines[row["line"] - 1:row["endLine"]]) if row["line"] else None
+        if row["module"].startswith("Prove2Me."):
+            info = p2m["theorems"][row["theorem"]]
+            source = {"name": "prove2me", "id": info["theorem_id"], "url": info["url"],
+                      "mathlibRev": info.get("mathlib_rev"), "origin": info.get("source")}
+            license_ = "Apache-2.0"
+            tags = ["prove2me"] + [tag(t) for t in info.get("fields") or []] + [tag(t) for t in info.get("tags") or []]
+            title = info["title"][:300]
+            row["docstring"] = row["docstring"] or info.get("statement")
+        else:
+            path = upstream["modules"][row["module"]]
+            folder = path.split("/")[1]
+            source = {"name": "formal-conjectures", "repository": upstream["repository"], "commit": upstream["commit"],
+                      "path": path, "url": f"{upstream['repository']}/blob/{upstream['commit']}/{path}"
+                                          + (f"#L{row['line']}-L{row['endLine']}" if row["line"] else "")}
+            license_ = ("CC-BY-SA-4.0" if folder in SHARE_ALIKE else
+                        "arXiv paper's licence (see the file)" if folder == "Arxiv" else "CC-BY-4.0")
+            tags = [t for t in [SOURCE_TAG.get(folder, tag(folder))] if t]
+            title = title_of(raw["moduleDocs"].get(row["module"]), row["theorem"], per_module[row["module"]])
+        tags += [tag(ams[s]) for s in row["subjects"] if s in ams]
+        if row["question"] == "yes_no":
+            tags.append("yes no question")
+        tags = list(dict.fromkeys(t for t in tags if t))[:10]
+        entries.append({
+            "module": row["module"], "theorem": row["theorem"], "title": title,
+            "file": str(file), "line": row["line"], "endLine": row["endLine"],
+            "statement": statement, "docstring": row["docstring"], "moduleDoc": raw["moduleDocs"].get(row["module"]),
+            "subjects": row["subjects"], "question": row["question"], "constructive": not row["classical"],
+            "tags": tags, "license": license_, "source": source,
+        })
+    (ROOT / "index.json").write_text(json.dumps({
+        "repository": REPO,
+        "verifier": {"lean": "v4.34.0-rc2", "mathlib": "85e3a25e006c35636f0e53b0e9296caca2685bc0"},
+        "entries": entries}, indent=1, ensure_ascii=False) + "\n")
+    (ROOT / "excluded.json").write_text(json.dumps(excluded, indent=1, ensure_ascii=False) + "\n")
+    print(f"{len(entries)} entries, {len(excluded)} excluded", file=sys.stderr)
+
+
+if __name__ == "__main__":
+    main()

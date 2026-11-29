@@ -1,0 +1,149 @@
+#!/usr/bin/env python3
+"""Open markets on entries of index.json, through a qedmarket site's public API.
+
+    QEDMARKET_TOKEN=px_live_… python3 -I scripts/create_markets.py \
+        --base https://staging.qedmarket.com --commit <full sha of this repository> --due 2027-12-31 \
+        [--verifier lean] [--write] [--wait 900] (THEOREM | MODULE | tag:TAG) …
+
+- Selects the entries whose theorem or module is named, or that have the tag (`tag:erdos problems`).
+- Without `--write` it only prints what it would send. With it, for each entry it posts `POST /api/v1/markets` with a
+  new challenge: this repository at `--commit`, the entry's module and theorem, its title and a description with the
+  statement's source and licence. The creator pays the market's collateral when it opens.
+- A new challenge is checked by the verifier first (`202`, a pending market): with `--wait` the script waits up to that
+  many seconds for it to open, then sets the problem's tags (`PUT /problems/{id}/tags`). A challenge that exists
+  already (same locator) gets another market; the platform keeps one problem per challenge.
+- `--commit` must be a commit of https://github.com/theproofnetwork/open-problems that has the entry. Use the commit
+  whose index.json you read: the script refuses when the local checkout is at another commit or has changes.
+
+The token is an API key with the `trade` scope of the account that should create the markets (on the platform's
+own account only after deciding so). It is read from the environment, never from the command line.
+"""
+import argparse
+import json
+import os
+import subprocess
+import sys
+import time
+import urllib.error
+import urllib.request
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+REPO_URL = "https://github.com/theproofnetwork/open-problems"
+
+
+def call(base, token, method, path, body=None):
+    req = urllib.request.Request(f"{base}/api/v1{path}", method=method,
+                                 data=None if body is None else json.dumps(body).encode(),
+                                 headers={"Authorization": f"Bearer {token}", "Content-Type": "application/json",
+                                          "Accept": "application/json", "User-Agent": "open-problems-importer"})
+    try:
+        with urllib.request.urlopen(req, timeout=60) as res:
+            return res.status, json.loads(res.read() or b"null")
+    except urllib.error.HTTPError as e:
+        try:
+            return e.code, json.loads(e.read() or b"null")
+        except ValueError:
+            return e.code, None
+
+
+def description(e):
+    src = e["source"]
+    parts = []
+    if e.get("docstring"):
+        parts.append(e["docstring"].strip())
+    if e.get("question") == "yes_no":
+        parts.append("The source asks this as a yes-or-no question; the statement is one of the two answers, and "
+                     "it may be false. A market on it never resolves YES if it is.")
+    if src["name"] == "formal-conjectures":
+        parts.append(f"Statement from [google-deepmind/formal-conjectures]({src['url']}) at commit "
+                     f"`{src['commit'][:12]}`, licensed {e['license']}; ported to Lean v4.34.0-rc2 / Mathlib 85e3a25 "
+                     f"in [open-problems]({REPO_URL}).")
+    else:
+        parts.append(f"Statement from [Prove2Me]({src['url']}) (theorem `{src['id']}`), licensed {e['license']}; "
+                     f"copied into [open-problems]({REPO_URL}).")
+    parts.append("Whether the Lean statement says what the title says is for traders to judge: read it before trading.")
+    return "\n\n".join(parts)[:20_000]
+
+
+def select(entries, wanted):
+    out = []
+    for e in entries:
+        for w in wanted:
+            if w.startswith("tag:") and w[4:] in e["tags"] or w in (e["theorem"], e["module"]):
+                out.append(e)
+                break
+    return out
+
+
+def main():
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("--base", required=True, help="the site, e.g. https://staging.qedmarket.com")
+    ap.add_argument("--commit", required=True, help="full commit of this repository to pin the challenges to")
+    ap.add_argument("--due", required=True, help="due date, ISO 8601 (a date means its end in UTC)")
+    ap.add_argument("--verifier", default="lean", help="the verifier's id or slug (default: lean)")
+    ap.add_argument("--write", action="store_true", help="really create the markets")
+    ap.add_argument("--wait", type=int, default=0, help="seconds to wait for each checked challenge to open")
+    ap.add_argument("--limit", type=int, default=20, help="at most this many markets per run (default 20)")
+    ap.add_argument("select", nargs="+")
+    a = ap.parse_args()
+    base = a.base.rstrip("/")
+    due = a.due if "T" in a.due else a.due + "T23:59:59Z"
+    if len(a.commit) != 40:
+        sys.exit("--commit must be a full 40-character commit")
+    head = subprocess.run(["git", "-C", str(ROOT), "rev-parse", "HEAD"], capture_output=True, text=True).stdout.strip()
+    dirty = subprocess.run(["git", "-C", str(ROOT), "status", "--porcelain", "index.json"],
+                           capture_output=True, text=True).stdout.strip()
+    if head != a.commit or dirty:
+        sys.exit(f"the checkout is at {head or '?'}{' with changes to index.json' if dirty else ''}, not {a.commit}: "
+                 "check out that commit so the index matches it")
+    entries = select(json.loads((ROOT / "index.json").read_text())["entries"], a.select)
+    if not entries:
+        sys.exit("no entry matches")
+    if len(entries) > a.limit:
+        sys.exit(f"{len(entries)} entries match, more than --limit {a.limit}")
+    token = os.environ.get("QEDMARKET_TOKEN", "")
+    if a.write and not token:
+        sys.exit("set QEDMARKET_TOKEN")
+
+    for e in entries:
+        body = {"newChallenge": {"title": e["title"], "description": description(e),
+                                 "locator": {"git": {"repoUrl": REPO_URL, "commit": a.commit},
+                                             "params": {"module": e["module"], "theorem": e["theorem"]}}},
+                "verifier": a.verifier, "dueAt": due}
+        if not a.write:
+            print(json.dumps(body, indent=1, ensure_ascii=False))
+            continue
+        status, res = call(base, token, "POST", "/markets", body)
+        if status == 201:
+            problem = res["problem"]["id"]
+            print(f"opened {e['theorem']}: {res['url']}")
+        elif status == 202:
+            print(f"checking {e['theorem']}: {res['url']}")
+            problem = None
+            deadline = time.time() + a.wait
+            while time.time() < deadline:
+                time.sleep(15)
+                _, res = call(base, token, "GET", f"/pending-markets/{res['id']}")
+                if res and res["status"] == "opened":
+                    _, market = call(base, token, "GET", f"/markets/{res['market']['id']}")
+                    problem = market["problem"]["id"]
+                    print(f"  opened: {res['market']['url']}")
+                    break
+                if res and res["status"] in ("failed", "cancelled"):
+                    print(f"  {res['status']}: {res.get('reason')}: {res.get('message')}")
+                    break
+            else:
+                if a.wait:
+                    print("  still checking; set its tags once it opens")
+        else:
+            print(f"refused {e['theorem']}: {status} {json.dumps(res)[:500]}")
+            continue
+        if problem and e["tags"]:
+            status, res = call(base, token, "PUT", f"/problems/{problem}/tags", {"tags": e["tags"]})
+            if status != 200:
+                print(f"  tags not set: {status} {json.dumps(res)[:300]}")
+
+
+if __name__ == "__main__":
+    main()

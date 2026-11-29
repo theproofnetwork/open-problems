@@ -1,0 +1,166 @@
+diff --git a/FormalConjectures/Wikipedia/WallSunSun.lean b/FormalConjectures/Wikipedia/WallSunSun.lean
+index def3c3d..ee3ef21 100644
+--- a/FormalConjectures/Wikipedia/WallSunSun.lean
++++ b/FormalConjectures/Wikipedia/WallSunSun.lean
+@@ -32,17 +32,17 @@ open Algebra (IsQuadraticExtension)
+ open NumberField
+ 
+ namespace QuadraticAlgebra
+-variable {d : ℤ} [Fact <| Squarefree d] [Fact <| d ≠ 1]
++variable {d : ℤ} [Fact <| Squarefree d] [Fact <| d ≠ 1]  -- ported: `discr` alone is now `QuadraticAlgebra.discr` here
+ 
+ /-- The discriminant of `ℚ[√d]` for `d ≥ 2` squarefree congruent to 1 mod 4 is `d`. -/
+ @[category textbook, AMS 11, simp]
+-lemma discr_rat_of_modEq_one (hd₄ : d ≡ 1 [ZMOD 4]) : discr (QuadraticAlgebra ℚ d 0) = d := by
++lemma discr_rat_of_modEq_one (hd₄ : d ≡ 1 [ZMOD 4]) : NumberField.discr (QuadraticAlgebra ℚ d 0) = d := by
+   sorry
+ 
+ /-- The discriminant of `ℚ[√d]` for `d ≥ 2` squarefree not congruent to 1 mod 4 is `4 * d`. -/
+ @[category textbook, AMS 11, simp]
+ lemma discr_rat_of_not_modEq_one (hd₄ : ¬ d ≡ 1 [ZMOD 4]) :
+-    discr (QuadraticAlgebra ℚ d 0) = 4 * d := by
++    NumberField.discr (QuadraticAlgebra ℚ d 0) = 4 * d := by
+   sorry
+ 
+ end QuadraticAlgebra
+diff --git a/FormalConjecturesForMathlib/Algebra/Polynomial/HasseDeriv.lean b/FormalConjecturesForMathlib/Algebra/Polynomial/HasseDeriv.lean
+index e5ff4b7..b70e2d8 100644
+--- a/FormalConjecturesForMathlib/Algebra/Polynomial/HasseDeriv.lean
++++ b/FormalConjecturesForMathlib/Algebra/Polynomial/HasseDeriv.lean
+@@ -20,7 +20,4 @@ public import Mathlib.Algebra.Polynomial.HasseDeriv
+ 
+ @[expose] public section
+ 
+-open scoped Polynomial in -- probably removable in the mathlib file
+-theorem Polynomial.hasseDeriv_map {R S : Type*} [Semiring R] [Semiring S]
+-    {f : R →+* S} {k : ℕ} {p : R[X]} : (p.map f).hasseDeriv k = (p.hasseDeriv k).map f := by
+-  ext; simp [hasseDeriv_coeff]
++-- `Polynomial.hasseDeriv_map` is in Mathlib 85e3a25 (explicit arguments), so the copy is gone.
+diff --git a/FormalConjecturesForMathlib/Computability/TuringMachine/BusyBeavers.lean b/FormalConjecturesForMathlib/Computability/TuringMachine/BusyBeavers.lean
+index fd77881..78903eb 100644
+--- a/FormalConjecturesForMathlib/Computability/TuringMachine/BusyBeavers.lean
++++ b/FormalConjecturesForMathlib/Computability/TuringMachine/BusyBeavers.lean
+@@ -220,11 +220,13 @@ noncomputable def haltingNumber : ENat :=
+ theorem haltingNumber_def (n : ℕ) (hn : ∃ a, M.multiStep (init []) n = some a)
+     (ha' : M.multiStep (init []) (n + 1) = none) :
+     M.haltingNumber = n := by
+-  refine IsGLB.sInf_eq (IsLeast.isGLB ⟨⟨n, by rwa [HaltsAfter], rfl⟩, fun m ⟨k, _, _⟩ ↦ ?_⟩)
+-  cases m
+-  · exact le_top
+-  · by_contra! hc
+-    simp_all [multiStep_eq_none_mono ‹_› (show k + 1 ≤ n by aesop)]
++  -- Ported to Mathlib 85e3a25: `aesop` no longer turns the `ℕ∞` inequality into `k + 1 ≤ n`.
++  refine IsGLB.sInf_eq (IsLeast.isGLB ⟨⟨n, by rwa [HaltsAfter], rfl⟩, fun m ⟨k, hk, hkm⟩ ↦ ?_⟩)
++  subst hkm
++  by_contra! hc
++  obtain ⟨b, hb⟩ := hn
++  have := multiStep_eq_none_mono (m := n) hk (Nat.succ_le_of_lt (by exact_mod_cast hc))
++  simp_all
+ 
+ end Machine
+ 
+diff --git a/FormalConjecturesForMathlib/Data/Finset/Powerset.lean b/FormalConjecturesForMathlib/Data/Finset/Powerset.lean
+index d010b51..94b34a5 100644
+--- a/FormalConjecturesForMathlib/Data/Finset/Powerset.lean
++++ b/FormalConjecturesForMathlib/Data/Finset/Powerset.lean
+@@ -24,12 +24,7 @@ variable {α : Type*} [DecidableEq α] {s t : Finset α} {n : ℕ}
+ 
+ attribute [gcongr] powersetCard_mono
+ 
+-lemma powersetCard_inter : powersetCard n (s ∩ t) = powersetCard n s ∩ powersetCard n t := by
+-  ext; simpa [subset_inter_iff] using and_and_right
+-
+-@[simp] lemma disjoint_powersetCard_powersetCard :
+-    Disjoint (powersetCard n s) (powersetCard n t) ↔ #(s ∩ t) < n := by
+-  simp [disjoint_iff_inter_eq_empty, ← powersetCard_inter]
++-- `powersetCard_inter` and `disjoint_powersetCard_powersetCard` are in Mathlib 85e3a25.
+ 
+ /-- The `(#t + 1)`-subsets of `s` that contain `t ⊆ s` are exactly the sets `insert a t` with
+ `a ∈ s \ t`. -/
+diff --git a/FormalConjecturesForMathlib/Data/Nat/Prime/Finset.lean b/FormalConjecturesForMathlib/Data/Nat/Prime/Finset.lean
+index 59d7a27..c64538c 100644
+--- a/FormalConjecturesForMathlib/Data/Nat/Prime/Finset.lean
++++ b/FormalConjecturesForMathlib/Data/Nat/Prime/Finset.lean
+@@ -15,7 +15,6 @@ limitations under the License.
+ -/
+ module
+ 
+-public import Batteries.Data.Nat.Gcd
+ public import Mathlib.Algebra.GCDMonoid.Finset
+ public import Mathlib.Algebra.GCDMonoid.Nat
+ 
+diff --git a/FormalConjecturesForMathlib/FieldTheory/AbsoluteGaloisGroup.lean b/FormalConjecturesForMathlib/FieldTheory/AbsoluteGaloisGroup.lean
+index 3e55933..2faf306 100644
+--- a/FormalConjecturesForMathlib/FieldTheory/AbsoluteGaloisGroup.lean
++++ b/FormalConjecturesForMathlib/FieldTheory/AbsoluteGaloisGroup.lean
+@@ -33,55 +33,5 @@ verbatim from `Mathlib.FieldTheory.AbsoluteGaloisGroup` at the merged commit
+ `7e604dbff1442ed4b05a0b9a4b15c5207584f116`.
+ -/
+ 
+-@[expose] public noncomputable section
+-
+-namespace Field
+-
+-variable (K L : Type*) [Field K] [Field L]
+-
+-local notation "G_K" => absoluteGaloisGroup
+-
+-section
+-
+-variable [Algebra K L] [Algebra (AlgebraicClosure K) (AlgebraicClosure L)]
+-  [IsScalarTower K (AlgebraicClosure K) (AlgebraicClosure L)]
+-
+-open IntermediateField in
+-/-- A commuting square of two fields and their algebraic closures induces a continuous homomorphism
+-of their absolute Galois groups. -/
+-@[simps!]
+-noncomputable def absoluteGaloisGroup.mapOfAlgebra : G_K L →ₜ* G_K K :=
+-  letI F : G_K L →* G_K K := (AlgEquiv.restrictNormalHom _).comp (AlgEquiv.restrictScalarsHom K)
+-  { __ := F
+-    continuous_toFun := by
+-      classical
+-      let f := IsScalarTower.toAlgHom K (AlgebraicClosure K) (AlgebraicClosure L)
+-      apply continuous_of_continuousAt_one F
+-      rw [ContinuousAt, map_one]
+-      refine ((galGroupBasis L (AlgebraicClosure L)).nhds_one_hasBasis.tendsto_iff
+-        (galGroupBasis K (AlgebraicClosure K)).nhds_one_hasBasis).mpr ?_
+-      rintro _ ⟨_, ⟨F, hF : FiniteDimensional _ _, rfl⟩, rfl⟩
+-      refine ⟨_, ⟨_, ⟨adjoin L (F.map f), ?_, rfl⟩, rfl⟩, fun σ hσ x ↦ ?_⟩
+-      · suffices Algebra.EssFiniteType L (adjoin L (F.map f : Set (AlgebraicClosure L))) by
+-          apply Algebra.finite_of_essFiniteType_of_isAlgebraic
+-        replace hF : Algebra.EssFiniteType K F := inferInstance
+-        rw [essFiniteType_iff] at hF ⊢
+-        obtain ⟨s, rfl⟩ := hF
+-        use s.image f
+-        rw [adjoin_map, adjoin_adjoin_right, Finset.coe_image]
+-      · exact f.injective <| ((σ.restrictScalarsHom K).restrictNormal_commutes
+-          (AlgebraicClosure K) x).trans <| hσ ⟨f x, subset_adjoin _ _ ⟨_, x.2, rfl⟩⟩ }
+-
+-end
+-
+-variable {K L} in
+-/-- An embedding of fields induces a continuous homomorphism of absolute Galois groups.
+-Note that this depends on an arbitrary choice of embedding of the algebraic closures. -/
+-@[simps!]
+-noncomputable def absoluteGaloisGroup.map (f : K →+* L) : G_K L →ₜ* G_K K :=
+-  letI : Algebra K L := f.toAlgebra
+-  letI g : AlgebraicClosure K →ₐ[K] AlgebraicClosure L := IsAlgClosed.lift
+-  letI : Algebra (AlgebraicClosure K) (AlgebraicClosure L) := g.toAlgebra
+-  absoluteGaloisGroup.mapOfAlgebra K L
+-
+-end Field
++-- Mathlib 85e3a25 has these definitions (`absoluteGaloisGroup.mapOfAlgebra`, `absoluteGaloisGroup.map`),
++-- so this module only imports them.
+diff --git a/FormalConjecturesForMathlib/RingTheory/MvPolynomial/LexPlusPowers.lean b/FormalConjecturesForMathlib/RingTheory/MvPolynomial/LexPlusPowers.lean
+index 76f43c4..00d4d2b 100644
+--- a/FormalConjecturesForMathlib/RingTheory/MvPolynomial/LexPlusPowers.lean
++++ b/FormalConjecturesForMathlib/RingTheory/MvPolynomial/LexPlusPowers.lean
+@@ -17,6 +17,8 @@ module
+ 
+ public import Mathlib.LinearAlgebra.Dimension.Finite
+ public import Mathlib.RingTheory.MvPolynomial.Homogeneous
++-- Ported to Mathlib 85e3a25: the order on `Lex (Fin n →₀ ℕ)` is no longer imported by the above.
++public import Mathlib.Data.Finsupp.Lex
+ 
+ /-!
+ # Hilbert functions, lex ideals and ideals of pure powers
