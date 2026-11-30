@@ -24310,7 +24310,7 @@
   {
    "module": "FormalConjectures.Millennium.BSD",
    "theorem": "WeierstrassCurve.Affine.NumberField.weakBSD",
-   "title": "The Birch and Swinnerton-Dyer (BSD) Conjecture (WeierstrassCurve.Affine.NumberField.weakBSD)",
+   "title": "The Birch and Swinnerton-Dyer (BSD) Conjecture (weakBSD)",
    "file": "FormalConjectures/Millennium/BSD.lean",
    "line": 88,
    "endLine": 92,
@@ -24343,7 +24343,7 @@
   {
    "module": "FormalConjectures.Millennium.BSD",
    "theorem": "WeierstrassCurve.Affine.Rat.weakBSD",
-   "title": "The Birch and Swinnerton-Dyer (BSD) Conjecture (WeierstrassCurve.Affine.Rat.weakBSD)",
+   "title": "The Birch and Swinnerton-Dyer (BSD) Conjecture (weakBSD)",
    "file": "FormalConjectures/Millennium/BSD.lean",
    "line": 111,
    "endLine": 114,
@@ -38623,7 +38623,7 @@
   {
    "module": "FormalConjectures.Paper.RiemannZetaZeros",
    "theorem": "riemannZeta.simple_prop_lt",
-   "title": "Simple zeros of the Riemann zeta function on the critical line (riemannZeta.simple_prop_lt)",
+   "title": "Simple zeros of the Riemann zeta function on the critical line (simple_prop_lt)",
    "file": "FormalConjectures/Paper/RiemannZetaZeros.lean",
    "line": 117,
    "endLine": 128,
@@ -38653,7 +38653,7 @@
   {
    "module": "FormalConjectures.Paper.RiemannZetaZeros",
    "theorem": "riemannZeta.simple_prop_one_hundred",
-   "title": "Simple zeros of the Riemann zeta function on the critical line (riemannZeta.simple_prop_one_hundred)",
+   "title": "Simple zeros of the Riemann zeta function on the critical line (simple_prop_one_hundred)",
    "file": "FormalConjectures/Paper/RiemannZetaZeros.lean",
    "line": 130,
    "endLine": 134,
@@ -38683,7 +38683,7 @@
   {
    "module": "FormalConjectures.Paper.RiemannZetaZeros",
    "theorem": "riemannZeta.distinct_prop_lt",
-   "title": "Simple zeros of the Riemann zeta function on the critical line (riemannZeta.distinct_prop_lt)",
+   "title": "Simple zeros of the Riemann zeta function on the critical line (distinct_prop_lt)",
    "file": "FormalConjectures/Paper/RiemannZetaZeros.lean",
    "line": 136,
    "endLine": 146,
@@ -38713,7 +38713,7 @@
   {
    "module": "FormalConjectures.Paper.RiemannZetaZeros",
    "theorem": "riemannZeta.distinct_prop_one_hundred",
-   "title": "Simple zeros of the Riemann zeta function on the critical line (riemannZeta.distinct_prop_one_hundred)",
+   "title": "Simple zeros of the Riemann zeta function on the critical line (distinct_prop_one_hundred)",
    "file": "FormalConjectures/Paper/RiemannZetaZeros.lean",
    "line": 148,
    "endLine": 152,
@@ -38743,7 +38743,7 @@
   {
    "module": "FormalConjectures.Paper.RiemannZetaZeros",
    "theorem": "DirichletCharacter.simple_prop_lt",
-   "title": "Simple zeros of the Riemann zeta function on the critical line (DirichletCharacter.simple_prop_lt)",
+   "title": "Simple zeros of the Riemann zeta function on the critical line (simple_prop_lt)",
    "file": "FormalConjectures/Paper/RiemannZetaZeros.lean",
    "line": 200,
    "endLine": 206,
@@ -38773,7 +38773,7 @@
   {
    "module": "FormalConjectures.Paper.RiemannZetaZeros",
    "theorem": "DirichletCharacter.simple_prop_one_hundred",
-   "title": "Simple zeros of the Riemann zeta function on the critical line (DirichletCharacter.simple_prop_one_hundred)",
+   "title": "Simple zeros of the Riemann zeta function on the critical line (simple_prop_one_hundred)",
    "file": "FormalConjectures/Paper/RiemannZetaZeros.lean",
    "line": 208,
    "endLine": 213,
@@ -38803,7 +38803,7 @@
   {
    "module": "FormalConjectures.Paper.RiemannZetaZeros",
    "theorem": "DirichletCharacter.distinct_prop_lt",
-   "title": "Simple zeros of the Riemann zeta function on the critical line (DirichletCharacter.distinct_prop_lt)",
+   "title": "Simple zeros of the Riemann zeta function on the critical line (distinct_prop_lt)",
    "file": "FormalConjectures/Paper/RiemannZetaZeros.lean",
    "line": 215,
    "endLine": 221,
@@ -38833,7 +38833,7 @@
   {
    "module": "FormalConjectures.Paper.RiemannZetaZeros",
    "theorem": "DirichletCharacter.distinct_prop_one_hundred",
-   "title": "Simple zeros of the Riemann zeta function on the critical line (DirichletCharacter.distinct_prop_one_hundred)",
+   "title": "Simple zeros of the Riemann zeta function on the critical line (distinct_prop_one_hundred)",
    "file": "FormalConjectures/Paper/RiemannZetaZeros.lean",
    "line": 223,
    "endLine": 227,
