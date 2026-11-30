@@ -1,0 +1,9361 @@
+{
+ "source": "https://github.com/teorth/erdosproblems/blob/9ccd48d72179f5645d494ea1e4fea89ee6216fe2/data/problems.yaml",
+ "commit": "9ccd48d72179f5645d494ea1e4fea89ee6216fe2",
+ "license": "Apache-2.0",
+ "problems": {
+  "1": {
+   "tags": [
+    "number theory",
+    "additive combinatorics"
+   ],
+   "prize": "$500",
+   "status": "disproved (Lean)"
+  },
+  "2": {
+   "tags": [
+    "number theory",
+    "covering systems"
+   ],
+   "prize": "$1000",
+   "status": "disproved (Lean)"
+  },
+  "3": {
+   "tags": [
+    "number theory",
+    "additive combinatorics",
+    "arithmetic progressions"
+   ],
+   "prize": "$5000",
+   "status": "open (Lean)"
+  },
+  "4": {
+   "tags": [
+    "number theory",
+    "primes"
+   ],
+   "prize": "$10000",
+   "status": "proved"
+  },
+  "5": {
+   "tags": [
+    "number theory",
+    "primes"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "6": {
+   "tags": [
+    "number theory",
+    "primes"
+   ],
+   "prize": "$100",
+   "status": "proved (Lean)"
+  },
+  "7": {
+   "tags": [
+    "number theory",
+    "covering systems"
+   ],
+   "prize": "$25",
+   "status": "verifiable"
+  },
+  "8": {
+   "tags": [
+    "number theory",
+    "covering systems"
+   ],
+   "prize": null,
+   "status": "disproved (Lean)"
+  },
+  "9": {
+   "tags": [
+    "number theory",
+    "additive basis",
+    "primes"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "10": {
+   "tags": [
+    "number theory",
+    "additive basis",
+    "primes"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "11": {
+   "tags": [
+    "number theory",
+    "additive basis"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "12": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "13": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": "$100",
+   "status": "proved (Lean)"
+  },
+  "14": {
+   "tags": [
+    "number theory",
+    "sidon sets",
+    "additive combinatorics"
+   ],
+   "prize": null,
+   "status": "solved (Lean)"
+  },
+  "15": {
+   "tags": [
+    "number theory",
+    "primes"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "16": {
+   "tags": [
+    "number theory",
+    "additive basis",
+    "primes"
+   ],
+   "prize": null,
+   "status": "disproved (Lean)"
+  },
+  "17": {
+   "tags": [
+    "number theory",
+    "primes"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "18": {
+   "tags": [
+    "number theory",
+    "divisors",
+    "factorials"
+   ],
+   "prize": "$250",
+   "status": "open"
+  },
+  "19": {
+   "tags": [
+    "graph theory",
+    "chromatic number"
+   ],
+   "prize": "$500",
+   "status": "decidable"
+  },
+  "20": {
+   "tags": [
+    "combinatorics"
+   ],
+   "prize": "$1000",
+   "status": "open"
+  },
+  "21": {
+   "tags": [
+    "combinatorics",
+    "intersecting family"
+   ],
+   "prize": "$500",
+   "status": "proved (Lean)"
+  },
+  "22": {
+   "tags": [
+    "graph theory"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "23": {
+   "tags": [
+    "graph theory"
+   ],
+   "prize": null,
+   "status": "falsifiable"
+  },
+  "24": {
+   "tags": [
+    "graph theory"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "25": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "26": {
+   "tags": [
+    "number theory",
+    "divisors"
+   ],
+   "prize": null,
+   "status": "disproved (Lean)"
+  },
+  "27": {
+   "tags": [
+    "number theory",
+    "covering systems"
+   ],
+   "prize": "$100",
+   "status": "disproved"
+  },
+  "28": {
+   "tags": [
+    "number theory",
+    "additive basis"
+   ],
+   "prize": "$500",
+   "status": "open"
+  },
+  "29": {
+   "tags": [
+    "number theory",
+    "additive basis"
+   ],
+   "prize": "$100",
+   "status": "proved (Lean)"
+  },
+  "30": {
+   "tags": [
+    "number theory",
+    "sidon sets",
+    "additive combinatorics"
+   ],
+   "prize": "$1000",
+   "status": "open"
+  },
+  "31": {
+   "tags": [
+    "number theory",
+    "additive basis"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "32": {
+   "tags": [
+    "number theory",
+    "additive basis"
+   ],
+   "prize": "$50",
+   "status": "open"
+  },
+  "33": {
+   "tags": [
+    "number theory",
+    "additive basis"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "34": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "disproved (Lean)"
+  },
+  "35": {
+   "tags": [
+    "number theory",
+    "additive basis"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "36": {
+   "tags": [
+    "number theory",
+    "additive combinatorics"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "37": {
+   "tags": [
+    "number theory",
+    "additive combinatorics"
+   ],
+   "prize": null,
+   "status": "disproved (Lean)"
+  },
+  "38": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "39": {
+   "tags": [
+    "number theory",
+    "sidon sets",
+    "additive combinatorics"
+   ],
+   "prize": "$500",
+   "status": "open"
+  },
+  "40": {
+   "tags": [
+    "number theory",
+    "additive basis"
+   ],
+   "prize": "$500",
+   "status": "open"
+  },
+  "41": {
+   "tags": [
+    "number theory",
+    "sidon sets",
+    "additive combinatorics"
+   ],
+   "prize": "$500",
+   "status": "open"
+  },
+  "42": {
+   "tags": [
+    "number theory",
+    "sidon sets",
+    "additive combinatorics"
+   ],
+   "prize": null,
+   "status": "solved (Lean)"
+  },
+  "43": {
+   "tags": [
+    "number theory",
+    "sidon sets",
+    "additive combinatorics"
+   ],
+   "prize": "$100",
+   "status": "disproved (Lean)"
+  },
+  "44": {
+   "tags": [
+    "number theory",
+    "sidon sets",
+    "additive combinatorics"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "45": {
+   "tags": [
+    "number theory",
+    "unit fractions",
+    "ramsey theory"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "46": {
+   "tags": [
+    "number theory",
+    "unit fractions",
+    "ramsey theory"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "47": {
+   "tags": [
+    "number theory",
+    "unit fractions"
+   ],
+   "prize": "$100",
+   "status": "proved (Lean)"
+  },
+  "48": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "49": {
+   "tags": [
+    "number theory",
+    "primes"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "50": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": "$250",
+   "status": "open"
+  },
+  "51": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "52": {
+   "tags": [
+    "number theory",
+    "additive combinatorics"
+   ],
+   "prize": "$250",
+   "status": "open"
+  },
+  "53": {
+   "tags": [
+    "number theory",
+    "additive combinatorics"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "54": {
+   "tags": [
+    "number theory",
+    "ramsey theory"
+   ],
+   "prize": "$100",
+   "status": "solved"
+  },
+  "55": {
+   "tags": [
+    "number theory",
+    "ramsey theory"
+   ],
+   "prize": "$250",
+   "status": "solved"
+  },
+  "56": {
+   "tags": [
+    "number theory",
+    "intersecting family"
+   ],
+   "prize": "$10",
+   "status": "disproved (Lean)"
+  },
+  "57": {
+   "tags": [
+    "graph theory",
+    "chromatic number",
+    "cycles"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "58": {
+   "tags": [
+    "graph theory",
+    "chromatic number",
+    "cycles"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "59": {
+   "tags": [
+    "graph theory",
+    "turan number"
+   ],
+   "prize": null,
+   "status": "disproved (Lean)"
+  },
+  "60": {
+   "tags": [
+    "graph theory",
+    "cycles"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "61": {
+   "tags": [
+    "graph theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "62": {
+   "tags": [
+    "graph theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "63": {
+   "tags": [
+    "graph theory",
+    "chromatic number",
+    "cycles"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "64": {
+   "tags": [
+    "graph theory",
+    "cycles"
+   ],
+   "prize": "$1000",
+   "status": "falsifiable"
+  },
+  "65": {
+   "tags": [
+    "graph theory",
+    "cycles"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "66": {
+   "tags": [
+    "number theory",
+    "additive basis"
+   ],
+   "prize": "$500",
+   "status": "open"
+  },
+  "67": {
+   "tags": [
+    "discrepancy"
+   ],
+   "prize": "$500",
+   "status": "proved"
+  },
+  "68": {
+   "tags": [
+    "number theory",
+    "irrationality"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "69": {
+   "tags": [
+    "number theory",
+    "irrationality"
+   ],
+   "prize": null,
+   "status": "proved"
+  },
+  "70": {
+   "tags": [
+    "graph theory",
+    "ramsey theory",
+    "set theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "71": {
+   "tags": [
+    "graph theory",
+    "cycles"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "72": {
+   "tags": [
+    "graph theory",
+    "cycles"
+   ],
+   "prize": "$100",
+   "status": "proved (Lean)"
+  },
+  "73": {
+   "tags": [
+    "graph theory"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "74": {
+   "tags": [
+    "graph theory",
+    "chromatic number",
+    "cycles"
+   ],
+   "prize": "$500",
+   "status": "disproved (Lean)"
+  },
+  "75": {
+   "tags": [
+    "graph theory",
+    "chromatic number"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "76": {
+   "tags": [
+    "graph theory",
+    "ramsey theory"
+   ],
+   "prize": null,
+   "status": "proved"
+  },
+  "77": {
+   "tags": [
+    "graph theory",
+    "ramsey theory"
+   ],
+   "prize": "$250",
+   "status": "open"
+  },
+  "78": {
+   "tags": [
+    "graph theory",
+    "ramsey theory"
+   ],
+   "prize": "$100",
+   "status": "open"
+  },
+  "79": {
+   "tags": [
+    "graph theory",
+    "ramsey theory"
+   ],
+   "prize": null,
+   "status": "proved"
+  },
+  "80": {
+   "tags": [
+    "graph theory",
+    "ramsey theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "81": {
+   "tags": [
+    "graph theory"
+   ],
+   "prize": null,
+   "status": "proved"
+  },
+  "82": {
+   "tags": [
+    "graph theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "83": {
+   "tags": [
+    "combinatorics"
+   ],
+   "prize": "$500",
+   "status": "proved (Lean)"
+  },
+  "84": {
+   "tags": [
+    "graph theory",
+    "cycles"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "85": {
+   "tags": [
+    "graph theory",
+    "ramsey theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "86": {
+   "tags": [
+    "graph theory"
+   ],
+   "prize": "$100",
+   "status": "open"
+  },
+  "87": {
+   "tags": [
+    "graph theory",
+    "ramsey theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "88": {
+   "tags": [
+    "graph theory",
+    "ramsey theory"
+   ],
+   "prize": "$100",
+   "status": "proved (Lean)"
+  },
+  "89": {
+   "tags": [
+    "geometry",
+    "distances"
+   ],
+   "prize": "$500",
+   "status": "open"
+  },
+  "90": {
+   "tags": [
+    "geometry",
+    "distances"
+   ],
+   "prize": "$500",
+   "status": "disproved (Lean)"
+  },
+  "91": {
+   "tags": [
+    "geometry",
+    "distances"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "92": {
+   "tags": [
+    "geometry",
+    "distances"
+   ],
+   "prize": "$500",
+   "status": "disproved"
+  },
+  "93": {
+   "tags": [
+    "geometry",
+    "convex",
+    "distances"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "94": {
+   "tags": [
+    "geometry",
+    "convex",
+    "distances"
+   ],
+   "prize": "£25",
+   "status": "proved (Lean)"
+  },
+  "95": {
+   "tags": [
+    "geometry",
+    "convex",
+    "distances"
+   ],
+   "prize": "$500",
+   "status": "proved (Lean)"
+  },
+  "96": {
+   "tags": [
+    "geometry",
+    "distances",
+    "convex"
+   ],
+   "prize": null,
+   "status": "disproved"
+  },
+  "97": {
+   "tags": [
+    "geometry",
+    "distances",
+    "convex"
+   ],
+   "prize": "$100",
+   "status": "disproved"
+  },
+  "98": {
+   "tags": [
+    "geometry",
+    "distances"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "99": {
+   "tags": [
+    "geometry",
+    "distances"
+   ],
+   "prize": "$100",
+   "status": "open"
+  },
+  "100": {
+   "tags": [
+    "geometry",
+    "distances"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "101": {
+   "tags": [
+    "geometry"
+   ],
+   "prize": "$100",
+   "status": "open"
+  },
+  "102": {
+   "tags": [
+    "geometry"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "103": {
+   "tags": [
+    "geometry",
+    "distances"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "104": {
+   "tags": [
+    "geometry"
+   ],
+   "prize": "$100",
+   "status": "open"
+  },
+  "105": {
+   "tags": [
+    "geometry"
+   ],
+   "prize": "$50",
+   "status": "disproved (Lean)"
+  },
+  "106": {
+   "tags": [
+    "geometry"
+   ],
+   "prize": null,
+   "status": "disproved (Lean)"
+  },
+  "107": {
+   "tags": [
+    "geometry",
+    "convex"
+   ],
+   "prize": "$500",
+   "status": "falsifiable"
+  },
+  "108": {
+   "tags": [
+    "graph theory",
+    "chromatic number",
+    "cycles"
+   ],
+   "prize": null,
+   "status": "disproved"
+  },
+  "109": {
+   "tags": [
+    "additive combinatorics"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "110": {
+   "tags": [
+    "graph theory",
+    "chromatic number",
+    "cycles"
+   ],
+   "prize": null,
+   "status": "disproved (Lean)"
+  },
+  "111": {
+   "tags": [
+    "graph theory",
+    "chromatic number",
+    "set theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "112": {
+   "tags": [
+    "graph theory",
+    "ramsey theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "113": {
+   "tags": [
+    "graph theory",
+    "turan number"
+   ],
+   "prize": "$500",
+   "status": "disproved (Lean)"
+  },
+  "114": {
+   "tags": [
+    "polynomials",
+    "analysis"
+   ],
+   "prize": "$250",
+   "status": "falsifiable"
+  },
+  "115": {
+   "tags": [
+    "polynomials",
+    "analysis"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "116": {
+   "tags": [
+    "polynomials",
+    "analysis"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "117": {
+   "tags": [
+    "group theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "118": {
+   "tags": [
+    "set theory",
+    "ramsey theory"
+   ],
+   "prize": null,
+   "status": "disproved"
+  },
+  "119": {
+   "tags": [
+    "analysis",
+    "polynomials"
+   ],
+   "prize": "$100",
+   "status": "solved (Lean)"
+  },
+  "120": {
+   "tags": [
+    "combinatorics"
+   ],
+   "prize": "$100",
+   "status": "open"
+  },
+  "121": {
+   "tags": [
+    "number theory",
+    "squares"
+   ],
+   "prize": null,
+   "status": "disproved (Lean)"
+  },
+  "122": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "123": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": "$250",
+   "status": "proved (Lean)"
+  },
+  "124": {
+   "tags": [
+    "number theory",
+    "base representations",
+    "complete sequences"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "125": {
+   "tags": [
+    "number theory",
+    "base representations"
+   ],
+   "prize": null,
+   "status": "disproved (Lean)"
+  },
+  "126": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": "$250",
+   "status": "proved (Lean)"
+  },
+  "127": {
+   "tags": [
+    "graph theory"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "128": {
+   "tags": [
+    "graph theory"
+   ],
+   "prize": "$250",
+   "status": "falsifiable"
+  },
+  "129": {
+   "tags": [
+    "graph theory",
+    "ramsey theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "130": {
+   "tags": [
+    "graph theory",
+    "chromatic number"
+   ],
+   "prize": null,
+   "status": "open (Lean)"
+  },
+  "131": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "disproved"
+  },
+  "132": {
+   "tags": [
+    "distances"
+   ],
+   "prize": "$100",
+   "status": "open"
+  },
+  "133": {
+   "tags": [
+    "graph theory"
+   ],
+   "prize": null,
+   "status": "disproved (Lean)"
+  },
+  "134": {
+   "tags": [
+    "graph theory"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "135": {
+   "tags": [
+    "distances",
+    "geometry"
+   ],
+   "prize": "$250",
+   "status": "disproved (Lean)"
+  },
+  "136": {
+   "tags": [
+    "graph theory"
+   ],
+   "prize": null,
+   "status": "solved (Lean)"
+  },
+  "137": {
+   "tags": [
+    "number theory",
+    "powerful"
+   ],
+   "prize": null,
+   "status": "verifiable"
+  },
+  "138": {
+   "tags": [
+    "additive combinatorics"
+   ],
+   "prize": "$500",
+   "status": "open (Lean)"
+  },
+  "139": {
+   "tags": [
+    "additive combinatorics",
+    "arithmetic progressions"
+   ],
+   "prize": "$1000",
+   "status": "proved (Lean)"
+  },
+  "140": {
+   "tags": [
+    "additive combinatorics",
+    "arithmetic progressions"
+   ],
+   "prize": "$500",
+   "status": "proved (Lean)"
+  },
+  "141": {
+   "tags": [
+    "additive combinatorics",
+    "primes",
+    "arithmetic progressions"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "142": {
+   "tags": [
+    "additive combinatorics",
+    "arithmetic progressions"
+   ],
+   "prize": "$10000",
+   "status": "open"
+  },
+  "143": {
+   "tags": [
+    "primitive sets"
+   ],
+   "prize": "$500",
+   "status": "solved"
+  },
+  "144": {
+   "tags": [
+    "number theory",
+    "divisors"
+   ],
+   "prize": "$250",
+   "status": "proved (Lean)"
+  },
+  "145": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "146": {
+   "tags": [
+    "graph theory",
+    "turan number"
+   ],
+   "prize": "$500",
+   "status": "disproved (Lean)"
+  },
+  "147": {
+   "tags": [
+    "graph theory",
+    "turan number"
+   ],
+   "prize": "$500",
+   "status": "disproved (Lean)"
+  },
+  "148": {
+   "tags": [
+    "number theory",
+    "unit fractions"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "149": {
+   "tags": [
+    "graph theory"
+   ],
+   "prize": null,
+   "status": "falsifiable"
+  },
+  "150": {
+   "tags": [
+    "graph theory"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "151": {
+   "tags": [
+    "graph theory"
+   ],
+   "prize": null,
+   "status": "falsifiable"
+  },
+  "152": {
+   "tags": [
+    "sidon sets"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "153": {
+   "tags": [
+    "sidon sets"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "154": {
+   "tags": [
+    "sidon sets"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "155": {
+   "tags": [
+    "additive combinatorics",
+    "sidon sets"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "156": {
+   "tags": [
+    "sidon sets"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "157": {
+   "tags": [
+    "sidon sets"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "158": {
+   "tags": [
+    "sidon sets"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "159": {
+   "tags": [
+    "graph theory",
+    "ramsey theory"
+   ],
+   "prize": "$100",
+   "status": "open"
+  },
+  "160": {
+   "tags": [
+    "additive combinatorics",
+    "arithmetic progressions"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "161": {
+   "tags": [
+    "combinatorics",
+    "ramsey theory",
+    "discrepancy",
+    "hypergraphs"
+   ],
+   "prize": "$500",
+   "status": "open"
+  },
+  "162": {
+   "tags": [
+    "combinatorics",
+    "ramsey theory",
+    "discrepancy"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "163": {
+   "tags": [
+    "graph theory",
+    "ramsey theory"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "164": {
+   "tags": [
+    "number theory",
+    "primitive sets"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "165": {
+   "tags": [
+    "graph theory",
+    "ramsey theory"
+   ],
+   "prize": "$250",
+   "status": "open"
+  },
+  "166": {
+   "tags": [
+    "graph theory",
+    "ramsey theory"
+   ],
+   "prize": "$250",
+   "status": "proved (Lean)"
+  },
+  "167": {
+   "tags": [
+    "graph theory"
+   ],
+   "prize": null,
+   "status": "falsifiable"
+  },
+  "168": {
+   "tags": [
+    "additive combinatorics"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "169": {
+   "tags": [
+    "additive combinatorics",
+    "arithmetic progressions"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "170": {
+   "tags": [
+    "additive combinatorics"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "171": {
+   "tags": [
+    "additive combinatorics",
+    "combinatorics"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "172": {
+   "tags": [
+    "additive combinatorics",
+    "ramsey theory"
+   ],
+   "prize": null,
+   "status": "open (Lean)"
+  },
+  "173": {
+   "tags": [
+    "geometry",
+    "ramsey theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "174": {
+   "tags": [
+    "geometry",
+    "ramsey theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "175": {
+   "tags": [
+    "number theory",
+    "binomial coefficients"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "176": {
+   "tags": [
+    "additive combinatorics",
+    "arithmetic progressions",
+    "discrepancy"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "177": {
+   "tags": [
+    "discrepancy",
+    "arithmetic progressions"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "178": {
+   "tags": [
+    "discrepancy"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "179": {
+   "tags": [
+    "additive combinatorics",
+    "arithmetic progressions"
+   ],
+   "prize": null,
+   "status": "proved"
+  },
+  "180": {
+   "tags": [
+    "graph theory",
+    "turan number"
+   ],
+   "prize": null,
+   "status": "disproved (Lean)"
+  },
+  "181": {
+   "tags": [
+    "graph theory",
+    "ramsey theory"
+   ],
+   "prize": null,
+   "status": "open (Lean)"
+  },
+  "182": {
+   "tags": [
+    "graph theory"
+   ],
+   "prize": "$100",
+   "status": "proved"
+  },
+  "183": {
+   "tags": [
+    "graph theory",
+    "ramsey theory"
+   ],
+   "prize": "$250",
+   "status": "solved (Lean)"
+  },
+  "184": {
+   "tags": [
+    "graph theory",
+    "cycles"
+   ],
+   "prize": null,
+   "status": "open (Lean)"
+  },
+  "185": {
+   "tags": [
+    "additive combinatorics"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "186": {
+   "tags": [
+    "additive combinatorics"
+   ],
+   "prize": null,
+   "status": "solved"
+  },
+  "187": {
+   "tags": [
+    "additive combinatorics",
+    "ramsey theory",
+    "arithmetic progressions"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "188": {
+   "tags": [
+    "geometry",
+    "ramsey theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "189": {
+   "tags": [
+    "geometry",
+    "ramsey theory"
+   ],
+   "prize": null,
+   "status": "disproved (Lean)"
+  },
+  "190": {
+   "tags": [
+    "additive combinatorics",
+    "arithmetic progressions"
+   ],
+   "prize": null,
+   "status": "solved (Lean)"
+  },
+  "191": {
+   "tags": [
+    "combinatorics",
+    "ramsey theory"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "192": {
+   "tags": [
+    "arithmetic progressions",
+    "combinatorics"
+   ],
+   "prize": null,
+   "status": "solved (Lean)"
+  },
+  "193": {
+   "tags": [
+    "geometry"
+   ],
+   "prize": null,
+   "status": "disproved (Lean)"
+  },
+  "194": {
+   "tags": [
+    "arithmetic progressions"
+   ],
+   "prize": null,
+   "status": "disproved (Lean)"
+  },
+  "195": {
+   "tags": [
+    "arithmetic progressions"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "196": {
+   "tags": [
+    "arithmetic progressions"
+   ],
+   "prize": null,
+   "status": "disproved (Lean)"
+  },
+  "197": {
+   "tags": [
+    "arithmetic progressions"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "198": {
+   "tags": [
+    "additive combinatorics",
+    "sidon sets",
+    "arithmetic progressions"
+   ],
+   "prize": null,
+   "status": "disproved (Lean)"
+  },
+  "199": {
+   "tags": [
+    "arithmetic progressions"
+   ],
+   "prize": null,
+   "status": "disproved (Lean)"
+  },
+  "200": {
+   "tags": [
+    "primes",
+    "arithmetic progressions"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "201": {
+   "tags": [
+    "additive combinatorics",
+    "arithmetic progressions"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "202": {
+   "tags": [
+    "covering systems"
+   ],
+   "prize": null,
+   "status": "solved (Lean)"
+  },
+  "203": {
+   "tags": [
+    "primes",
+    "covering systems"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "204": {
+   "tags": [
+    "covering systems",
+    "divisors"
+   ],
+   "prize": null,
+   "status": "disproved (Lean)"
+  },
+  "205": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "disproved (Lean)"
+  },
+  "206": {
+   "tags": [
+    "number theory",
+    "unit fractions"
+   ],
+   "prize": null,
+   "status": "disproved (Lean)"
+  },
+  "207": {
+   "tags": [
+    "combinatorics",
+    "hypergraphs"
+   ],
+   "prize": null,
+   "status": "proved"
+  },
+  "208": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "209": {
+   "tags": [
+    "geometry"
+   ],
+   "prize": null,
+   "status": "disproved (Lean)"
+  },
+  "210": {
+   "tags": [
+    "geometry"
+   ],
+   "prize": null,
+   "status": "proved"
+  },
+  "211": {
+   "tags": [
+    "geometry"
+   ],
+   "prize": "$100",
+   "status": "proved (Lean)"
+  },
+  "212": {
+   "tags": [
+    "geometry",
+    "distances"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "213": {
+   "tags": [
+    "geometry",
+    "distances"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "214": {
+   "tags": [
+    "geometry",
+    "distances",
+    "ramsey theory"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "215": {
+   "tags": [
+    "geometry"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "216": {
+   "tags": [
+    "geometry",
+    "convex"
+   ],
+   "prize": null,
+   "status": "disproved"
+  },
+  "217": {
+   "tags": [
+    "geometry",
+    "distances"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "218": {
+   "tags": [
+    "number theory",
+    "primes"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "219": {
+   "tags": [
+    "number theory",
+    "additive combinatorics",
+    "primes",
+    "arithmetic progressions"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "220": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": "$500",
+   "status": "proved (Lean)"
+  },
+  "221": {
+   "tags": [
+    "number theory",
+    "additive basis"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "222": {
+   "tags": [
+    "number theory",
+    "squares"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "223": {
+   "tags": [
+    "geometry",
+    "distances"
+   ],
+   "prize": null,
+   "status": "solved"
+  },
+  "224": {
+   "tags": [
+    "geometry"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "225": {
+   "tags": [
+    "analysis"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "226": {
+   "tags": [
+    "analysis"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "227": {
+   "tags": [
+    "analysis"
+   ],
+   "prize": null,
+   "status": "disproved"
+  },
+  "228": {
+   "tags": [
+    "analysis",
+    "polynomials"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "229": {
+   "tags": [
+    "analysis",
+    "iterated functions"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "230": {
+   "tags": [
+    "analysis",
+    "polynomials"
+   ],
+   "prize": null,
+   "status": "disproved (Lean)"
+  },
+  "231": {
+   "tags": [
+    "combinatorics"
+   ],
+   "prize": null,
+   "status": "disproved (Lean)"
+  },
+  "232": {
+   "tags": [
+    "geometry",
+    "distances"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "233": {
+   "tags": [
+    "number theory",
+    "primes"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "234": {
+   "tags": [
+    "number theory",
+    "primes"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "235": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "236": {
+   "tags": [
+    "number theory",
+    "primes"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "237": {
+   "tags": [
+    "number theory",
+    "primes"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "238": {
+   "tags": [
+    "number theory",
+    "primes"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "239": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "240": {
+   "tags": [
+    "number theory",
+    "primes"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "241": {
+   "tags": [
+    "additive combinatorics",
+    "sidon sets"
+   ],
+   "prize": "$100",
+   "status": "open"
+  },
+  "242": {
+   "tags": [
+    "number theory",
+    "unit fractions"
+   ],
+   "prize": null,
+   "status": "falsifiable"
+  },
+  "243": {
+   "tags": [
+    "number theory",
+    "irrationality"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "244": {
+   "tags": [
+    "number theory",
+    "primes"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "245": {
+   "tags": [
+    "additive combinatorics"
+   ],
+   "prize": null,
+   "status": "proved"
+  },
+  "246": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "247": {
+   "tags": [
+    "number theory",
+    "irrationality"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "248": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "249": {
+   "tags": [
+    "number theory",
+    "irrationality"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "250": {
+   "tags": [
+    "number theory",
+    "irrationality"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "251": {
+   "tags": [
+    "number theory",
+    "irrationality"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "252": {
+   "tags": [
+    "number theory",
+    "irrationality"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "253": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "disproved (Lean)"
+  },
+  "254": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "open (Lean)"
+  },
+  "255": {
+   "tags": [
+    "discrepancy"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "256": {
+   "tags": [
+    "analysis"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "257": {
+   "tags": [
+    "irrationality"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "258": {
+   "tags": [
+    "irrationality"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "259": {
+   "tags": [
+    "irrationality"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "260": {
+   "tags": [
+    "irrationality"
+   ],
+   "prize": null,
+   "status": "open (Lean)"
+  },
+  "261": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "262": {
+   "tags": [
+    "irrationality"
+   ],
+   "prize": null,
+   "status": "solved (Lean)"
+  },
+  "263": {
+   "tags": [
+    "irrationality"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "264": {
+   "tags": [
+    "irrationality"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "265": {
+   "tags": [
+    "irrationality"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "266": {
+   "tags": [
+    "irrationality"
+   ],
+   "prize": null,
+   "status": "disproved (Lean)"
+  },
+  "267": {
+   "tags": [
+    "irrationality"
+   ],
+   "prize": null,
+   "status": "open (Lean)"
+  },
+  "268": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "269": {
+   "tags": [
+    "irrationality"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "270": {
+   "tags": [
+    "irrationality"
+   ],
+   "prize": null,
+   "status": "disproved (Lean)"
+  },
+  "271": {
+   "tags": [
+    "additive combinatorics",
+    "arithmetic progressions"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "272": {
+   "tags": [
+    "additive combinatorics",
+    "arithmetic progressions"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "273": {
+   "tags": [
+    "number theory",
+    "covering systems"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "274": {
+   "tags": [
+    "group theory",
+    "covering systems"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "275": {
+   "tags": [
+    "number theory",
+    "covering systems"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "276": {
+   "tags": [
+    "number theory",
+    "covering systems"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "277": {
+   "tags": [
+    "number theory",
+    "covering systems"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "278": {
+   "tags": [
+    "number theory",
+    "covering systems"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "279": {
+   "tags": [
+    "number theory",
+    "covering systems",
+    "primes"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "280": {
+   "tags": [
+    "number theory",
+    "covering systems"
+   ],
+   "prize": null,
+   "status": "disproved (Lean)"
+  },
+  "281": {
+   "tags": [
+    "number theory",
+    "covering systems"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "282": {
+   "tags": [
+    "number theory",
+    "unit fractions"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "283": {
+   "tags": [
+    "number theory",
+    "unit fractions"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "284": {
+   "tags": [
+    "number theory",
+    "unit fractions"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "285": {
+   "tags": [
+    "number theory",
+    "unit fractions"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "286": {
+   "tags": [
+    "number theory",
+    "unit fractions"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "287": {
+   "tags": [
+    "number theory",
+    "unit fractions"
+   ],
+   "prize": null,
+   "status": "falsifiable"
+  },
+  "288": {
+   "tags": [
+    "number theory",
+    "unit fractions"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "289": {
+   "tags": [
+    "number theory",
+    "unit fractions"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "290": {
+   "tags": [
+    "number theory",
+    "unit fractions"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "291": {
+   "tags": [
+    "number theory",
+    "unit fractions"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "292": {
+   "tags": [
+    "number theory",
+    "unit fractions"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "293": {
+   "tags": [
+    "number theory",
+    "unit fractions"
+   ],
+   "prize": null,
+   "status": "solved"
+  },
+  "294": {
+   "tags": [
+    "number theory",
+    "unit fractions"
+   ],
+   "prize": null,
+   "status": "proved"
+  },
+  "295": {
+   "tags": [
+    "number theory",
+    "unit fractions"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "296": {
+   "tags": [
+    "number theory",
+    "unit fractions"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "297": {
+   "tags": [
+    "number theory",
+    "unit fractions"
+   ],
+   "prize": null,
+   "status": "solved"
+  },
+  "298": {
+   "tags": [
+    "number theory",
+    "unit fractions"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "299": {
+   "tags": [
+    "number theory",
+    "unit fractions"
+   ],
+   "prize": null,
+   "status": "disproved (Lean)"
+  },
+  "300": {
+   "tags": [
+    "number theory",
+    "unit fractions"
+   ],
+   "prize": null,
+   "status": "solved (Lean)"
+  },
+  "301": {
+   "tags": [
+    "number theory",
+    "unit fractions"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "302": {
+   "tags": [
+    "number theory",
+    "unit fractions"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "303": {
+   "tags": [
+    "number theory",
+    "unit fractions"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "304": {
+   "tags": [
+    "number theory",
+    "unit fractions"
+   ],
+   "prize": null,
+   "status": "proved"
+  },
+  "305": {
+   "tags": [
+    "number theory",
+    "unit fractions"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "306": {
+   "tags": [
+    "number theory",
+    "unit fractions"
+   ],
+   "prize": null,
+   "status": "open (Lean)"
+  },
+  "307": {
+   "tags": [
+    "number theory",
+    "unit fractions"
+   ],
+   "prize": null,
+   "status": "verifiable"
+  },
+  "308": {
+   "tags": [
+    "number theory",
+    "unit fractions"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "309": {
+   "tags": [
+    "number theory",
+    "unit fractions"
+   ],
+   "prize": null,
+   "status": "disproved (Lean)"
+  },
+  "310": {
+   "tags": [
+    "number theory",
+    "unit fractions"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "311": {
+   "tags": [
+    "number theory",
+    "unit fractions"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "312": {
+   "tags": [
+    "number theory",
+    "unit fractions"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "313": {
+   "tags": [
+    "number theory",
+    "unit fractions"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "314": {
+   "tags": [
+    "number theory",
+    "unit fractions"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "315": {
+   "tags": [
+    "number theory",
+    "unit fractions"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "316": {
+   "tags": [
+    "number theory",
+    "unit fractions"
+   ],
+   "prize": null,
+   "status": "disproved (Lean)"
+  },
+  "317": {
+   "tags": [
+    "number theory",
+    "unit fractions"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "318": {
+   "tags": [
+    "number theory",
+    "unit fractions"
+   ],
+   "prize": null,
+   "status": "solved (Lean)"
+  },
+  "319": {
+   "tags": [
+    "number theory",
+    "unit fractions"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "320": {
+   "tags": [
+    "number theory",
+    "unit fractions"
+   ],
+   "prize": null,
+   "status": "solved"
+  },
+  "321": {
+   "tags": [
+    "number theory",
+    "unit fractions"
+   ],
+   "prize": null,
+   "status": "solved"
+  },
+  "322": {
+   "tags": [
+    "number theory",
+    "powers"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "323": {
+   "tags": [
+    "number theory",
+    "powers"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "324": {
+   "tags": [
+    "number theory",
+    "powers",
+    "sidon sets"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "325": {
+   "tags": [
+    "number theory",
+    "powers"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "326": {
+   "tags": [
+    "number theory",
+    "additive basis"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "327": {
+   "tags": [
+    "number theory",
+    "unit fractions"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "328": {
+   "tags": [
+    "number theory",
+    "additive combinatorics"
+   ],
+   "prize": null,
+   "status": "disproved (Lean)"
+  },
+  "329": {
+   "tags": [
+    "number theory",
+    "sidon sets"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "330": {
+   "tags": [
+    "number theory",
+    "additive basis"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "331": {
+   "tags": [
+    "number theory",
+    "additive combinatorics"
+   ],
+   "prize": null,
+   "status": "disproved (Lean)"
+  },
+  "332": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "333": {
+   "tags": [
+    "number theory",
+    "additive basis"
+   ],
+   "prize": null,
+   "status": "disproved (Lean)"
+  },
+  "334": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "335": {
+   "tags": [
+    "number theory",
+    "additive combinatorics"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "336": {
+   "tags": [
+    "number theory",
+    "additive basis"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "337": {
+   "tags": [
+    "number theory",
+    "additive combinatorics",
+    "additive basis"
+   ],
+   "prize": null,
+   "status": "disproved (Lean)"
+  },
+  "338": {
+   "tags": [
+    "number theory",
+    "additive basis"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "339": {
+   "tags": [
+    "number theory",
+    "additive basis"
+   ],
+   "prize": null,
+   "status": "proved"
+  },
+  "340": {
+   "tags": [
+    "number theory",
+    "additive combinatorics",
+    "sidon sets"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "341": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "open (Lean)"
+  },
+  "342": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "343": {
+   "tags": [
+    "number theory",
+    "complete sequences"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "344": {
+   "tags": [
+    "number theory",
+    "complete sequences"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "345": {
+   "tags": [
+    "number theory",
+    "complete sequences"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "346": {
+   "tags": [
+    "number theory",
+    "complete sequences"
+   ],
+   "prize": null,
+   "status": "solved"
+  },
+  "347": {
+   "tags": [
+    "number theory",
+    "complete sequences"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "348": {
+   "tags": [
+    "number theory",
+    "complete sequences"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "349": {
+   "tags": [
+    "number theory",
+    "complete sequences"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "350": {
+   "tags": [
+    "number theory",
+    "additive combinatorics"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "351": {
+   "tags": [
+    "number theory",
+    "complete sequences"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "352": {
+   "tags": [
+    "geometry"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "353": {
+   "tags": [
+    "geometry"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "354": {
+   "tags": [
+    "number theory",
+    "complete sequences"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "355": {
+   "tags": [
+    "number theory",
+    "unit fractions"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "356": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "357": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "358": {
+   "tags": [
+    "number theory",
+    "additive basis",
+    "primes"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "359": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "360": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "solved"
+  },
+  "361": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "362": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "363": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "disproved (Lean)"
+  },
+  "364": {
+   "tags": [
+    "number theory",
+    "powerful"
+   ],
+   "prize": null,
+   "status": "verifiable"
+  },
+  "365": {
+   "tags": [
+    "number theory",
+    "powerful"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "366": {
+   "tags": [
+    "number theory",
+    "powerful"
+   ],
+   "prize": null,
+   "status": "verifiable"
+  },
+  "367": {
+   "tags": [
+    "number theory",
+    "powerful"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "368": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "369": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "370": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "371": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "open (Lean)"
+  },
+  "372": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "proved"
+  },
+  "373": {
+   "tags": [
+    "number theory",
+    "factorials"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "374": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "375": {
+   "tags": [
+    "number theory",
+    "primes"
+   ],
+   "prize": null,
+   "status": "falsifiable"
+  },
+  "376": {
+   "tags": [
+    "number theory",
+    "binomial coefficients",
+    "base representations"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "377": {
+   "tags": [
+    "number theory",
+    "binomial coefficients"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "378": {
+   "tags": [
+    "number theory",
+    "binomial coefficients"
+   ],
+   "prize": null,
+   "status": "proved"
+  },
+  "379": {
+   "tags": [
+    "number theory",
+    "binomial coefficients"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "380": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "proved"
+  },
+  "381": {
+   "tags": [
+    "number theory",
+    "divisors"
+   ],
+   "prize": null,
+   "status": "disproved"
+  },
+  "382": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "383": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "384": {
+   "tags": [
+    "number theory",
+    "binomial coefficients"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "385": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "386": {
+   "tags": [
+    "number theory",
+    "binomial coefficients"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "387": {
+   "tags": [
+    "number theory",
+    "binomial coefficients"
+   ],
+   "prize": null,
+   "status": "solved"
+  },
+  "388": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "389": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "390": {
+   "tags": [
+    "number theory",
+    "factorials"
+   ],
+   "prize": null,
+   "status": "open (Lean)"
+  },
+  "391": {
+   "tags": [
+    "number theory",
+    "factorials"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "392": {
+   "tags": [
+    "number theory",
+    "factorials"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "393": {
+   "tags": [
+    "number theory",
+    "factorials"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "394": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "open (Lean)"
+  },
+  "395": {
+   "tags": [
+    "analysis"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "396": {
+   "tags": [
+    "number theory",
+    "binomial coefficients"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "397": {
+   "tags": [
+    "number theory",
+    "binomial coefficients"
+   ],
+   "prize": null,
+   "status": "disproved (Lean)"
+  },
+  "398": {
+   "tags": [
+    "number theory",
+    "factorials"
+   ],
+   "prize": null,
+   "status": "falsifiable"
+  },
+  "399": {
+   "tags": [
+    "number theory",
+    "factorials"
+   ],
+   "prize": null,
+   "status": "disproved (Lean)"
+  },
+  "400": {
+   "tags": [
+    "number theory",
+    "factorials"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "401": {
+   "tags": [
+    "number theory",
+    "factorials"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "402": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "proved"
+  },
+  "403": {
+   "tags": [
+    "number theory",
+    "factorials"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "404": {
+   "tags": [
+    "number theory",
+    "factorials"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "405": {
+   "tags": [
+    "number theory",
+    "factorials"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "406": {
+   "tags": [
+    "number theory",
+    "base representations"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "407": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "408": {
+   "tags": [
+    "number theory",
+    "iterated functions"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "409": {
+   "tags": [
+    "number theory",
+    "iterated functions"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "410": {
+   "tags": [
+    "number theory",
+    "iterated functions"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "411": {
+   "tags": [
+    "number theory",
+    "iterated functions"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "412": {
+   "tags": [
+    "number theory",
+    "iterated functions"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "413": {
+   "tags": [
+    "number theory",
+    "iterated functions"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "414": {
+   "tags": [
+    "number theory",
+    "iterated functions"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "415": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "416": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "417": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "418": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "419": {
+   "tags": [
+    "number theory",
+    "factorials"
+   ],
+   "prize": null,
+   "status": "solved (Lean)"
+  },
+  "420": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "421": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "solved (Lean)"
+  },
+  "422": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "423": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "424": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "open (Lean)"
+  },
+  "425": {
+   "tags": [
+    "number theory",
+    "sidon sets"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "426": {
+   "tags": [
+    "graph theory"
+   ],
+   "prize": "$25",
+   "status": "disproved (Lean)"
+  },
+  "427": {
+   "tags": [
+    "number theory",
+    "primes"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "428": {
+   "tags": [
+    "number theory",
+    "primes"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "429": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "disproved (Lean)"
+  },
+  "430": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "431": {
+   "tags": [
+    "number theory",
+    "primes"
+   ],
+   "prize": null,
+   "status": "open (Lean)"
+  },
+  "432": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "433": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "434": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "435": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "436": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "437": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "438": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "solved (Lean)"
+  },
+  "439": {
+   "tags": [
+    "number theory",
+    "ramsey theory"
+   ],
+   "prize": null,
+   "status": "proved"
+  },
+  "440": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "solved (Lean)"
+  },
+  "441": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "disproved (Lean)"
+  },
+  "442": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "disproved (Lean)"
+  },
+  "443": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "444": {
+   "tags": [
+    "number theory",
+    "divisors"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "445": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "446": {
+   "tags": [
+    "number theory",
+    "divisors"
+   ],
+   "prize": null,
+   "status": "solved"
+  },
+  "447": {
+   "tags": [
+    "combinatorics"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "448": {
+   "tags": [
+    "number theory",
+    "divisors"
+   ],
+   "prize": null,
+   "status": "disproved (Lean)"
+  },
+  "449": {
+   "tags": [
+    "number theory",
+    "divisors"
+   ],
+   "prize": null,
+   "status": "disproved"
+  },
+  "450": {
+   "tags": [
+    "number theory",
+    "divisors"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "451": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "452": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "453": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "disproved (Lean)"
+  },
+  "454": {
+   "tags": [
+    "number theory",
+    "primes"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "455": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "456": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "457": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "458": {
+   "tags": [
+    "number theory",
+    "primes"
+   ],
+   "prize": null,
+   "status": "falsifiable"
+  },
+  "459": {
+   "tags": [
+    "number theory",
+    "primes"
+   ],
+   "prize": null,
+   "status": "solved (Lean)"
+  },
+  "460": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "461": {
+   "tags": [
+    "number theory",
+    "primes"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "462": {
+   "tags": [
+    "number theory",
+    "primes"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "463": {
+   "tags": [
+    "number theory",
+    "primes"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "464": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "465": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "proved"
+  },
+  "466": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "467": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "468": {
+   "tags": [
+    "number theory",
+    "divisors"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "469": {
+   "tags": [
+    "number theory",
+    "divisors"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "470": {
+   "tags": [
+    "number theory",
+    "divisors"
+   ],
+   "prize": "$10",
+   "status": "open"
+  },
+  "471": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "proved"
+  },
+  "472": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "473": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "474": {
+   "tags": [
+    "set theory",
+    "ramsey theory"
+   ],
+   "prize": "$100",
+   "status": "not provable"
+  },
+  "475": {
+   "tags": [
+    "number theory",
+    "additive combinatorics"
+   ],
+   "prize": null,
+   "status": "decidable"
+  },
+  "476": {
+   "tags": [
+    "number theory",
+    "additive combinatorics"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "477": {
+   "tags": [
+    "number theory",
+    "sidon sets"
+   ],
+   "prize": null,
+   "status": "solved (Lean)"
+  },
+  "478": {
+   "tags": [
+    "number theory",
+    "factorials"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "479": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "480": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "481": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "482": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "solved (Lean)"
+  },
+  "483": {
+   "tags": [
+    "number theory",
+    "additive combinatorics",
+    "ramsey theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "484": {
+   "tags": [
+    "number theory",
+    "additive combinatorics",
+    "ramsey theory"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "485": {
+   "tags": [
+    "analysis",
+    "polynomials"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "486": {
+   "tags": [
+    "number theory",
+    "primitive sets"
+   ],
+   "prize": null,
+   "status": "open (Lean)"
+  },
+  "487": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "488": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "falsifiable"
+  },
+  "489": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "open (Lean)"
+  },
+  "490": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "491": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "492": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "disproved"
+  },
+  "493": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "494": {
+   "tags": [
+    "analysis",
+    "additive combinatorics"
+   ],
+   "prize": null,
+   "status": "proved"
+  },
+  "495": {
+   "tags": [
+    "diophantine approximation",
+    "number theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "496": {
+   "tags": [
+    "number theory",
+    "diophantine approximation"
+   ],
+   "prize": null,
+   "status": "proved"
+  },
+  "497": {
+   "tags": [
+    "combinatorics"
+   ],
+   "prize": null,
+   "status": "solved (Lean)"
+  },
+  "498": {
+   "tags": [
+    "combinatorics",
+    "analysis"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "499": {
+   "tags": [
+    "combinatorics"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "500": {
+   "tags": [
+    "graph theory",
+    "hypergraphs",
+    "turan number"
+   ],
+   "prize": "$500",
+   "status": "open"
+  },
+  "501": {
+   "tags": [
+    "combinatorics",
+    "set theory"
+   ],
+   "prize": null,
+   "status": "not disprovable"
+  },
+  "502": {
+   "tags": [
+    "geometry",
+    "distances"
+   ],
+   "prize": null,
+   "status": "solved (Lean)"
+  },
+  "503": {
+   "tags": [
+    "geometry",
+    "distances"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "504": {
+   "tags": [
+    "geometry"
+   ],
+   "prize": null,
+   "status": "solved"
+  },
+  "505": {
+   "tags": [
+    "geometry"
+   ],
+   "prize": null,
+   "status": "disproved (Lean)"
+  },
+  "506": {
+   "tags": [
+    "geometry"
+   ],
+   "prize": null,
+   "status": "decidable"
+  },
+  "507": {
+   "tags": [
+    "geometry"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "508": {
+   "tags": [
+    "geometry",
+    "ramsey theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "509": {
+   "tags": [
+    "analysis",
+    "polynomials"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "510": {
+   "tags": [
+    "analysis"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "511": {
+   "tags": [
+    "analysis"
+   ],
+   "prize": null,
+   "status": "disproved"
+  },
+  "512": {
+   "tags": [
+    "analysis"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "513": {
+   "tags": [
+    "analysis"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "514": {
+   "tags": [
+    "analysis"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "515": {
+   "tags": [
+    "analysis"
+   ],
+   "prize": null,
+   "status": "proved"
+  },
+  "516": {
+   "tags": [
+    "analysis"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "517": {
+   "tags": [
+    "analysis"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "518": {
+   "tags": [
+    "graph theory",
+    "ramsey theory"
+   ],
+   "prize": null,
+   "status": "proved"
+  },
+  "519": {
+   "tags": [
+    "analysis"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "520": {
+   "tags": [
+    "number theory",
+    "probability"
+   ],
+   "prize": null,
+   "status": "open (Lean)"
+  },
+  "521": {
+   "tags": [
+    "analysis",
+    "polynomials",
+    "probability"
+   ],
+   "prize": null,
+   "status": "open (Lean)"
+  },
+  "522": {
+   "tags": [
+    "analysis",
+    "polynomials",
+    "probability"
+   ],
+   "prize": null,
+   "status": "open (Lean)"
+  },
+  "523": {
+   "tags": [
+    "analysis",
+    "probability",
+    "polynomials"
+   ],
+   "prize": null,
+   "status": "proved"
+  },
+  "524": {
+   "tags": [
+    "analysis",
+    "probability",
+    "polynomials"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "525": {
+   "tags": [
+    "analysis",
+    "probability",
+    "polynomials"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "526": {
+   "tags": [
+    "probability",
+    "geometry"
+   ],
+   "prize": null,
+   "status": "solved"
+  },
+  "527": {
+   "tags": [
+    "analysis",
+    "probability"
+   ],
+   "prize": null,
+   "status": "proved"
+  },
+  "528": {
+   "tags": [
+    "geometry"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "529": {
+   "tags": [
+    "geometry",
+    "probability"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "530": {
+   "tags": [
+    "number theory",
+    "sidon sets"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "531": {
+   "tags": [
+    "number theory",
+    "ramsey theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "532": {
+   "tags": [
+    "number theory",
+    "ramsey theory"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "533": {
+   "tags": [
+    "graph theory"
+   ],
+   "prize": null,
+   "status": "disproved (Lean)"
+  },
+  "534": {
+   "tags": [
+    "number theory",
+    "intersecting family"
+   ],
+   "prize": null,
+   "status": "solved (Lean)"
+  },
+  "535": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "536": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "537": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "disproved (Lean)"
+  },
+  "538": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "539": {
+   "tags": [
+    "number theory",
+    "additive combinatorics"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "540": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "541": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "542": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "solved (Lean)"
+  },
+  "543": {
+   "tags": [
+    "number theory",
+    "group theory"
+   ],
+   "prize": null,
+   "status": "disproved"
+  },
+  "544": {
+   "tags": [
+    "graph theory",
+    "ramsey theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "545": {
+   "tags": [
+    "graph theory",
+    "ramsey theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "546": {
+   "tags": [
+    "graph theory",
+    "ramsey theory"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "547": {
+   "tags": [
+    "graph theory",
+    "ramsey theory"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "548": {
+   "tags": [
+    "graph theory"
+   ],
+   "prize": "$100",
+   "status": "proved (Lean)"
+  },
+  "549": {
+   "tags": [
+    "graph theory",
+    "ramsey theory"
+   ],
+   "prize": null,
+   "status": "disproved"
+  },
+  "550": {
+   "tags": [
+    "graph theory",
+    "ramsey theory"
+   ],
+   "prize": null,
+   "status": "open (Lean)"
+  },
+  "551": {
+   "tags": [
+    "graph theory",
+    "ramsey theory"
+   ],
+   "prize": null,
+   "status": "decidable"
+  },
+  "552": {
+   "tags": [
+    "graph theory",
+    "ramsey theory"
+   ],
+   "prize": "$100",
+   "status": "open"
+  },
+  "553": {
+   "tags": [
+    "graph theory",
+    "ramsey theory"
+   ],
+   "prize": null,
+   "status": "proved"
+  },
+  "554": {
+   "tags": [
+    "graph theory",
+    "ramsey theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "555": {
+   "tags": [
+    "graph theory",
+    "ramsey theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "556": {
+   "tags": [
+    "graph theory",
+    "ramsey theory"
+   ],
+   "prize": null,
+   "status": "decidable"
+  },
+  "557": {
+   "tags": [
+    "graph theory",
+    "ramsey theory"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "558": {
+   "tags": [
+    "graph theory",
+    "ramsey theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "559": {
+   "tags": [
+    "graph theory",
+    "ramsey theory"
+   ],
+   "prize": null,
+   "status": "disproved (Lean)"
+  },
+  "560": {
+   "tags": [
+    "graph theory",
+    "ramsey theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "561": {
+   "tags": [
+    "graph theory",
+    "ramsey theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "562": {
+   "tags": [
+    "graph theory",
+    "ramsey theory",
+    "hypergraphs"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "563": {
+   "tags": [
+    "graph theory",
+    "ramsey theory",
+    "hypergraphs"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "564": {
+   "tags": [
+    "graph theory",
+    "ramsey theory",
+    "hypergraphs"
+   ],
+   "prize": "$500",
+   "status": "open"
+  },
+  "565": {
+   "tags": [
+    "graph theory",
+    "ramsey theory"
+   ],
+   "prize": null,
+   "status": "proved"
+  },
+  "566": {
+   "tags": [
+    "graph theory",
+    "ramsey theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "567": {
+   "tags": [
+    "graph theory",
+    "ramsey theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "568": {
+   "tags": [
+    "graph theory",
+    "ramsey theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "569": {
+   "tags": [
+    "graph theory",
+    "ramsey theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "570": {
+   "tags": [
+    "graph theory",
+    "ramsey theory"
+   ],
+   "prize": null,
+   "status": "proved"
+  },
+  "571": {
+   "tags": [
+    "graph theory",
+    "turan number"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "572": {
+   "tags": [
+    "graph theory",
+    "turan number",
+    "cycles"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "573": {
+   "tags": [
+    "graph theory",
+    "turan number"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "574": {
+   "tags": [
+    "graph theory",
+    "turan number"
+   ],
+   "prize": null,
+   "status": "disproved"
+  },
+  "575": {
+   "tags": [
+    "graph theory",
+    "turan number"
+   ],
+   "prize": null,
+   "status": "disproved"
+  },
+  "576": {
+   "tags": [
+    "graph theory",
+    "turan number"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "577": {
+   "tags": [
+    "graph theory"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "578": {
+   "tags": [
+    "graph theory"
+   ],
+   "prize": null,
+   "status": "proved"
+  },
+  "579": {
+   "tags": [
+    "graph theory",
+    "turan number"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "580": {
+   "tags": [
+    "graph theory"
+   ],
+   "prize": null,
+   "status": "decidable"
+  },
+  "581": {
+   "tags": [
+    "graph theory"
+   ],
+   "prize": null,
+   "status": "solved (Lean)"
+  },
+  "582": {
+   "tags": [
+    "graph theory",
+    "ramsey theory"
+   ],
+   "prize": "$100",
+   "status": "proved (Lean)"
+  },
+  "583": {
+   "tags": [
+    "graph theory"
+   ],
+   "prize": null,
+   "status": "falsifiable"
+  },
+  "584": {
+   "tags": [
+    "graph theory",
+    "cycles"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "585": {
+   "tags": [
+    "graph theory",
+    "cycles"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "586": {
+   "tags": [
+    "number theory",
+    "covering systems"
+   ],
+   "prize": null,
+   "status": "disproved (Lean)"
+  },
+  "587": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "solved"
+  },
+  "588": {
+   "tags": [
+    "geometry"
+   ],
+   "prize": "$100",
+   "status": "open"
+  },
+  "589": {
+   "tags": [
+    "geometry"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "590": {
+   "tags": [
+    "set theory",
+    "ramsey theory"
+   ],
+   "prize": "$250",
+   "status": "proved (Lean)"
+  },
+  "591": {
+   "tags": [
+    "set theory",
+    "ramsey theory"
+   ],
+   "prize": "$250",
+   "status": "proved"
+  },
+  "592": {
+   "tags": [
+    "set theory",
+    "ramsey theory"
+   ],
+   "prize": "$1000",
+   "status": "open"
+  },
+  "593": {
+   "tags": [
+    "set theory",
+    "graph theory",
+    "hypergraphs",
+    "chromatic number"
+   ],
+   "prize": "$500",
+   "status": "open"
+  },
+  "594": {
+   "tags": [
+    "graph theory",
+    "set theory"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "595": {
+   "tags": [
+    "graph theory",
+    "set theory"
+   ],
+   "prize": "$250",
+   "status": "not disprovable"
+  },
+  "596": {
+   "tags": [
+    "graph theory",
+    "ramsey theory",
+    "set theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "597": {
+   "tags": [
+    "graph theory",
+    "ramsey theory",
+    "set theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "598": {
+   "tags": [
+    "set theory",
+    "ramsey theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "599": {
+   "tags": [
+    "graph theory",
+    "set theory"
+   ],
+   "prize": null,
+   "status": "proved"
+  },
+  "600": {
+   "tags": [
+    "graph theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "601": {
+   "tags": [
+    "graph theory",
+    "set theory"
+   ],
+   "prize": "$500",
+   "status": "not provable"
+  },
+  "602": {
+   "tags": [
+    "combinatorics",
+    "set theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "603": {
+   "tags": [
+    "combinatorics",
+    "set theory"
+   ],
+   "prize": null,
+   "status": "solved"
+  },
+  "604": {
+   "tags": [
+    "geometry",
+    "distances"
+   ],
+   "prize": "$500",
+   "status": "open (Lean)"
+  },
+  "605": {
+   "tags": [
+    "geometry",
+    "distances"
+   ],
+   "prize": null,
+   "status": "proved"
+  },
+  "606": {
+   "tags": [
+    "geometry"
+   ],
+   "prize": null,
+   "status": "solved"
+  },
+  "607": {
+   "tags": [
+    "geometry"
+   ],
+   "prize": "$250",
+   "status": "proved"
+  },
+  "608": {
+   "tags": [
+    "graph theory"
+   ],
+   "prize": null,
+   "status": "disproved (Lean)"
+  },
+  "609": {
+   "tags": [
+    "graph theory",
+    "ramsey theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "610": {
+   "tags": [
+    "graph theory"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "611": {
+   "tags": [
+    "graph theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "612": {
+   "tags": [
+    "graph theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "613": {
+   "tags": [
+    "graph theory",
+    "ramsey"
+   ],
+   "prize": null,
+   "status": "disproved (Lean)"
+  },
+  "614": {
+   "tags": [
+    "graph theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "615": {
+   "tags": [
+    "graph theory",
+    "ramsey theory"
+   ],
+   "prize": null,
+   "status": "disproved (Lean)"
+  },
+  "616": {
+   "tags": [
+    "graph theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "617": {
+   "tags": [
+    "graph theory"
+   ],
+   "prize": null,
+   "status": "falsifiable"
+  },
+  "618": {
+   "tags": [
+    "graph theory"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "619": {
+   "tags": [
+    "graph theory"
+   ],
+   "prize": null,
+   "status": "solved (Lean)"
+  },
+  "620": {
+   "tags": [
+    "graph theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "621": {
+   "tags": [
+    "graph theory"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "622": {
+   "tags": [
+    "graph theory"
+   ],
+   "prize": null,
+   "status": "proved"
+  },
+  "623": {
+   "tags": [
+    "set theory"
+   ],
+   "prize": null,
+   "status": "independent"
+  },
+  "624": {
+   "tags": [
+    "combinatorics"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "625": {
+   "tags": [
+    "graph theory",
+    "chromatic number"
+   ],
+   "prize": "$1000",
+   "status": "solved (Lean)"
+  },
+  "626": {
+   "tags": [
+    "graph theory",
+    "chromatic number",
+    "cycles"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "627": {
+   "tags": [
+    "graph theory",
+    "chromatic number"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "628": {
+   "tags": [
+    "graph theory",
+    "chromatic number"
+   ],
+   "prize": null,
+   "status": "falsifiable"
+  },
+  "629": {
+   "tags": [
+    "graph theory",
+    "chromatic number"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "630": {
+   "tags": [
+    "graph theory",
+    "chromatic number"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "631": {
+   "tags": [
+    "graph theory",
+    "chromatic number"
+   ],
+   "prize": null,
+   "status": "proved"
+  },
+  "632": {
+   "tags": [
+    "graph theory",
+    "chromatic number"
+   ],
+   "prize": null,
+   "status": "disproved"
+  },
+  "633": {
+   "tags": [
+    "geometry"
+   ],
+   "prize": "$25",
+   "status": "solved"
+  },
+  "634": {
+   "tags": [
+    "geometry"
+   ],
+   "prize": "$25",
+   "status": "open"
+  },
+  "635": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "636": {
+   "tags": [
+    "graph theory",
+    "ramsey theory"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "637": {
+   "tags": [
+    "graph theory",
+    "ramsey theory"
+   ],
+   "prize": null,
+   "status": "proved"
+  },
+  "638": {
+   "tags": [
+    "graph theory",
+    "ramsey theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "639": {
+   "tags": [
+    "graph theory",
+    "ramsey theory"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "640": {
+   "tags": [
+    "graph theory",
+    "chromatic number"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "641": {
+   "tags": [
+    "graph theory"
+   ],
+   "prize": null,
+   "status": "disproved (Lean)"
+  },
+  "642": {
+   "tags": [
+    "graph theory",
+    "cycles"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "643": {
+   "tags": [
+    "graph theory",
+    "hypergraphs"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "644": {
+   "tags": [
+    "combinatorics"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "645": {
+   "tags": [
+    "number theory",
+    "additive combinatorics",
+    "ramsey theory",
+    "arithmetic progressions"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "646": {
+   "tags": [
+    "number theory",
+    "factorials"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "647": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": "£25",
+   "status": "verifiable"
+  },
+  "648": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "solved (Lean)"
+  },
+  "649": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "disproved (Lean)"
+  },
+  "650": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "solved (Lean)"
+  },
+  "651": {
+   "tags": [
+    "geometry",
+    "convex"
+   ],
+   "prize": null,
+   "status": "disproved (Lean)"
+  },
+  "652": {
+   "tags": [
+    "geometry",
+    "distances"
+   ],
+   "prize": null,
+   "status": "proved"
+  },
+  "653": {
+   "tags": [
+    "geometry",
+    "distances"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "654": {
+   "tags": [
+    "geometry",
+    "distances"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "655": {
+   "tags": [
+    "geometry",
+    "distances"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "656": {
+   "tags": [
+    "number theory",
+    "additive combinatorics"
+   ],
+   "prize": null,
+   "status": "proved"
+  },
+  "657": {
+   "tags": [
+    "geometry",
+    "distances"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "658": {
+   "tags": [
+    "additive combinatorics"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "659": {
+   "tags": [
+    "geometry",
+    "distances"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "660": {
+   "tags": [
+    "geometry",
+    "distances",
+    "convex"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "661": {
+   "tags": [
+    "geometry",
+    "distances"
+   ],
+   "prize": "$50",
+   "status": "open"
+  },
+  "662": {
+   "tags": [
+    "geometry",
+    "distances"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "663": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "664": {
+   "tags": [
+    "combinatorics"
+   ],
+   "prize": null,
+   "status": "disproved (Lean)"
+  },
+  "665": {
+   "tags": [
+    "combinatorics"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "666": {
+   "tags": [
+    "graph theory"
+   ],
+   "prize": null,
+   "status": "disproved (Lean)"
+  },
+  "667": {
+   "tags": [
+    "graph theory",
+    "ramsey theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "668": {
+   "tags": [
+    "geometry",
+    "distances"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "669": {
+   "tags": [
+    "geometry"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "670": {
+   "tags": [
+    "geometry",
+    "distances"
+   ],
+   "prize": null,
+   "status": "open (Lean)"
+  },
+  "671": {
+   "tags": [
+    "analysis"
+   ],
+   "prize": "$250",
+   "status": "open"
+  },
+  "672": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "verifiable"
+  },
+  "673": {
+   "tags": [
+    "number theory",
+    "divisors"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "674": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "675": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "676": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "677": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "falsifiable"
+  },
+  "678": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "679": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "680": {
+   "tags": [
+    "number theory",
+    "primes"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "681": {
+   "tags": [
+    "number theory",
+    "primes"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "682": {
+   "tags": [
+    "number theory",
+    "primes"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "683": {
+   "tags": [
+    "number theory",
+    "primes",
+    "binomial coefficients"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "684": {
+   "tags": [
+    "number theory",
+    "primes",
+    "binomial coefficients"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "685": {
+   "tags": [
+    "number theory",
+    "primes",
+    "binomial coefficients"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "686": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "687": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": "$1000",
+   "status": "open"
+  },
+  "688": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "689": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "open (Lean)"
+  },
+  "690": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "solved (Lean)"
+  },
+  "691": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "692": {
+   "tags": [
+    "number theory",
+    "divisors"
+   ],
+   "prize": null,
+   "status": "disproved (Lean)"
+  },
+  "693": {
+   "tags": [
+    "number theory",
+    "divisors"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "694": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "solved (Lean)"
+  },
+  "695": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "696": {
+   "tags": [
+    "number theory",
+    "divisors"
+   ],
+   "prize": null,
+   "status": "solved (Lean)"
+  },
+  "697": {
+   "tags": [
+    "number theory",
+    "divisors"
+   ],
+   "prize": null,
+   "status": "proved"
+  },
+  "698": {
+   "tags": [
+    "number theory",
+    "binomial coefficients"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "699": {
+   "tags": [
+    "number theory",
+    "binomial coefficients"
+   ],
+   "prize": null,
+   "status": "falsifiable"
+  },
+  "700": {
+   "tags": [
+    "number theory",
+    "binomial coefficients"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "701": {
+   "tags": [
+    "combinatorics",
+    "intersecting family"
+   ],
+   "prize": null,
+   "status": "falsifiable (Lean)"
+  },
+  "702": {
+   "tags": [
+    "combinatorics"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "703": {
+   "tags": [
+    "combinatorics"
+   ],
+   "prize": "$250",
+   "status": "proved (Lean)"
+  },
+  "704": {
+   "tags": [
+    "graph theory",
+    "geometry",
+    "chromatic number"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "705": {
+   "tags": [
+    "graph theory",
+    "chromatic number"
+   ],
+   "prize": null,
+   "status": "disproved (Lean)"
+  },
+  "706": {
+   "tags": [
+    "graph theory",
+    "chromatic number"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "707": {
+   "tags": [
+    "additive combinatorics",
+    "sidon sets"
+   ],
+   "prize": "$1000",
+   "status": "disproved (Lean)"
+  },
+  "708": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": "$100",
+   "status": "open"
+  },
+  "709": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "710": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": "₹2000",
+   "status": "open"
+  },
+  "711": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": "₹1000",
+   "status": "open"
+  },
+  "712": {
+   "tags": [
+    "graph theory",
+    "turan number",
+    "hypergraphs"
+   ],
+   "prize": "$500",
+   "status": "open"
+  },
+  "713": {
+   "tags": [
+    "graph theory",
+    "turan number"
+   ],
+   "prize": "$500",
+   "status": "open"
+  },
+  "714": {
+   "tags": [
+    "graph theory",
+    "turan number"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "715": {
+   "tags": [
+    "graph theory"
+   ],
+   "prize": null,
+   "status": "proved"
+  },
+  "716": {
+   "tags": [
+    "graph theory",
+    "hypergraphs"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "717": {
+   "tags": [
+    "graph theory"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "718": {
+   "tags": [
+    "graph theory"
+   ],
+   "prize": null,
+   "status": "proved"
+  },
+  "719": {
+   "tags": [
+    "graph theory",
+    "hypergraphs"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "720": {
+   "tags": [
+    "graph theory",
+    "ramsey theory"
+   ],
+   "prize": "$100",
+   "status": "proved (Lean)"
+  },
+  "721": {
+   "tags": [
+    "number theory",
+    "additive combinatorics",
+    "ramsey theory"
+   ],
+   "prize": null,
+   "status": "solved"
+  },
+  "722": {
+   "tags": [
+    "combinatorics"
+   ],
+   "prize": null,
+   "status": "proved"
+  },
+  "723": {
+   "tags": [
+    "combinatorics"
+   ],
+   "prize": null,
+   "status": "falsifiable"
+  },
+  "724": {
+   "tags": [
+    "combinatorics"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "725": {
+   "tags": [
+    "combinatorics"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "726": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "727": {
+   "tags": [
+    "number theory",
+    "factorials"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "728": {
+   "tags": [
+    "number theory",
+    "factorials"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "729": {
+   "tags": [
+    "number theory",
+    "factorials"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "730": {
+   "tags": [
+    "number theory",
+    "binomial coefficients",
+    "base representations"
+   ],
+   "prize": null,
+   "status": "solved (Lean)"
+  },
+  "731": {
+   "tags": [
+    "number theory",
+    "binomial coefficients"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "732": {
+   "tags": [
+    "combinatorics"
+   ],
+   "prize": null,
+   "status": "proved"
+  },
+  "733": {
+   "tags": [
+    "combinatorics",
+    "geometry"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "734": {
+   "tags": [
+    "combinatorics"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "735": {
+   "tags": [
+    "geometry"
+   ],
+   "prize": null,
+   "status": "solved (Lean)"
+  },
+  "736": {
+   "tags": [
+    "graph theory",
+    "chromatic number"
+   ],
+   "prize": null,
+   "status": "not provable"
+  },
+  "737": {
+   "tags": [
+    "graph theory",
+    "chromatic number"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "738": {
+   "tags": [
+    "graph theory",
+    "chromatic number"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "739": {
+   "tags": [
+    "graph theory",
+    "chromatic number"
+   ],
+   "prize": null,
+   "status": "not provable"
+  },
+  "740": {
+   "tags": [
+    "graph theory",
+    "chromatic number"
+   ],
+   "prize": null,
+   "status": "not provable"
+  },
+  "741": {
+   "tags": [
+    "additive combinatorics"
+   ],
+   "prize": null,
+   "status": "solved (Lean)"
+  },
+  "742": {
+   "tags": [
+    "graph theory"
+   ],
+   "prize": null,
+   "status": "decidable (Lean)"
+  },
+  "743": {
+   "tags": [
+    "graph theory"
+   ],
+   "prize": null,
+   "status": "falsifiable"
+  },
+  "744": {
+   "tags": [
+    "graph theory",
+    "chromatic number"
+   ],
+   "prize": null,
+   "status": "disproved"
+  },
+  "745": {
+   "tags": [
+    "graph theory"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "746": {
+   "tags": [
+    "graph theory"
+   ],
+   "prize": null,
+   "status": "proved"
+  },
+  "747": {
+   "tags": [
+    "combinatorics",
+    "hypergraphs"
+   ],
+   "prize": null,
+   "status": "solved (Lean)"
+  },
+  "748": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "749": {
+   "tags": [
+    "additive combinatorics"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "750": {
+   "tags": [
+    "graph theory",
+    "chromatic number"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "751": {
+   "tags": [
+    "graph theory",
+    "chromatic number"
+   ],
+   "prize": null,
+   "status": "disproved (Lean)"
+  },
+  "752": {
+   "tags": [
+    "graph theory",
+    "cycles"
+   ],
+   "prize": null,
+   "status": "proved"
+  },
+  "753": {
+   "tags": [
+    "graph theory",
+    "chromatic number"
+   ],
+   "prize": null,
+   "status": "disproved (Lean)"
+  },
+  "754": {
+   "tags": [
+    "geometry",
+    "distances"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "755": {
+   "tags": [
+    "geometry"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "756": {
+   "tags": [
+    "geometry",
+    "distances"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "757": {
+   "tags": [
+    "geometry",
+    "distances",
+    "sidon sets"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "758": {
+   "tags": [
+    "graph theory",
+    "chromatic number"
+   ],
+   "prize": null,
+   "status": "solved"
+  },
+  "759": {
+   "tags": [
+    "graph theory",
+    "chromatic number"
+   ],
+   "prize": null,
+   "status": "solved"
+  },
+  "760": {
+   "tags": [
+    "graph theory",
+    "chromatic number"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "761": {
+   "tags": [
+    "graph theory",
+    "chromatic number"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "762": {
+   "tags": [
+    "graph theory",
+    "chromatic number"
+   ],
+   "prize": null,
+   "status": "disproved (Lean)"
+  },
+  "763": {
+   "tags": [
+    "number theory",
+    "additive combinatorics"
+   ],
+   "prize": null,
+   "status": "disproved (Lean)"
+  },
+  "764": {
+   "tags": [
+    "number theory",
+    "additive combinatorics"
+   ],
+   "prize": null,
+   "status": "disproved (Lean)"
+  },
+  "765": {
+   "tags": [
+    "graph theory",
+    "turan number"
+   ],
+   "prize": null,
+   "status": "solved (Lean)"
+  },
+  "766": {
+   "tags": [
+    "graph theory",
+    "turan number"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "767": {
+   "tags": [
+    "graph theory",
+    "turan number"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "768": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "769": {
+   "tags": [
+    "number theory",
+    "geometry"
+   ],
+   "prize": null,
+   "status": "open (Lean)"
+  },
+  "770": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "771": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "proved"
+  },
+  "772": {
+   "tags": [
+    "number theory",
+    "sidon sets",
+    "additive combinatorics"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "773": {
+   "tags": [
+    "number theory",
+    "sidon sets",
+    "squares"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "774": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "775": {
+   "tags": [
+    "graph theory",
+    "hypergraphs"
+   ],
+   "prize": null,
+   "status": "disproved (Lean)"
+  },
+  "776": {
+   "tags": [
+    "combinatorics"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "777": {
+   "tags": [
+    "graph theory",
+    "combinatorics"
+   ],
+   "prize": null,
+   "status": "solved (Lean)"
+  },
+  "778": {
+   "tags": [
+    "graph theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "779": {
+   "tags": [
+    "number theory",
+    "primes"
+   ],
+   "prize": null,
+   "status": "falsifiable"
+  },
+  "780": {
+   "tags": [
+    "combinatorics",
+    "hypergraphs",
+    "chromatic number"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "781": {
+   "tags": [
+    "additive combinatorics"
+   ],
+   "prize": null,
+   "status": "disproved (Lean)"
+  },
+  "782": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "783": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "solved"
+  },
+  "784": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "solved"
+  },
+  "785": {
+   "tags": [
+    "additive combinatorics"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "786": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "787": {
+   "tags": [
+    "additive combinatorics"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "788": {
+   "tags": [
+    "additive combinatorics"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "789": {
+   "tags": [
+    "additive combinatorics"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "790": {
+   "tags": [
+    "additive combinatorics"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "791": {
+   "tags": [
+    "additive combinatorics"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "792": {
+   "tags": [
+    "additive combinatorics"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "793": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "794": {
+   "tags": [
+    "graph theory",
+    "hypergraphs",
+    "turan number"
+   ],
+   "prize": null,
+   "status": "disproved (Lean)"
+  },
+  "795": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "proved"
+  },
+  "796": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "open (Lean)"
+  },
+  "797": {
+   "tags": [
+    "graph theory",
+    "chromatic number"
+   ],
+   "prize": null,
+   "status": "proved"
+  },
+  "798": {
+   "tags": [
+    "geometry"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "799": {
+   "tags": [
+    "graph theory",
+    "chromatic number"
+   ],
+   "prize": null,
+   "status": "proved"
+  },
+  "800": {
+   "tags": [
+    "graph theory",
+    "ramsey theory"
+   ],
+   "prize": null,
+   "status": "proved"
+  },
+  "801": {
+   "tags": [
+    "graph theory",
+    "ramsey theory"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "802": {
+   "tags": [
+    "graph theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "803": {
+   "tags": [
+    "graph theory"
+   ],
+   "prize": null,
+   "status": "disproved (Lean)"
+  },
+  "804": {
+   "tags": [
+    "graph theory"
+   ],
+   "prize": null,
+   "status": "disproved (Lean)"
+  },
+  "805": {
+   "tags": [
+    "graph theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "806": {
+   "tags": [
+    "additive combinatorics"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "807": {
+   "tags": [
+    "graph theory"
+   ],
+   "prize": null,
+   "status": "disproved"
+  },
+  "808": {
+   "tags": [
+    "additive combinatorics",
+    "graph theory"
+   ],
+   "prize": null,
+   "status": "disproved (Lean)"
+  },
+  "809": {
+   "tags": [
+    "graph theory",
+    "ramsey theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "810": {
+   "tags": [
+    "graph theory",
+    "ramsey theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "811": {
+   "tags": [
+    "graph theory",
+    "ramsey theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "812": {
+   "tags": [
+    "graph theory",
+    "ramsey theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "813": {
+   "tags": [
+    "graph theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "814": {
+   "tags": [
+    "graph theory"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "815": {
+   "tags": [
+    "graph theory"
+   ],
+   "prize": null,
+   "status": "disproved"
+  },
+  "816": {
+   "tags": [
+    "graph theory"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "817": {
+   "tags": [
+    "additive combinatorics"
+   ],
+   "prize": null,
+   "status": "open (Lean)"
+  },
+  "818": {
+   "tags": [
+    "additive combinatorics"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "819": {
+   "tags": [
+    "additive combinatorics"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "820": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "821": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "open (Lean)"
+  },
+  "822": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "proved"
+  },
+  "823": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "824": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "open (Lean)"
+  },
+  "825": {
+   "tags": [
+    "number theory",
+    "divisors",
+    "unit fractions"
+   ],
+   "prize": "$25",
+   "status": "proved (Lean)"
+  },
+  "826": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "827": {
+   "tags": [
+    "geometry"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "828": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "829": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "830": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "831": {
+   "tags": [
+    "geometry"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "832": {
+   "tags": [
+    "graph theory",
+    "hypergraphs",
+    "chromatic number"
+   ],
+   "prize": null,
+   "status": "disproved"
+  },
+  "833": {
+   "tags": [
+    "graph theory",
+    "hypergraphs",
+    "chromatic number"
+   ],
+   "prize": null,
+   "status": "proved"
+  },
+  "834": {
+   "tags": [
+    "graph theory",
+    "hypergraphs"
+   ],
+   "prize": null,
+   "status": "solved"
+  },
+  "835": {
+   "tags": [
+    "graph theory",
+    "hypergraphs"
+   ],
+   "prize": null,
+   "status": "verifiable"
+  },
+  "836": {
+   "tags": [
+    "graph theory",
+    "hypergraphs",
+    "chromatic number"
+   ],
+   "prize": null,
+   "status": "open (Lean)"
+  },
+  "837": {
+   "tags": [
+    "graph theory",
+    "hypergraphs"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "838": {
+   "tags": [
+    "geometry",
+    "convex"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "839": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "840": {
+   "tags": [
+    "additive combinatorics",
+    "sidon sets"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "841": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "solved (Lean)"
+  },
+  "842": {
+   "tags": [
+    "graph theory",
+    "chromatic number"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "843": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "proved"
+  },
+  "844": {
+   "tags": [
+    "number theory",
+    "intersecting family"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "845": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "disproved (Lean)"
+  },
+  "846": {
+   "tags": [
+    "geometry"
+   ],
+   "prize": null,
+   "status": "disproved (Lean)"
+  },
+  "847": {
+   "tags": [
+    "additive combinatorics"
+   ],
+   "prize": null,
+   "status": "disproved (Lean)"
+  },
+  "848": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "decidable"
+  },
+  "849": {
+   "tags": [
+    "number theory",
+    "binomial coefficients"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "850": {
+   "tags": [
+    "number theory",
+    "primes"
+   ],
+   "prize": null,
+   "status": "verifiable"
+  },
+  "851": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "852": {
+   "tags": [
+    "number theory",
+    "primes"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "853": {
+   "tags": [
+    "number theory",
+    "primes"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "854": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "855": {
+   "tags": [
+    "number theory",
+    "primes"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "856": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "857": {
+   "tags": [
+    "combinatorics"
+   ],
+   "prize": null,
+   "status": "proved"
+  },
+  "858": {
+   "tags": [
+    "number theory",
+    "primitive sets"
+   ],
+   "prize": null,
+   "status": "solved (Lean)"
+  },
+  "859": {
+   "tags": [
+    "number theory",
+    "divisors"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "860": {
+   "tags": [
+    "number theory",
+    "primes"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "861": {
+   "tags": [
+    "number theory",
+    "sidon sets"
+   ],
+   "prize": null,
+   "status": "solved"
+  },
+  "862": {
+   "tags": [
+    "number theory",
+    "sidon sets"
+   ],
+   "prize": null,
+   "status": "solved (Lean)"
+  },
+  "863": {
+   "tags": [
+    "number theory",
+    "sidon sets",
+    "additive combinatorics"
+   ],
+   "prize": null,
+   "status": "proved"
+  },
+  "864": {
+   "tags": [
+    "number theory",
+    "sidon sets",
+    "additive combinatorics"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "865": {
+   "tags": [
+    "number theory",
+    "additive combinatorics"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "866": {
+   "tags": [
+    "number theory",
+    "additive combinatorics"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "867": {
+   "tags": [
+    "additive combinatorics"
+   ],
+   "prize": null,
+   "status": "disproved (Lean)"
+  },
+  "868": {
+   "tags": [
+    "number theory",
+    "additive basis"
+   ],
+   "prize": null,
+   "status": "solved (Lean)"
+  },
+  "869": {
+   "tags": [
+    "number theory",
+    "additive basis"
+   ],
+   "prize": null,
+   "status": "disproved (Lean)"
+  },
+  "870": {
+   "tags": [
+    "number theory",
+    "additive basis"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "871": {
+   "tags": [
+    "number theory",
+    "additive basis"
+   ],
+   "prize": null,
+   "status": "disproved (Lean)"
+  },
+  "872": {
+   "tags": [
+    "number theory",
+    "primitive sets"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "873": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "874": {
+   "tags": [
+    "number theory",
+    "additive combinatorics"
+   ],
+   "prize": null,
+   "status": "proved"
+  },
+  "875": {
+   "tags": [
+    "additive combinatorics"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "876": {
+   "tags": [
+    "additive combinatorics"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "877": {
+   "tags": [
+    "additive combinatorics"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "878": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "879": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "880": {
+   "tags": [
+    "number theory",
+    "additive basis"
+   ],
+   "prize": null,
+   "status": "proved"
+  },
+  "881": {
+   "tags": [
+    "number theory",
+    "additive basis"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "882": {
+   "tags": [
+    "number theory",
+    "primitive sets"
+   ],
+   "prize": null,
+   "status": "solved"
+  },
+  "883": {
+   "tags": [
+    "number theory",
+    "graph theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "884": {
+   "tags": [
+    "number theory",
+    "divisors"
+   ],
+   "prize": null,
+   "status": "disproved (Lean)"
+  },
+  "885": {
+   "tags": [
+    "number theory",
+    "divisors"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "886": {
+   "tags": [
+    "number theory",
+    "divisors"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "887": {
+   "tags": [
+    "number theory",
+    "divisors"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "888": {
+   "tags": [
+    "number theory",
+    "squares"
+   ],
+   "prize": null,
+   "status": "solved (Lean)"
+  },
+  "889": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "890": {
+   "tags": [
+    "number theory",
+    "primes"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "891": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "892": {
+   "tags": [
+    "number theory",
+    "primitive sets"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "893": {
+   "tags": [
+    "number theory",
+    "divisors"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "894": {
+   "tags": [
+    "number theory",
+    "ramsey theory"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "895": {
+   "tags": [
+    "additive combinatorics",
+    "graph theory"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "896": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "solved"
+  },
+  "897": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "disproved (Lean)"
+  },
+  "898": {
+   "tags": [
+    "geometry"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "899": {
+   "tags": [
+    "additive combinatorics"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "900": {
+   "tags": [
+    "graph theory"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "901": {
+   "tags": [
+    "combinatorics",
+    "hypergraphs"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "902": {
+   "tags": [
+    "graph theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "903": {
+   "tags": [
+    "combinatorics"
+   ],
+   "prize": null,
+   "status": "proved"
+  },
+  "904": {
+   "tags": [
+    "graph theory"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "905": {
+   "tags": [
+    "graph theory"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "906": {
+   "tags": [
+    "analysis",
+    "iterated functions"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "907": {
+   "tags": [
+    "analysis"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "908": {
+   "tags": [
+    "analysis"
+   ],
+   "prize": null,
+   "status": "proved"
+  },
+  "909": {
+   "tags": [
+    "analysis",
+    "topology"
+   ],
+   "prize": null,
+   "status": "proved"
+  },
+  "910": {
+   "tags": [
+    "topology"
+   ],
+   "prize": null,
+   "status": "disproved"
+  },
+  "911": {
+   "tags": [
+    "graph theory",
+    "ramsey theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "912": {
+   "tags": [
+    "number theory",
+    "factorials"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "913": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "914": {
+   "tags": [
+    "graph theory"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "915": {
+   "tags": [
+    "graph theory"
+   ],
+   "prize": null,
+   "status": "solved (Lean)"
+  },
+  "916": {
+   "tags": [
+    "graph theory",
+    "cycles"
+   ],
+   "prize": null,
+   "status": "proved"
+  },
+  "917": {
+   "tags": [
+    "graph theory",
+    "chromatic number"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "918": {
+   "tags": [
+    "graph theory",
+    "chromatic number"
+   ],
+   "prize": null,
+   "status": "not disprovable"
+  },
+  "919": {
+   "tags": [
+    "graph theory",
+    "chromatic number"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "920": {
+   "tags": [
+    "graph theory",
+    "chromatic number"
+   ],
+   "prize": null,
+   "status": "solved (Lean)"
+  },
+  "921": {
+   "tags": [
+    "graph theory",
+    "chromatic number",
+    "cycles"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "922": {
+   "tags": [
+    "graph theory",
+    "chromatic number"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "923": {
+   "tags": [
+    "graph theory",
+    "chromatic number"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "924": {
+   "tags": [
+    "graph theory",
+    "ramsey theory"
+   ],
+   "prize": null,
+   "status": "proved"
+  },
+  "925": {
+   "tags": [
+    "graph theory",
+    "ramsey theory"
+   ],
+   "prize": null,
+   "status": "disproved"
+  },
+  "926": {
+   "tags": [
+    "graph theory"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "927": {
+   "tags": [
+    "graph theory"
+   ],
+   "prize": null,
+   "status": "disproved (Lean)"
+  },
+  "928": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "929": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "930": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "931": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "932": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "933": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "934": {
+   "tags": [
+    "graph theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "935": {
+   "tags": [
+    "number theory",
+    "powerful"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "936": {
+   "tags": [
+    "number theory",
+    "powerful"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "937": {
+   "tags": [
+    "number theory",
+    "powerful"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "938": {
+   "tags": [
+    "number theory",
+    "powerful"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "939": {
+   "tags": [
+    "number theory",
+    "powerful"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "940": {
+   "tags": [
+    "number theory",
+    "powerful"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "941": {
+   "tags": [
+    "number theory",
+    "powerful"
+   ],
+   "prize": null,
+   "status": "proved"
+  },
+  "942": {
+   "tags": [
+    "number theory",
+    "powerful"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "943": {
+   "tags": [
+    "number theory",
+    "powerful"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "944": {
+   "tags": [
+    "graph theory",
+    "chromatic number"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "945": {
+   "tags": [
+    "number theory",
+    "divisors"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "946": {
+   "tags": [
+    "number theory",
+    "divisors"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "947": {
+   "tags": [
+    "number theory",
+    "covering systems"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "948": {
+   "tags": [
+    "number theory",
+    "ramsey theory"
+   ],
+   "prize": null,
+   "status": "solved (Lean)"
+  },
+  "949": {
+   "tags": [
+    "ramsey theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "950": {
+   "tags": [
+    "number theory",
+    "primes"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "951": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "952": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "open (Lean)"
+  },
+  "953": {
+   "tags": [
+    "geometry",
+    "distances"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "954": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "955": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "956": {
+   "tags": [
+    "geometry",
+    "distances",
+    "convex"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "957": {
+   "tags": [
+    "geometry",
+    "distances"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "958": {
+   "tags": [
+    "distances",
+    "geometry"
+   ],
+   "prize": null,
+   "status": "disproved (Lean)"
+  },
+  "959": {
+   "tags": [
+    "geometry",
+    "distances"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "960": {
+   "tags": [
+    "geometry"
+   ],
+   "prize": null,
+   "status": "disproved"
+  },
+  "961": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "962": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "963": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "964": {
+   "tags": [
+    "number theory",
+    "divisors"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "965": {
+   "tags": [
+    "ramsey theory"
+   ],
+   "prize": null,
+   "status": "disproved (Lean)"
+  },
+  "966": {
+   "tags": [
+    "number theory",
+    "additive combinatorics",
+    "ramsey theory"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "967": {
+   "tags": [
+    "number theory",
+    "analysis"
+   ],
+   "prize": null,
+   "status": "disproved (Lean)"
+  },
+  "968": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "open (Lean)"
+  },
+  "969": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "970": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "open (Lean)"
+  },
+  "971": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "972": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "973": {
+   "tags": [
+    "analysis"
+   ],
+   "prize": null,
+   "status": "open (Lean)"
+  },
+  "974": {
+   "tags": [
+    "analysis"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "975": {
+   "tags": [
+    "number theory",
+    "divisors",
+    "polynomials"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "976": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "977": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "978": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "979": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "980": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "proved"
+  },
+  "981": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "982": {
+   "tags": [
+    "geometry",
+    "convex",
+    "distances"
+   ],
+   "prize": null,
+   "status": "falsifiable"
+  },
+  "983": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "984": {
+   "tags": [
+    "arithmetic progressions",
+    "additive combinatorics"
+   ],
+   "prize": null,
+   "status": "proved"
+  },
+  "985": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "986": {
+   "tags": [
+    "graph theory",
+    "ramsey theory"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "987": {
+   "tags": [
+    "analysis",
+    "discrepancy"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "988": {
+   "tags": [
+    "discrepancy"
+   ],
+   "prize": null,
+   "status": "solved"
+  },
+  "989": {
+   "tags": [
+    "discrepancy"
+   ],
+   "prize": null,
+   "status": "solved"
+  },
+  "990": {
+   "tags": [
+    "analysis"
+   ],
+   "prize": null,
+   "status": "disproved (Lean)"
+  },
+  "991": {
+   "tags": [
+    "discrepancy"
+   ],
+   "prize": null,
+   "status": "proved"
+  },
+  "992": {
+   "tags": [
+    "discrepancy"
+   ],
+   "prize": null,
+   "status": "disproved"
+  },
+  "993": {
+   "tags": [
+    "graph theory"
+   ],
+   "prize": null,
+   "status": "falsifiable"
+  },
+  "994": {
+   "tags": [
+    "analysis",
+    "discrepancy"
+   ],
+   "prize": null,
+   "status": "disproved (Lean)"
+  },
+  "995": {
+   "tags": [
+    "analysis",
+    "discrepancy"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "996": {
+   "tags": [
+    "analysis"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "997": {
+   "tags": [
+    "analysis",
+    "discrepancy",
+    "primes"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "998": {
+   "tags": [
+    "analysis",
+    "diophantine approximation"
+   ],
+   "prize": null,
+   "status": "proved"
+  },
+  "999": {
+   "tags": [
+    "number theory",
+    "diophantine approximation"
+   ],
+   "prize": null,
+   "status": "proved"
+  },
+  "1000": {
+   "tags": [
+    "number theory",
+    "diophantine approximation"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "1001": {
+   "tags": [
+    "number theory",
+    "diophantine approximation"
+   ],
+   "prize": null,
+   "status": "solved (Lean)"
+  },
+  "1002": {
+   "tags": [
+    "analysis",
+    "diophantine approximation"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "1003": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "1004": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "1005": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "solved"
+  },
+  "1006": {
+   "tags": [
+    "graph theory",
+    "cycles"
+   ],
+   "prize": null,
+   "status": "disproved"
+  },
+  "1007": {
+   "tags": [
+    "graph theory"
+   ],
+   "prize": null,
+   "status": "solved (Lean)"
+  },
+  "1008": {
+   "tags": [
+    "graph theory",
+    "cycles"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "1009": {
+   "tags": [
+    "graph theory"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "1010": {
+   "tags": [
+    "graph theory"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "1011": {
+   "tags": [
+    "graph theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "1012": {
+   "tags": [
+    "graph theory"
+   ],
+   "prize": null,
+   "status": "solved"
+  },
+  "1013": {
+   "tags": [
+    "graph theory",
+    "chromatic number"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "1014": {
+   "tags": [
+    "graph theory",
+    "ramsey theory"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "1015": {
+   "tags": [
+    "graph theory",
+    "ramsey theory"
+   ],
+   "prize": null,
+   "status": "solved"
+  },
+  "1016": {
+   "tags": [
+    "graph theory",
+    "cycles"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "1017": {
+   "tags": [
+    "graph theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "1018": {
+   "tags": [
+    "graph theory",
+    "planar graphs"
+   ],
+   "prize": null,
+   "status": "solved (Lean)"
+  },
+  "1019": {
+   "tags": [
+    "graph theory",
+    "planar graphs"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "1020": {
+   "tags": [
+    "graph theory",
+    "hypergraphs"
+   ],
+   "prize": null,
+   "status": "falsifiable"
+  },
+  "1021": {
+   "tags": [
+    "graph theory"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "1022": {
+   "tags": [
+    "combinatorics",
+    "hypergraphs"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "1023": {
+   "tags": [
+    "combinatorics"
+   ],
+   "prize": null,
+   "status": "solved (Lean)"
+  },
+  "1024": {
+   "tags": [
+    "graph theory",
+    "hypergraphs"
+   ],
+   "prize": null,
+   "status": "solved"
+  },
+  "1025": {
+   "tags": [
+    "combinatorics"
+   ],
+   "prize": null,
+   "status": "solved (Lean)"
+  },
+  "1026": {
+   "tags": [
+    "combinatorics"
+   ],
+   "prize": null,
+   "status": "solved (Lean)"
+  },
+  "1027": {
+   "tags": [
+    "combinatorics"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "1028": {
+   "tags": [
+    "graph theory",
+    "discrepancy"
+   ],
+   "prize": null,
+   "status": "solved (Lean)"
+  },
+  "1029": {
+   "tags": [
+    "graph theory",
+    "ramsey theory"
+   ],
+   "prize": "$100",
+   "status": "open"
+  },
+  "1030": {
+   "tags": [
+    "graph theory",
+    "ramsey theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "1031": {
+   "tags": [
+    "graph theory"
+   ],
+   "prize": null,
+   "status": "proved"
+  },
+  "1032": {
+   "tags": [
+    "graph theory",
+    "chromatic number"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "1033": {
+   "tags": [
+    "graph theory"
+   ],
+   "prize": null,
+   "status": "open (Lean)"
+  },
+  "1034": {
+   "tags": [
+    "graph theory"
+   ],
+   "prize": null,
+   "status": "disproved (Lean)"
+  },
+  "1035": {
+   "tags": [
+    "graph theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "1036": {
+   "tags": [
+    "graph theory"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "1037": {
+   "tags": [
+    "graph theory"
+   ],
+   "prize": null,
+   "status": "disproved (Lean)"
+  },
+  "1038": {
+   "tags": [
+    "analysis"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "1039": {
+   "tags": [
+    "analysis",
+    "polynomials"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "1040": {
+   "tags": [
+    "analysis"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "1041": {
+   "tags": [
+    "analysis",
+    "polynomials"
+   ],
+   "prize": null,
+   "status": "falsifiable (Lean)"
+  },
+  "1042": {
+   "tags": [
+    "analysis"
+   ],
+   "prize": null,
+   "status": "proved"
+  },
+  "1043": {
+   "tags": [
+    "analysis"
+   ],
+   "prize": null,
+   "status": "disproved (Lean)"
+  },
+  "1044": {
+   "tags": [
+    "analysis"
+   ],
+   "prize": null,
+   "status": "solved (Lean)"
+  },
+  "1045": {
+   "tags": [
+    "analysis"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "1046": {
+   "tags": [
+    "analysis"
+   ],
+   "prize": null,
+   "status": "disproved (Lean)"
+  },
+  "1047": {
+   "tags": [
+    "analysis"
+   ],
+   "prize": null,
+   "status": "disproved (Lean)"
+  },
+  "1048": {
+   "tags": [
+    "analysis"
+   ],
+   "prize": null,
+   "status": "disproved (Lean)"
+  },
+  "1049": {
+   "tags": [
+    "irrationality"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "1050": {
+   "tags": [
+    "irrationality"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "1051": {
+   "tags": [
+    "irrationality"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "1052": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": "$10",
+   "status": "open"
+  },
+  "1053": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "1054": {
+   "tags": [
+    "number theory",
+    "divisors"
+   ],
+   "prize": null,
+   "status": "open (Lean)"
+  },
+  "1055": {
+   "tags": [
+    "number theory",
+    "primes"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "1056": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "1057": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "1058": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "1059": {
+   "tags": [
+    "number theory",
+    "primes"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "1060": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "1061": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "1062": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "1063": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "1064": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "proved"
+  },
+  "1065": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "1066": {
+   "tags": [
+    "graph theory",
+    "planar graphs"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "1067": {
+   "tags": [
+    "graph theory",
+    "set theory"
+   ],
+   "prize": null,
+   "status": "disproved (Lean)"
+  },
+  "1068": {
+   "tags": [
+    "graph theory",
+    "set theory",
+    "chromatic number"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "1069": {
+   "tags": [
+    "geometry"
+   ],
+   "prize": null,
+   "status": "solved"
+  },
+  "1070": {
+   "tags": [
+    "geometry"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "1071": {
+   "tags": [
+    "geometry"
+   ],
+   "prize": "$10",
+   "status": "proved (Lean)"
+  },
+  "1072": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "1073": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "1074": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "1075": {
+   "tags": [
+    "hypergraphs"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "1076": {
+   "tags": [
+    "hypergraphs"
+   ],
+   "prize": null,
+   "status": "proved"
+  },
+  "1077": {
+   "tags": [
+    "graph theory"
+   ],
+   "prize": null,
+   "status": "disproved (Lean)"
+  },
+  "1078": {
+   "tags": [
+    "graph theory"
+   ],
+   "prize": null,
+   "status": "proved"
+  },
+  "1079": {
+   "tags": [
+    "graph theory",
+    "turan number"
+   ],
+   "prize": null,
+   "status": "solved"
+  },
+  "1080": {
+   "tags": [
+    "graph theory"
+   ],
+   "prize": null,
+   "status": "disproved (Lean)"
+  },
+  "1081": {
+   "tags": [
+    "number theory",
+    "powerful"
+   ],
+   "prize": null,
+   "status": "disproved"
+  },
+  "1082": {
+   "tags": [
+    "geometry",
+    "distances"
+   ],
+   "prize": null,
+   "status": "falsifiable"
+  },
+  "1083": {
+   "tags": [
+    "geometry",
+    "distances"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "1084": {
+   "tags": [
+    "geometry",
+    "distances"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "1085": {
+   "tags": [
+    "geometry",
+    "distances"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "1086": {
+   "tags": [
+    "geometry",
+    "distances"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "1087": {
+   "tags": [
+    "geometry",
+    "distances"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "1088": {
+   "tags": [
+    "geometry"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "1089": {
+   "tags": [
+    "geometry",
+    "distances"
+   ],
+   "prize": null,
+   "status": "solved (Lean)"
+  },
+  "1090": {
+   "tags": [
+    "geometry",
+    "ramsey theory"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "1091": {
+   "tags": [
+    "chromatic number",
+    "graph theory"
+   ],
+   "prize": null,
+   "status": "solved"
+  },
+  "1092": {
+   "tags": [
+    "chromatic number",
+    "graph theory"
+   ],
+   "prize": null,
+   "status": "disproved (Lean)"
+  },
+  "1093": {
+   "tags": [
+    "number theory",
+    "binomial coefficients"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "1094": {
+   "tags": [
+    "number theory",
+    "binomial coefficients"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "1095": {
+   "tags": [
+    "number theory",
+    "binomial coefficients"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "1096": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "1097": {
+   "tags": [
+    "number theory",
+    "additive combinatorics"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "1098": {
+   "tags": [
+    "group theory"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "1099": {
+   "tags": [
+    "number theory",
+    "divisors"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "1100": {
+   "tags": [
+    "number theory",
+    "divisors"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "1101": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "1102": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "solved (Lean)"
+  },
+  "1103": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "1104": {
+   "tags": [
+    "graph theory",
+    "chromatic number"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "1105": {
+   "tags": [
+    "graph theory",
+    "ramsey theory"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "1106": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "1107": {
+   "tags": [
+    "number theory",
+    "powerful"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "1108": {
+   "tags": [
+    "number theory",
+    "factorials"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "1109": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "1110": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "1111": {
+   "tags": [
+    "graph theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "1112": {
+   "tags": [
+    "additive combinatorics"
+   ],
+   "prize": null,
+   "status": "open (Lean)"
+  },
+  "1113": {
+   "tags": [
+    "number theory",
+    "covering systems"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "1114": {
+   "tags": [
+    "analysis",
+    "polynomials"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "1115": {
+   "tags": [
+    "analysis"
+   ],
+   "prize": null,
+   "status": "solved"
+  },
+  "1116": {
+   "tags": [
+    "analysis"
+   ],
+   "prize": null,
+   "status": "solved (Lean)"
+  },
+  "1117": {
+   "tags": [
+    "analysis"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "1118": {
+   "tags": [
+    "analysis"
+   ],
+   "prize": null,
+   "status": "solved"
+  },
+  "1119": {
+   "tags": [
+    "analysis",
+    "set theory"
+   ],
+   "prize": null,
+   "status": "independent"
+  },
+  "1120": {
+   "tags": [
+    "analysis"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "1121": {
+   "tags": [
+    "geometry"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "1122": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "1123": {
+   "tags": [
+    "algebra"
+   ],
+   "prize": "$100",
+   "status": "independent"
+  },
+  "1124": {
+   "tags": [
+    "geometry"
+   ],
+   "prize": null,
+   "status": "proved"
+  },
+  "1125": {
+   "tags": [
+    "analysis"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "1126": {
+   "tags": [
+    "analysis"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "1127": {
+   "tags": [
+    "geometry",
+    "distances",
+    "set theory"
+   ],
+   "prize": null,
+   "status": "independent"
+  },
+  "1128": {
+   "tags": [
+    "set theory",
+    "ramsey theory",
+    "hypergraphs"
+   ],
+   "prize": "$50",
+   "status": "disproved (Lean)"
+  },
+  "1129": {
+   "tags": [
+    "analysis",
+    "polynomials"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "1130": {
+   "tags": [
+    "analysis",
+    "polynomials"
+   ],
+   "prize": null,
+   "status": "proved"
+  },
+  "1131": {
+   "tags": [
+    "analysis",
+    "polynomials"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "1132": {
+   "tags": [
+    "analysis",
+    "polynomials"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "1133": {
+   "tags": [
+    "analysis",
+    "polynomials"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "1134": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": "£10",
+   "status": "disproved (Lean)"
+  },
+  "1135": {
+   "tags": [
+    "number theory",
+    "iterated functions"
+   ],
+   "prize": "$500",
+   "status": "open"
+  },
+  "1136": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "1137": {
+   "tags": [
+    "number theory",
+    "primes"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "1138": {
+   "tags": [
+    "number theory",
+    "primes"
+   ],
+   "prize": null,
+   "status": "disproved (Lean)"
+  },
+  "1139": {
+   "tags": [
+    "number theory",
+    "primes"
+   ],
+   "prize": null,
+   "status": "open (Lean)"
+  },
+  "1140": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "disproved"
+  },
+  "1141": {
+   "tags": [
+    "number theory",
+    "primes"
+   ],
+   "prize": null,
+   "status": "disproved (Lean)"
+  },
+  "1142": {
+   "tags": [
+    "number theory",
+    "primes"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "1143": {
+   "tags": [
+    "number theory",
+    "primes"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "1144": {
+   "tags": [
+    "number theory",
+    "probability"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "1145": {
+   "tags": [
+    "additive combinatorics",
+    "additive basis"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "1146": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "1147": {
+   "tags": [
+    "irrational",
+    "additive basis"
+   ],
+   "prize": null,
+   "status": "disproved (Lean)"
+  },
+  "1148": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "1149": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "1150": {
+   "tags": [
+    "analysis",
+    "polynomials"
+   ],
+   "prize": null,
+   "status": "open (Lean)"
+  },
+  "1151": {
+   "tags": [
+    "analysis",
+    "polynomials"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "1152": {
+   "tags": [
+    "analysis",
+    "polynomials"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "1153": {
+   "tags": [
+    "analysis",
+    "polynomials"
+   ],
+   "prize": null,
+   "status": "proved"
+  },
+  "1154": {
+   "tags": [
+    "analysis"
+   ],
+   "prize": null,
+   "status": "not disprovable"
+  },
+  "1155": {
+   "tags": [
+    "graph theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "1156": {
+   "tags": [
+    "graph theory",
+    "chromatic number"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "1157": {
+   "tags": [
+    "hypergraphs",
+    "turan number"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "1158": {
+   "tags": [
+    "hypergraphs",
+    "turan number"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "1159": {
+   "tags": [
+    "combinatorics"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "1160": {
+   "tags": [
+    "group theory"
+   ],
+   "prize": null,
+   "status": "falsifiable"
+  },
+  "1161": {
+   "tags": [
+    "group theory"
+   ],
+   "prize": null,
+   "status": "solved (Lean)"
+  },
+  "1162": {
+   "tags": [
+    "group theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "1163": {
+   "tags": [
+    "group theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "1164": {
+   "tags": [
+    "probability"
+   ],
+   "prize": null,
+   "status": "proved"
+  },
+  "1165": {
+   "tags": [
+    "probability"
+   ],
+   "prize": null,
+   "status": "solved"
+  },
+  "1166": {
+   "tags": [
+    "probability"
+   ],
+   "prize": null,
+   "status": "proved"
+  },
+  "1167": {
+   "tags": [
+    "set theory",
+    "ramsey theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "1168": {
+   "tags": [
+    "set theory",
+    "ramsey theory"
+   ],
+   "prize": null,
+   "status": "not disprovable"
+  },
+  "1169": {
+   "tags": [
+    "set theory",
+    "ramsey theory"
+   ],
+   "prize": null,
+   "status": "not disprovable"
+  },
+  "1170": {
+   "tags": [
+    "set theory",
+    "ramsey theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "1171": {
+   "tags": [
+    "set theory",
+    "ramsey theory"
+   ],
+   "prize": null,
+   "status": "not disprovable"
+  },
+  "1172": {
+   "tags": [
+    "set theory",
+    "ramsey theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "1173": {
+   "tags": [
+    "set theory",
+    "combinatorics"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "1174": {
+   "tags": [
+    "set theory",
+    "ramsey theory"
+   ],
+   "prize": null,
+   "status": "not disprovable"
+  },
+  "1175": {
+   "tags": [
+    "set theory",
+    "chromatic number"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "1176": {
+   "tags": [
+    "set theory",
+    "ramsey theory"
+   ],
+   "prize": null,
+   "status": "not disprovable"
+  },
+  "1177": {
+   "tags": [
+    "set theory",
+    "chromatic number",
+    "hypergraphs"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "1178": {
+   "tags": [
+    "graph theory",
+    "hypergraphs"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "1179": {
+   "tags": [
+    "additive combinatorics",
+    "probability"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "1180": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "1181": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "1182": {
+   "tags": [
+    "graph theory",
+    "ramsey theory"
+   ],
+   "prize": null,
+   "status": "open (Lean)"
+  },
+  "1183": {
+   "tags": [
+    "combinatorics",
+    "ramsey theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "1184": {
+   "tags": [
+    "number theory",
+    "primes"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "1185": {
+   "tags": [
+    "additive combinatorics",
+    "arithmetic progressions"
+   ],
+   "prize": null,
+   "status": "solved (Lean)"
+  },
+  "1186": {
+   "tags": [
+    "additive combinatorics",
+    "arithmetic progressions"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "1187": {
+   "tags": [
+    "number theory",
+    "primes",
+    "additive combinatorics",
+    "arithmetic progressions"
+   ],
+   "prize": null,
+   "status": "solved (Lean)"
+  },
+  "1188": {
+   "tags": [
+    "number theory",
+    "covering systems"
+   ],
+   "prize": null,
+   "status": "open (Lean)"
+  },
+  "1189": {
+   "tags": [
+    "number theory",
+    "covering systems"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "1190": {
+   "tags": [
+    "number theory",
+    "covering systems"
+   ],
+   "prize": null,
+   "status": "solved (Lean)"
+  },
+  "1191": {
+   "tags": [
+    "additive combinatorics",
+    "sidon sets"
+   ],
+   "prize": "$1000",
+   "status": "open"
+  },
+  "1192": {
+   "tags": [
+    "additive combinatorics",
+    "additive basis"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "1193": {
+   "tags": [
+    "additive combinatorics"
+   ],
+   "prize": null,
+   "status": "solved (Lean)"
+  },
+  "1194": {
+   "tags": [
+    "additive combinatorics",
+    "additive basis",
+    "sidon sets"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "1195": {
+   "tags": [
+    "number theory",
+    "analysis"
+   ],
+   "prize": null,
+   "status": "solved (Lean)"
+  },
+  "1196": {
+   "tags": [
+    "number theory",
+    "primitive sets"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "1197": {
+   "tags": [
+    "analysis"
+   ],
+   "prize": null,
+   "status": "disproved (Lean)"
+  },
+  "1198": {
+   "tags": [
+    "additive combinatorics",
+    "ramsey theory"
+   ],
+   "prize": null,
+   "status": "disproved"
+  },
+  "1199": {
+   "tags": [
+    "additive combinatorics",
+    "ramsey theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "1200": {
+   "tags": [
+    "number theory",
+    "primes"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "1201": {
+   "tags": [
+    "number theory",
+    "primes"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "1202": {
+   "tags": [
+    "number theory",
+    "primes"
+   ],
+   "prize": null,
+   "status": "solved (Lean)"
+  },
+  "1203": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "1204": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "1205": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "solved (Lean)"
+  },
+  "1206": {
+   "tags": [
+    "number theory",
+    "sidon sets"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "1207": {
+   "tags": [
+    "geometry",
+    "distances"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "1208": {
+   "tags": [
+    "geometry",
+    "distances"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "1209": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "1210": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "1211": {
+   "tags": [
+    "number theory",
+    "ramsey theory"
+   ],
+   "prize": null,
+   "status": "solved (Lean)"
+  },
+  "1212": {
+   "tags": [
+    "number theory",
+    "primes"
+   ],
+   "prize": null,
+   "status": "open (Lean)"
+  },
+  "1213": {
+   "tags": [
+    "additive combinatorics"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "1214": {
+   "tags": [
+    "number theory"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "1215": {
+   "tags": [
+    "analysis"
+   ],
+   "prize": null,
+   "status": "disproved"
+  },
+  "1216": {
+   "tags": [
+    "graph theory",
+    "ramsey theory"
+   ],
+   "prize": null,
+   "status": "disproved"
+  },
+  "1217": {
+   "tags": [
+    "number theory",
+    "divisors",
+    "primitive sets"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "1218": {
+   "tags": [
+    "ramsey theory",
+    "set theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "1219": {
+   "tags": [
+    "ramsey theory",
+    "set theory"
+   ],
+   "prize": null,
+   "status": "proved (Lean)"
+  },
+  "1220": {
+   "tags": [
+    "ramsey theory",
+    "set theory"
+   ],
+   "prize": null,
+   "status": "open"
+  },
+  "1221": {
+   "tags": [
+    "analysis",
+    "distribution"
+   ],
+   "prize": null,
+   "status": "open"
+  }
+ }
+}

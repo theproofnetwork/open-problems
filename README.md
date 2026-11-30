@@ -49,6 +49,12 @@ Everything else is in [`excluded.json`](excluded.json), with the reasons. A Prov
 the two answers to a yes-or-no question and may be false; then no proof exists and its market resolves NO.
 `"constructive": true` means the statement doesn't rest on `Classical.choice`.
 
+An entry's `tags` (at most 10, the platform's limit) are its source; its AMS class; for an Erdős problem,
+erdosproblems.com's own tags and `erdos prize` where a prize is offered ([`metadata/erdos.json`](metadata/erdos.json),
+from [teorth/erdosproblems](https://github.com/teorth/erdosproblems), Apache-2.0, refreshed with
+`scripts/fetch_erdos_metadata.py`); topics from the Mathlib definitions its statement rests on (the table `TOPICS` in
+`scripts/build_index.py`: `Nat.Prime` gives "prime numbers", `SimpleGraph` "graph theory", …); and `yes no question`.
+
 **Nobody checked that a statement says what its title says.** formal-conjectures reviews its statements, but
 misformalizations happen: a statement can be vacuous, easy by accident or false by accident. Traders judge that.
 

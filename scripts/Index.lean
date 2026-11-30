@@ -63,6 +63,34 @@ def statementFacts (env : Environment) (n : Name) : StateM (Std.HashMap Name Fac
     f := { usesSorry := f.usesSorry || g.usesSorry, axioms := g.axioms.foldl NameSet.insert f.axioms }
   return f
 
+/-- Module roots of this repository and its support package: their definitions are looked into, everything
+else (Mathlib, Lean, Batteries, …) is reported as used and not descended into. -/
+def ourRoots : List Name := [`FormalConjectures, `FormalConjecturesUtil, `FormalConjecturesForMathlib, `Prove2Me]
+
+def isOurs (env : Environment) (n : Name) : Bool :=
+  match env.getModuleIdxFor? n with
+  | some i => ourRoots.contains (env.header.moduleNames[i.toNat]!.getRoot)
+  | none => false  -- declared in no imported module: nothing to look into
+
+/-- The constants outside this repository that `n` rests on, through the types of everything and the values of
+this repository's own definitions (not the proofs of its lemmas), memoized. For tags: what a statement is about. -/
+partial def externals (env : Environment) (n : Name) : StateM (Std.HashMap Name NameSet) NameSet := do
+  if let some s := (← get)[n]? then return s
+  modify (·.insert n {})  -- guards against cycles
+  let some ci := env.find? n | return {}
+  let used := ci.type.getUsedConstants ++
+    (if ci matches .defnInfo _ | .opaqueInfo _ then ((ci.value? (allowOpaque := true)).map (·.getUsedConstants)).getD #[]
+     else #[])
+  let mut s : NameSet := {}
+  for m in used do
+    if m == n then continue
+    if isOurs env m then
+      s := (← externals env m).foldl NameSet.insert s
+    else
+      s := s.insert m
+  modify (·.insert n s)
+  return s
+
 def kindName : FormalProofKind → String
   | .formalConjecturesProof => "formal_conjectures"
   | .lean4 => "lean4"
@@ -90,6 +118,7 @@ unsafe def main (args : List String) : IO Unit := do
     let proofs ← getFormalProofTags
     let wanted := Std.HashSet.ofArray mods
     let mut cache : Std.HashMap Name Facts := {}
+    let mut extCache : Std.HashMap Name NameSet := {}
     let mut rows : Array Json := #[]
     let candidates := (tags.filter (·.category == .research .open)).map (fun t => (t.declName, t.informal))
       ++ more.map (·, "")
@@ -101,6 +130,8 @@ unsafe def main (args : List String) : IO Unit := do
       let (f, c) := (statementFacts env n).run cache
       cache := c
       let ps := (privates env mod n {}).2
+      let (ext, c2) := (externals env n).run extCache
+      extCache := c2
       let range ← findDeclarationRanges? n
       let doc ← findDocString? env n
       let subj := subjects.filter (·.declName == n) |>.toList.flatMap (·.subjects) |>.filterMap (·.toNat?)
@@ -115,7 +146,8 @@ unsafe def main (args : List String) : IO Unit := do
         ("sorry", f.usesSorry),
         ("axioms", toJson (f.axioms.toList.filter (!allowed.contains ·) |>.map (·.toString))),
         ("classical", f.axioms.contains ``Classical.choice),
-        ("private", toJson (ps.toList.map (·.toString)))]
+        ("private", toJson (ps.toList.map (·.toString))),
+        ("uses", toJson ((ext.toList.filter (!·.isInternal)).map (·.toString (escape := false)) |>.toArray.qsort (· < ·)))]
     let docs := mods.filterMap fun m =>
       (getModuleDoc? env m).map fun ds => (m.toString, toJson ("\n\n".intercalate (ds.toList.map (·.doc))))
     return Json.mkObj [("theorems", Json.arr rows), ("moduleDocs", Json.mkObj docs.toList)]

@@ -33,6 +33,58 @@ SOURCE_TAG = {"ErdosProblems": "erdos problems", "OEIS": "oeis", "Wikipedia": "w
               "LittProblems": "litt problems", "Other": None, "Subsets": None}
 
 
+# What a statement is about, from the Mathlib constants it rests on (`uses`, from scripts/Index.lean): a constant
+# whose name is a key, or starts with a key and a dot, gives the tag. Specific ones first; the fallbacks only when
+# an entry got no topic at all (neither from here nor from its AMS class).
+TOPICS = {
+    "Nat.Prime": "prime numbers", "Nat.Primes": "prime numbers", "Prime": "prime numbers",
+    "Nat.primeCounting": "prime numbers", "Nat.primeCounting'": "prime numbers", "Nat.nth_prime": "prime numbers",
+    "Nat.primeFactors": "prime factors", "Nat.factorization": "prime factors", "Nat.primeFactorsList": "prime factors",
+    "Nat.divisors": "divisors", "Nat.properDivisors": "divisors", "Nat.Perfect": "perfect numbers",
+    "ArithmeticFunction": "arithmetic functions", "Nat.totient": "arithmetic functions",
+    "Nat.Coprime": "divisibility", "Nat.gcd": "divisibility", "Nat.lcm": "divisibility",
+    "Nat.factorial": "factorials", "Nat.choose": "binomial coefficients", "Nat.fib": "fibonacci numbers",
+    "Nat.digits": "digits", "Nat.ofDigits": "digits", "Squarefree": "squarefree numbers",
+    "Nat.Partition": "partitions", "ZMod": "modular arithmetic", "Nat.ModEq": "modular arithmetic",
+    "Int.ModEq": "modular arithmetic", "legendreSym": "modular arithmetic", "jacobiSym": "modular arithmetic",
+    "Polynomial": "polynomials", "MvPolynomial": "polynomials",
+    "NumberField": "algebraic number theory", "IsAlgebraic": "irrationality and transcendence",
+    "Transcendental": "irrationality and transcendence", "Irrational": "irrationality and transcendence",
+    "riemannZeta": "zeta function", "LSeries": "l functions", "DirichletCharacter": "l functions",
+    "WeierstrassCurve": "elliptic curves", "EllipticCurve": "elliptic curves",
+    "SimpleGraph": "graph theory", "Digraph": "graph theory",
+    "SimpleGraph.chromaticNumber": "graph coloring", "SimpleGraph.Coloring": "graph coloring",
+    "SimpleGraph.Colorable": "graph coloring",
+    "Matrix": "linear algebra", "LinearMap": "linear algebra", "Module.finrank": "linear algebra",
+    "Submodule": "linear algebra",
+    "MeasureTheory": "measure theory", "ProbabilityTheory": "probability", "PMF": "probability",
+    "EuclideanSpace": "geometry", "EuclideanGeometry": "geometry", "Convex": "convexity",
+    "convexHull": "convexity", "ConvexOn": "convexity",
+    "Subgroup": "group theory", "Sylow": "group theory", "IsCyclic": "group theory", "Equiv.Perm": "permutations",
+    "deriv": "calculus", "HasDerivAt": "calculus", "iteratedDeriv": "calculus", "ContDiff": "calculus",
+    "intervalIntegral": "integrals", "AnalyticAt": "complex analysis", "DifferentiableOn": "calculus",
+    "Asymptotics": "asymptotics", "Filter.atTop": "asymptotics",
+    "Turing": "computability", "Computable": "computability", "Nat.Partrec": "computability",
+    "Partrec": "computability",
+    "Cardinal.aleph": "set theory", "Cardinal.beth": "set theory", "Ordinal": "set theory",  # not Cardinal.mk: a size
+    "TopologicalSpace": "topology", "ModelWithCorners": "manifolds", "CategoryTheory": "category theory",
+    "Function.IsPeriodicPt": "dynamical systems", "Function.periodicPts": "dynamical systems",
+}
+FALLBACK_TOPICS = {"Finset": "combinatorics", "Finpartition": "combinatorics"}
+
+
+def topics(uses, table=TOPICS):
+    """The tags of `table` whose key names one of the constants, in the table's order."""
+    found = set()
+    for name in uses:
+        parts = name.split(".")
+        for i in range(1, len(parts) + 1):  # every key it starts with: SimpleGraph.chromaticNumber is both
+            tag_ = table.get(".".join(parts[:i]))
+            if tag_:
+                found.add(tag_)
+    return [t for t in dict.fromkeys(table.values()) if t in found]
+
+
 def ams_names():
     """AMS class number → its name, from the constructors' docstrings."""
     text = (ROOT / ".lake/packages/open_problems_support/FormalConjecturesUtil/Attributes/AMS.lean").read_text()
@@ -91,6 +143,8 @@ def main():
     upstream = json.loads((ROOT / "upstream.json").read_text())
     p2m_path = ROOT / "Prove2Me/upstream.json"
     p2m = json.loads(p2m_path.read_text()) if p2m_path.exists() else {"theorems": {}}
+    erdos_path = ROOT / "metadata/erdos.json"
+    erdos = json.loads(erdos_path.read_text())["problems"] if erdos_path.exists() else {}
     dup_path = ROOT / "Prove2Me/duplicates.json"
     possible = json.loads(dup_path.read_text())["possible"] if dup_path.exists() else {}
     # One run per library: their declarations needn't have distinct names across libraries.
@@ -146,9 +200,17 @@ def main():
             dup = None
             title = title_of(raw["moduleDocs"].get(row["module"]), row["theorem"], per_module.get(row["module"], {}))
         tags += [tag(ams[s]) for s in row["subjects"] if s in ams]
-        if row["question"] == "yes_no":
-            tags.append("yes no question")
-        tags = list(dict.fromkeys(t for t in tags if t))[:10]
+        m = re.fullmatch(r"FormalConjectures\.ErdosProblems\.Erdos(\d+)", row["module"])
+        meta = erdos.get(m.group(1)) if m else None
+        if meta:  # erdosproblems.com's own tags, and whether a prize is offered
+            tags += [tag(x) for x in meta["tags"]] + (["erdos prize"] if meta["prize"] else [])
+        found = topics(row.get("uses") or [])
+        if not found and len(tags) <= 1:
+            found = topics(row.get("uses") or [], FALLBACK_TOPICS)
+        tags += found
+        tags = list(dict.fromkeys(t for t in tags if t))
+        # At most 10 (the platform's limit), and the yes/no warning always among them.
+        tags = tags[:9] + ["yes no question"] if row["question"] == "yes_no" else tags[:10]
         entries.append({
             "module": row["module"], "theorem": row["theorem"], "title": title,
             "file": str(file), "line": row["line"], "endLine": row["endLine"],
