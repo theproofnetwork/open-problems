@@ -33,18 +33,25 @@ REPO_URL = "https://github.com/theproofnetwork/open-problems"
 
 
 def call(base, token, method, path, body=None):
-    req = urllib.request.Request(f"{base}/api/v1{path}", method=method,
-                                 data=None if body is None else json.dumps(body).encode(),
-                                 headers={"Authorization": f"Bearer {token}", "Content-Type": "application/json",
-                                          "Accept": "application/json", "User-Agent": "open-problems-importer"})
-    try:
-        with urllib.request.urlopen(req, timeout=60) as res:
-            return res.status, json.loads(res.read() or b"null")
-    except urllib.error.HTTPError as e:
+    """One API request; a network failure (DNS, timeout, reset) is retried with a pause, never fatal at once."""
+    last = None
+    for attempt in range(8):
+        req = urllib.request.Request(f"{base}/api/v1{path}", method=method,
+                                     data=None if body is None else json.dumps(body).encode(),
+                                     headers={"Authorization": f"Bearer {token}", "Content-Type": "application/json",
+                                              "Accept": "application/json", "User-Agent": "open-problems-importer"})
         try:
-            return e.code, json.loads(e.read() or b"null")
-        except ValueError:
-            return e.code, None
+            with urllib.request.urlopen(req, timeout=60) as res:
+                return res.status, json.loads(res.read() or b"null")
+        except urllib.error.HTTPError as e:
+            try:
+                return e.code, json.loads(e.read() or b"null")
+            except ValueError:
+                return e.code, None
+        except (urllib.error.URLError, OSError) as e:  # includes timeouts and name-resolution failures
+            last = e
+            time.sleep(min(60, 5 * 2 ** attempt))
+    raise SystemExit(f"{method} {path}: the network failed 8 times in a row ({last}); run again, it picks up where it was")
 
 
 def description(e):
@@ -126,9 +133,14 @@ def main():
         verifier = official[0]["slug"]
         print(f"verifier: {verifier} ({official[0]['name']})", file=sys.stderr)
 
-    # First every request, then the checks together: the verifier runs them side by side.
-    waiting = []  # (entry, pending market id)
-    tagged = set()
+    # The platform lets one account have 10 checks waiting or running at once (429 too_many_runs). So: submit while
+    # that allows, wait for checks to finish, go on. Safe to run again: markets already pending (or opened from
+    # this run's earlier attempt) are found by challenge title and due date, and not made twice.
+    titles = [e["title"] for e in entries]
+    if len(set(titles)) != len(titles):
+        print("warning: two selected entries share a title; the second may be taken for a market that exists", file=sys.stderr)
+    entry_of = {e["title"]: e for e in entries}
+    tagged, existing, waiting = set(), set(), []  # waiting: (entry, pending market id)
 
     def set_tags(e, problem):
         if problem in tagged or not e["tags"]:
@@ -138,30 +150,64 @@ def main():
         if status != 200:
             print(f"  tags of {e['theorem']} not set: {status} {json.dumps(res)[:300]}")
 
-    for e in entries:
-        challenge = {"title": e["title"], "description": description(e),
-                     "locator": {"git": {"repoUrl": REPO_URL, "commit": a.commit},
-                                 "params": {"module": e["module"], "theorem": e["theorem"]}}}
-        # One market per due date, all on the same challenge: the first request creates it (and its check), the
-        # others find it by its locator. The platform keeps one problem page per challenge.
-        bodies = [{"newChallenge": challenge, "verifier": verifier, "dueAt": due} for due in dues]
-        if not a.write:
-            print(json.dumps(bodies, indent=1, ensure_ascii=False))
-            continue
-        for body in bodies:
-            status, res = call(base, token, "POST", "/markets", body)
-            if status == 201:
-                print(f"opened {e['theorem']} (due {body['dueAt'][:10]}): {res['url']}")
-                set_tags(e, res["problem"]["id"])
-            elif status == 202:
-                print(f"checking {e['theorem']} (due {body['dueAt'][:10]}): {res['url']}")
-                waiting.append((e, res["id"]))
-            else:
-                print(f"refused {e['theorem']} (due {body['dueAt'][:10]}): {status} {json.dumps(res)[:500]}")
+    def adopt(row):
+        """A pending market that exists already (from an earlier run)."""
+        e = entry_of.get(row["challenge"]["title"])
+        if e is None or row["status"] not in ("checking", "opened"):
+            return
+        existing.add((e["title"], row["dueAt"][:10]))
+        if row["status"] == "checking":
+            waiting.append((e, row["id"]))
+        elif row.get("market"):
+            _, market = call(base, token, "GET", f"/markets/{row['market']['id']}")
+            set_tags(e, market["problem"]["id"])
 
+    if a.write:
+        _, mine = call(base, token, "GET", "/me/pending-markets")
+        for row in (mine or {}).get("items", []):
+            adopt(row)
+        if existing:
+            print(f"{len(existing)} markets are pending or opened already; not made again")
+
+    todo = list(entries)
     deadline = time.time() + a.wait
-    while waiting and time.time() < deadline:
-        time.sleep(20)
+    while True:
+        blocked = False
+        for e in list(todo):
+            challenge = {"title": e["title"], "description": description(e),
+                         "locator": {"git": {"repoUrl": REPO_URL, "commit": a.commit},
+                                     "params": {"module": e["module"], "theorem": e["theorem"]}}}
+            for due in dues:
+                if (e["title"], due[:10]) in existing:
+                    continue
+                body = {"newChallenge": challenge, "verifier": verifier, "dueAt": due}
+                if not a.write:
+                    print(json.dumps(body, indent=1, ensure_ascii=False))
+                    existing.add((e["title"], due[:10]))
+                    continue
+                status, res = call(base, token, "POST", "/markets", body)
+                if status == 201:
+                    print(f"opened {e['theorem']} (due {due[:10]}): {res['url']}")
+                    existing.add((e["title"], due[:10]))
+                    set_tags(e, res["problem"]["id"])
+                elif status == 202:
+                    print(f"checking {e['theorem']} (due {due[:10]}): {res['url']}")
+                    existing.add((e["title"], due[:10]))
+                    waiting.append((e, res["id"]))
+                elif status == 429 and (res or {}).get("error", {}).get("code") == "too_many_runs":
+                    blocked = True
+                    break
+                else:
+                    print(f"refused {e['theorem']} (due {due[:10]}): {status} {json.dumps(res)[:500]}")
+                    existing.add((e["title"], due[:10]))  # not tried again in this run
+            if blocked:
+                break
+            todo.remove(e)
+        if not a.write or (not todo and not waiting):
+            break
+        if time.time() > deadline:
+            break
+        time.sleep(30)
         for e, pid in list(waiting):
             _, res = call(base, token, "GET", f"/pending-markets/{pid}")
             if res and res["status"] == "opened":
@@ -172,10 +218,9 @@ def main():
             elif res and res["status"] in ("failed", "cancelled"):
                 print(f"  {res['status']} {e['theorem']}: {res.get('reason')}: {res.get('message')}")
                 waiting.remove((e, pid))
-    if waiting:
-        print(f"{len(waiting)} still checking: " + ", ".join(sorted({e['theorem'] for e, _ in waiting}))
-              + "; run again later to set their tags")
-
+    if todo or waiting:
+        print(f"not finished: {len(todo)} problems not yet submitted, {len(waiting)} markets still checking; "
+              "run the same command again to go on")
 
 if __name__ == "__main__":
     main()
