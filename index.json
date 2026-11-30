@@ -24498,7 +24498,7 @@
   {
    "module": "FormalConjectures.Millennium.PvsNP",
    "theorem": "ComplexityTheory.P_ne_NP",
-   "title": "Conjectures in Complexity Theory (P_ne_NP)",
+   "title": "P ≠ NP",
    "file": "FormalConjectures/Millennium/PvsNP.lean",
    "line": 39,
    "endLine": 45,
@@ -24528,7 +24528,7 @@
   {
    "module": "FormalConjectures.Millennium.PvsNP",
    "theorem": "ComplexityTheory.NP_ne_coNP",
-   "title": "Conjectures in Complexity Theory (NP_ne_coNP)",
+   "title": "NP ≠ coNP",
    "file": "FormalConjectures/Millennium/PvsNP.lean",
    "line": 47,
    "endLine": 53,
@@ -59726,7 +59726,7 @@
   {
    "module": "Prove2Me.Theorems.Thm_PvsNP_P_ne_NP",
    "theorem": "PvsNP.P_ne_NP",
-   "title": "P vs NP",
+   "title": "P ≠ NP",
    "file": "Prove2Me/Theorems/Thm_PvsNP_P_ne_NP.lean",
    "line": 10,
    "endLine": 10,

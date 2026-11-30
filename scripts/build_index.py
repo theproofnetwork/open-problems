@@ -106,6 +106,14 @@ def plain_title(text):
     return re.sub(r"\s+", " ", re.sub(r"\s+--\s+", " – ", text)).strip()
 
 
+# Titles set by hand, by theorem name: the problems people look for by name.
+TITLE_OVERRIDES = {
+    "ComplexityTheory.P_ne_NP": "P ≠ NP",
+    "PvsNP.P_ne_NP": "P ≠ NP",
+    "ComplexityTheory.NP_ne_coNP": "NP ≠ coNP",
+}
+
+
 def title_of(module_doc, theorem, siblings):
     """The module docstring's first heading. When the module has several open theorems, a variant
     (`….variants.<name>`) gets "(variant <name>)" and any other theorem but the main one its last name part;
@@ -215,6 +223,7 @@ def main():
             tags = [t for t in [SOURCE_TAG.get(folder, tag(folder))] if t]
             dup = None
             title = title_of(raw["moduleDocs"].get(row["module"]), row["theorem"], per_module.get(row["module"], {}))
+        title = TITLE_OVERRIDES.get(row["theorem"], title)
         tags += [tag(ams[s]) for s in row["subjects"] if s in ams]
         meta = erdos_meta(row, erdos)
         if meta:  # erdosproblems.com's own tags, whether a prize is offered, and whether it is solved on paper
