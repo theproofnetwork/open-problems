@@ -29,7 +29,7 @@ such that every integer $\leq N$ lies in at least 10 of them?
 - [erdosproblems.com/689](https://www.erdosproblems.com/689)
 
 The version of this problem with $10$ replaced by $2$ is `Erdos689.erdos_689` in
-`FormalConjectures.ErdosProblems.«689»`.
+`FormalConjectures.ErdosProblems.Erdos689`.
 -/
 
 @[expose] public section

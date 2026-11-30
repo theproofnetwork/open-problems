@@ -30,7 +30,7 @@ Both parts of the problem are due to D. V. Anosov.
 
 @[expose] public section
 
-namespace Kourovka.«8.8»
+namespace Kourovka.Kourovka8_8
 
 /--
 Does there exist a non-cyclic finitely-generated group $G$ containing an
@@ -58,4 +58,4 @@ theorem kourovka_8_8b :
       ∃ a : G, ∀ g : G, ∃ n : ℤ, IsConj g (a ^ n) := by
   sorry
 
-end Kourovka.«8.8»
+end Kourovka.Kourovka8_8

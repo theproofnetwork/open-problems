@@ -40,7 +40,7 @@ minimizers as the surface itself.
 
 @[expose] public section
 
-namespace Arxiv.«2602.02349»
+namespace Arxiv.arXiv_2602_02349
 
 /-- A finite domain containing every positive integer edge tuple of volume $n$. -/
 abbrev SideTuple (n k : ℕ) := Fin k → Fin (n + 1)
@@ -141,4 +141,4 @@ theorem minimum_surface_box_unique :
     ∀ n : ℕ, 1 ≤ n → ∀ k : ℕ, 2 ≤ k → ∃! d : SideTuple n k, IsMinimizer d := by
   sorry
 
-end Arxiv.«2602.02349»
+end Arxiv.arXiv_2602_02349

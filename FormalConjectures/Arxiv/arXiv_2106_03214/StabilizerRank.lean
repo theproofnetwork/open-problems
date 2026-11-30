@@ -35,7 +35,7 @@ methods for circuits with non-Clifford gates.
 
 @[expose] public section
 
-namespace Arxiv.«2106.03214».StabilizerRank
+namespace Arxiv.arXiv_2106_03214.StabilizerRank
 
 /-- The computational-basis indices of $n$ qubits. -/
 abbrev BitVector (n : ℕ) := Fin n → ZMod 2
@@ -207,4 +207,4 @@ theorem superpolynomial_stabilizer_rank :
       HasStabilizerDecomposition r (magicState n) → C * n ^ d < r := by
   sorry
 
-end Arxiv.«2106.03214».StabilizerRank
+end Arxiv.arXiv_2106_03214.StabilizerRank

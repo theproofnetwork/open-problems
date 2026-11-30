@@ -35,7 +35,7 @@ guarantees that the product of two normal nilpotent subgroups is nilpotent.
 
 open scoped commutatorElement
 
-namespace Kourovka.«1.40»
+namespace Kourovka.Kourovka1_40
 
 variable {G : Type*} [Group G]
 
@@ -69,4 +69,4 @@ theorem kourovka_1_40 :
       IsEngelGroup G := by
   sorry
 
-end Kourovka.«1.40»
+end Kourovka.Kourovka1_40

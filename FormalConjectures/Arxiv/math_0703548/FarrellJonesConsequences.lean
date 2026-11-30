@@ -34,7 +34,7 @@ integral domains.
 
 @[expose] public section
 
-namespace Arxiv.«math.0703548»
+namespace Arxiv.math_0703548
 
 open scoped Classical in
 /--
@@ -101,4 +101,4 @@ theorem bass_conjecture_integral_domain {R : Type*} [CommRing R] [IsDomain R] {G
     matrixHattoriStallingsTraceAt A g = 0 := by
   sorry
 
-end Arxiv.«math.0703548»
+end Arxiv.math_0703548

@@ -27,7 +27,7 @@ by *Bruce C. Berndt, Raghavendra N. Bhat, Jeffrey L. Meyer, Likun Xie, Alexandru
 
 @[expose] public section
 
-namespace Arxiv.«2501.03234»
+namespace Arxiv.arXiv_2501_03234
 
 section SumS
 
@@ -131,4 +131,4 @@ theorem conjecture_4_4_def_3 (hc4_3: type_of% conjecture_4_3) : type_of% (conjec
   simp only [Filter.Eventually, Filter.mem_atTop_sets]
   exact ⟨3119+1, fun b sb bprim bodd ↦ hc4_3 b bprim bodd (by linarith)⟩
 
-end Arxiv.«2501.03234»
+end Arxiv.arXiv_2501_03234

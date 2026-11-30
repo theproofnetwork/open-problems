@@ -34,7 +34,7 @@ non-Wichmann optimal rulers also occur alongside Wichmann ones at lengths $9, 29
 
 The asymptotic growth of the minimal number of marks of an optimal ruler of length $L$ — i.e.
 the limit of $l(n)^2 / n$, conjectured to lie in $[2.434\ldots, 3]$ — is the subject of
-`FormalConjectures.ErdosProblems.«170»` (there phrased via $F(N)/\sqrt{N}$), and is not
+`FormalConjectures.ErdosProblems.Erdos170` (there phrased via $F(N)/\sqrt{N}$), and is not
 restated here.
 
 *References:*

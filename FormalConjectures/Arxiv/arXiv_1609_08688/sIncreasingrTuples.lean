@@ -33,7 +33,7 @@ including Conjecture 1.8.
 
 @[expose] public section
 
-namespace Arxiv.«1609.08688»
+namespace Arxiv.arXiv_1609_08688
 
 /--
 Let $a = (a_1, a_2, a_3)$ and $b = (b_1, b_2, b_3)$ be two triples of integers.
@@ -299,4 +299,4 @@ theorem maximalLength_pow_eventually {n : ℕ} {e : ℝ} (hn : 1 < n) (h : F n =
 theorem maximalLength_le_strong (n : ℕ) : F n ≤ Real.sqrt n ^ 3 := by
   sorry
 
-end Arxiv.«1609.08688»
+end Arxiv.arXiv_1609_08688

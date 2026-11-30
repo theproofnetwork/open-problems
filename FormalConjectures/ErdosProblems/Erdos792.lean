@@ -24,7 +24,7 @@ public import FormalConjecturesUtil
 - [erdosproblems.com/792](https://www.erdosproblems.com/792)
 - [Ben Green's Open Problem 1](https://people.maths.ox.ac.uk/greenbj/papers/open-problems.pdf#section.1):
   a related question for sets of positive integers; see `Green1.green_1` in
-  `FormalConjectures.GreensOpenProblems.«1»`.
+  `FormalConjectures.GreensOpenProblems.Green1`.
 - [AlKl90] Alon, N. and Kleitman, D. J., *Sum-free subsets*. A tribute to Paul Erdős (1990),
   13-26.
   [PDF](https://web.math.princeton.edu/~nalon/PDFS/Publications2/Sum-free%20subsets.pdf)

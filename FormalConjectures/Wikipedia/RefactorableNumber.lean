@@ -23,7 +23,7 @@ public import FormalConjecturesUtil
 An integer $n \ge 1$ is called *refactorable* (or a *$\tau$-number*, OEIS A033950) when its divisor
 count $d(n) = |\operatorname{divisors}(n)|$ divides $n$. Kennedy and Cooper (1990) introduced
 $\tau$-numbers and proved their natural density vanishes; Simon Colton (1999) independently studied
-them as refactorable numbers (see `FormalConjectures.OEIS.«111291»` for Colton's counting bound).
+them as refactorable numbers (see `FormalConjectures.OEIS.A111291` for Colton's counting bound).
 Joshua Zelinsky (2002) proved that three consecutive integers cannot all be refactorable. Both
 Colton's conjecture on infinitely many refactorable pairs $(n, n + 1)$ and Zelinsky's conjecture on
 refactorable integers in arithmetic progressions remain open.

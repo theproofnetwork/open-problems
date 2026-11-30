@@ -35,7 +35,7 @@ number (minimum size of a maximal matching).
 
 open SimpleGraph
 
-namespace Arxiv.«2507.17780»
+namespace Arxiv.arXiv_2507_17780
 
 /--
 TxGraffiti [Conjecture 3](https://arxiv.org/abs/2507.17780):
@@ -51,4 +51,4 @@ theorem tx_graffiti_conjecture_3 (V : Type) [Fintype V] [DecidableEq V]
     G.indepDominationNumber ≤ G.saturationNumber := by
   sorry
 
-end Arxiv.«2507.17780»
+end Arxiv.arXiv_2507_17780

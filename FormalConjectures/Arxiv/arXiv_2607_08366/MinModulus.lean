@@ -35,7 +35,7 @@ at which *it* is valid. Conjecture 1 says no other set of $n$ residues does bett
 
 open Finset
 
-namespace Arxiv.«2607.08366»
+namespace Arxiv.arXiv_2607_08366
 
 variable {N : ℕ}
 
@@ -117,4 +117,4 @@ theorem isValidMod_of_subsingleton {A : Finset (ZMod N)} (hA : #A ≤ 1) : IsVal
   subst this
   simpa using hsize
 
-end Arxiv.«2607.08366»
+end Arxiv.arXiv_2607_08366

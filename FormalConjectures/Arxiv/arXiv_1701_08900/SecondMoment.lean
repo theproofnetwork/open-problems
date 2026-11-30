@@ -33,7 +33,7 @@ Every partner is preferable to being unmatched.
 open Filter
 open scoped Topology
 
-namespace Arxiv.«1701.08900»
+namespace Arxiv.arXiv_1701_08900
 
 open StableMarriage.Unbalanced
 
@@ -57,4 +57,4 @@ theorem second_moment_one_extra_worker :
         C * (expectedNumStableMatchings n (n + 1)) ^ 2 := by
   sorry
 
-end Arxiv.«1701.08900»
+end Arxiv.arXiv_1701_08900

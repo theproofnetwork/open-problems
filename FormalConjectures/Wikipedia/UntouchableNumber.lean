@@ -25,7 +25,7 @@ range of the proper-divisor sum $s(n) = \sigma(n) - n = \sum_{d \mid n,\, d < n}
 at $2, 5$, and $52$.
 
 Erdős (1973) proved that untouchable integers have positive lower asymptotic density (see also
-`Erdos418.erdos_418.variants.sigma` in `FormalConjectures.ErdosProblems.«418»`), and Chen and Zhao
+`Erdos418.erdos_418.variants.sigma` in `FormalConjectures.ErdosProblems.Erdos418`), and Chen and Zhao
 (2011) proved that at least $0.06 x + o(x)$ even integers below $x$ are untouchable, giving lower
 asymptotic density at least $0.06$. Meanwhile, $5$ is conjectured to be the sole odd untouchable
 integer: writing an even integer $2k > 6$ as $p + q$ for distinct primes $p \ne q$ gives

@@ -37,7 +37,7 @@ case `k = 3` is proved. The cases `k ≥ 4` are open.
 
 open SimpleGraph
 
-namespace Arxiv.«2606.03696»
+namespace Arxiv.arXiv_2606_03696
 
 variable {V : Type*} [Fintype V] [DecidableEq V]
 
@@ -131,4 +131,4 @@ theorem bondy_conjecture.variants.large :
   intro k hk
   exact ⟨5 * k ^ 2 + 7 * k, bondy_conjecture.variants.large_explicit k hk⟩
 
-end Arxiv.«2606.03696»
+end Arxiv.arXiv_2606_03696

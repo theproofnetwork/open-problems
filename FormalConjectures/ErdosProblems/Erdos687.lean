@@ -24,7 +24,7 @@ public import FormalConjectures.GreensOpenProblems.Green46
 *References:*
 - [erdosproblems.com/687](https://www.erdosproblems.com/687)
 - [Ben Green's Open Problem 46](https://people.maths.ox.ac.uk/greenbj/papers/open-problems.pdf#problem.46):
-  the same question; see `Green46` in `FormalConjectures.GreensOpenProblems.«46»`.
+  the same question; see `Green46` in `FormalConjectures.GreensOpenProblems.Green46`.
 - [OEIS A058989](https://oeis.org/A058989): the values $Y(p_n)$, where $p_n$ is the $n$-th prime.
 - [OEIS A048670](https://oeis.org/A048670): Jacobsthal's function of $\prod_{p \leq p_n} p$,
   which is $Y(p_n) + 1$.

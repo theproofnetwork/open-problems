@@ -22,7 +22,7 @@ public import FormalConjectures.ErdosProblems.Erdos228
 # Ben Green's Open Problem 84
 
 Erdős's two-sided version of this question, $\sqrt{N} \ll |P(z)| \ll \sqrt{N}$ on the unit
-circle, is `Erdos228.erdos_228` in `FormalConjectures.ErdosProblems.«228»`.
+circle, is `Erdos228.erdos_228` in `FormalConjectures.ErdosProblems.Erdos228`.
 
 *References:*
 - [Gr24] [Green, Ben. "100 open problems." (2024).](https://people.maths.ox.ac.uk/greenbj/papers/open-problems.pdf#problem.84)

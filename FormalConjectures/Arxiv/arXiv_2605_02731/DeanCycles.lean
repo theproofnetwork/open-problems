@@ -37,7 +37,7 @@ public import FormalConjecturesUtil
 
 open SimpleGraph
 
-namespace Arxiv.«2605.02731»
+namespace Arxiv.arXiv_2605_02731
 
 /--
 **Conjecture 1.1 (Dean, 1988).** For every integer $k \geq 3$, every finite simple graph with
@@ -103,4 +103,4 @@ case `k = 3` applies to. -/
 theorem minDegree_top_fin_four : (⊤ : SimpleGraph (Fin 4)).minDegree = 3 := by
   decide
 
-end Arxiv.«2605.02731»
+end Arxiv.arXiv_2605_02731

@@ -40,7 +40,7 @@ these marginals can be converted in polynomial time to a sparse mixture of legal
 
 open ComplexityTheory
 
-namespace Arxiv.«2610.08796»
+namespace Arxiv.arXiv_2610_08796
 
 /-- The payoffs at an uncovered target and at a covered target, in that order. -/
 abbrev PayoffPair := ℚ × ℚ
@@ -115,4 +115,4 @@ theorem exists_isPolyTime_bayesNash :
       IsPolyTime solve ∧ ∀ (g : GameInput), g.Valid → g.IsBayesNash (solve g) := by
   sorry
 
-end Arxiv.«2610.08796»
+end Arxiv.arXiv_2610_08796

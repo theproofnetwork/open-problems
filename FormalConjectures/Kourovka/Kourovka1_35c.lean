@@ -27,7 +27,7 @@ by A. I. Mal'cev and L. Fuchs
 
 @[expose] public section
 
-namespace Kourovka.«1.35c»
+namespace Kourovka.Kourovka1_35c
 
 /-- A relation on a group is bi-invariant if it is preserved by both left and
 right multiplication. -/
@@ -54,4 +54,4 @@ theorem kourovka_1_35c :
     ∃ (G : Type) (_ : Group G), IsSimpleGroup G ∧ ProOrderable G := by
   sorry
 
-end Kourovka.«1.35c»
+end Kourovka.Kourovka1_35c

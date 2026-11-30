@@ -32,7 +32,7 @@ public import FormalConjecturesUtil
 
 @[expose] public section
 
-namespace Arxiv.«2107.12475»
+namespace Arxiv.arXiv_2107_12475
 
 /--
 For $n > 8$, $2^n$ is not the sum of distinct powers of $3$. Expressed here in terms of the base $3$ digits of $2^n$.
@@ -57,4 +57,4 @@ For $n = 8$, $2$ is not contained in the base $3$ digits of $2^n$.
 @[category test, AMS 5 11]
 theorem two_not_in_digits_three_pow_eight : 2 ∉ Nat.digits 3 (2^8) := by norm_num
 
-end Arxiv.«2107.12475»
+end Arxiv.arXiv_2107_12475

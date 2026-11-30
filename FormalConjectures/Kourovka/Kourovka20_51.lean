@@ -27,7 +27,7 @@ by D. MacHale
 
 @[expose] public section
 
-namespace Kourovka.«20.51»
+namespace Kourovka.Kourovka20_51
 
 /--
 Is it true that for every odd integer $t > 3$ there exists a finite non-abelian group $G$ of odd
@@ -39,4 +39,4 @@ theorem kourovka_20_51 :
       Odd (Nat.card G) ∧ Nat.card (ConjClasses G) = t := by
   sorry
 
-end Kourovka.«20.51»
+end Kourovka.Kourovka20_51

@@ -27,7 +27,7 @@ by *Benjamin Chaffin and N. J. A. Sloane*
 
 @[expose] public section
 
-namespace Arxiv.«0912.2382»
+namespace Arxiv.arXiv_0912_2382
 
 /--
 The curling number
@@ -130,4 +130,4 @@ eventually gives a sequence with curling number $1$ [Chaffin and Sloane, Conject
 theorem curling_number_conjecture (S₀ : List ℤ) (h : S₀ ≠ []) : ∃ m, k (S S₀ m) = 1 := by
   sorry
 
-end Arxiv.«0912.2382»
+end Arxiv.arXiv_0912_2382

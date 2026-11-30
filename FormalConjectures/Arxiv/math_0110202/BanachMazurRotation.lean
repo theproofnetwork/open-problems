@@ -30,7 +30,7 @@ public import FormalConjecturesUtil
 @[expose] public section
 
 open TopologicalSpace Metric MulAction
-namespace Arxiv.«math.0110202»
+namespace Arxiv.math_0110202
 
 /-- The group of linear isometric equivalences acts on the unit sphere by evaluation. -/
 instance {E : Type*} [NormedAddCommGroup E] [NormedSpace ℝ E] :
@@ -103,4 +103,4 @@ theorem banach_mazur_rotation_problem.finite_dimensional {E : Type*} [NormedAddC
     InnerProductSpaceable E := by
   sorry
 
-end Arxiv.«math.0110202»
+end Arxiv.math_0110202

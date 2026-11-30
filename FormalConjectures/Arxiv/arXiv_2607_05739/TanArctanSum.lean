@@ -34,7 +34,7 @@ public import FormalConjecturesUtil
 
 open Finset
 
-namespace Arxiv.«2607.05739»
+namespace Arxiv.arXiv_2607_05739
 
 /-- $Z_n = \prod_{k=1}^n (1 + ik)$, in the Gaussian integers. -/
 def gaussProd (n : ℕ) : GaussianInt := ∏ k ∈ Finset.Icc 1 n, (⟨1, (k : ℤ)⟩ : GaussianInt)
@@ -143,4 +143,4 @@ theorem not_isIntegerValue_of_mem_Icc_five_ten :
     ∀ n ∈ Finset.Icc 5 10, ¬ IsIntegerValue n := by
   decide
 
-end Arxiv.«2607.05739»
+end Arxiv.arXiv_2607_05739

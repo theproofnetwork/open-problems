@@ -33,7 +33,7 @@ conjecture says that a single digit is always reached in at most eleven steps.
 
 @[expose] public section
 
-namespace Arxiv.«2110.04263»
+namespace Arxiv.arXiv_2110_04263
 
 /-- The product of the base-ten digits of a natural number, with zero mapped to zero. -/
 def digitProduct : ℕ → ℕ
@@ -100,4 +100,4 @@ theorem multiplicative_persistence_conjecture :
     ∀ n : ℕ, ∃ k ≤ 11, (digitProduct^[k]) n < 10 := by
   sorry
 
-end Arxiv.«2110.04263»
+end Arxiv.arXiv_2110_04263

@@ -35,7 +35,7 @@ which comes from extending the Fibonacci and Lucas indices to $n=-1$.
 
 @[expose] public section
 
-namespace Arxiv.«2211.10788»
+namespace Arxiv.arXiv_2211_10788
 
 /-- The sum $F_n+L_{n+1}=2F_n+F_{n+2}$, using $F_0=0$ and $F_1=1$. -/
 def lucasFibonacciSum (n : ℕ) : ℕ := 2 * Nat.fib n + Nat.fib (n + 2)
@@ -90,4 +90,4 @@ theorem infinitely_many_lucas_fibonacci_sum_primes :
     {p : ℕ | p.Prime ∧ ∃ n, p = lucasFibonacciSum n}.Infinite := by
   sorry
 
-end Arxiv.«2211.10788»
+end Arxiv.arXiv_2211_10788

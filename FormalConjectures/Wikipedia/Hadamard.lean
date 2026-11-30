@@ -147,7 +147,7 @@ The smallest order for which no Hadamard matrix is presently known is $668 = 4 *
 Is `hadamardConstant` larger than $668$?
 -/
 @[category research open, AMS 15]
-theorem HadamardConjecture.variants.«167» : 668 < hadamardConstant := by
+theorem HadamardConjecture.variants.v167 : 668 < hadamardConstant := by
   sorry
 
 end Hadamard

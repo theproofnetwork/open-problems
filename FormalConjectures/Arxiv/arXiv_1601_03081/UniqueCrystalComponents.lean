@@ -27,7 +27,7 @@ by *Marco Abrate, Stefano Barbero, Umberto Cerruti, Nadir Murru*
 
 @[expose] public section
 
-namespace Arxiv.«1601.03081»
+namespace Arxiv.arXiv_1601_03081
 
 /--
 An odd number $n$ is called a crystal if $n = ab$, with $a, b > 1$
@@ -124,4 +124,4 @@ theorem crystals_components_unique (n a b c d : ℕ)
     ({a, b} : Finset ℕ) = {c, d} := by
   sorry
 
-end Arxiv.«1601.03081»
+end Arxiv.arXiv_1601_03081

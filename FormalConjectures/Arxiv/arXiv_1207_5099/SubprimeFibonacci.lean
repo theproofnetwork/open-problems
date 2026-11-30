@@ -36,7 +36,7 @@ unique.
 
 @[expose] public section
 
-namespace Arxiv.«1207.5099»
+namespace Arxiv.arXiv_1207_5099
 
 /--
 Conway's subprime function leaves a prime unchanged and divides a composite number once by its
@@ -110,4 +110,4 @@ associated with [Guy–Khovanova–Salazar](https://arxiv.org/abs/1207.5099).
 theorem conjecture (x y : ℕ) (hx : 0 < x) (hy : 0 < y) : EventuallyPeriodic (x, y) := by
   sorry
 
-end Arxiv.«1207.5099»
+end Arxiv.arXiv_1207_5099

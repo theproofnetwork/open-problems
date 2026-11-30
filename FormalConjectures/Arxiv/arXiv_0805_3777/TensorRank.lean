@@ -95,7 +95,7 @@ below therefore writes the format in the order its own source uses.
 
 @[expose] public section
 
-namespace Arxiv.«0805.3777»
+namespace Arxiv.arXiv_0805_3777
 
 /-- The space of complex tensors of a fixed format, topologised as the finite-dimensional complex
 vector space that it is. -/
@@ -362,4 +362,4 @@ theorem isMaxRank_cube {n : ℕ} (hn : 1 ≤ n) :
     IsMaxRank [n, n, n] (isMaxRank_cube.answer n) := by
   sorry
 
-end Arxiv.«0805.3777»
+end Arxiv.arXiv_0805_3777

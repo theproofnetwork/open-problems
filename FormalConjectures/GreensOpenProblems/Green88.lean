@@ -32,7 +32,7 @@ public import FormalConjectures.Arxiv.arXiv_1609_08688.sIncreasingrTuples
 
 @[expose] public section
 
-open Arxiv.«1609.08688»
+open Arxiv.arXiv_1609_08688
 
 namespace Green88
 

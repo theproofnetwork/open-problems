@@ -59,7 +59,7 @@ so that the canonical bracket reads $\{X_i, X_{i+n}\} = 1$; see
 
 @[expose] public section
 
-namespace Arxiv.«math.0608009»
+namespace Arxiv.math_0608009
 
 open MvPolynomial JacobianConjecture
 
@@ -217,4 +217,4 @@ theorem poissonConjectureFor_zero : PoissonConjectureFor K 0 := by
 
 end Tests
 
-end Arxiv.«math.0608009»
+end Arxiv.math_0608009

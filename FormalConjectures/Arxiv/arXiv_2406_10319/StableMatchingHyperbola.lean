@@ -31,7 +31,7 @@ The conjecture also appears in the [arXiv preprint, p. 26](https://arxiv.org/pdf
 open Filter MeasureTheory StableMarriage
 open scoped Topology
 
-namespace Arxiv.«2406.10319»
+namespace Arxiv.arXiv_2406_10319
 
 /-- The joint law of the uniform preference profile and the independent admissibility mask. -/
 noncomputable def marketLaw (n : ℕ) (p : unitInterval) : Measure (Profile n × Admissibility n) :=
@@ -73,4 +73,4 @@ theorem pittel_hyperbola_threshold :
             marketLaw n p.1 (hyperbolaEvent n p.1 ε)) atTop (𝓝 0) := by
   sorry
 
-end Arxiv.«2406.10319»
+end Arxiv.arXiv_2406_10319

@@ -20,7 +20,7 @@ public import FormalConjecturesUtil
 /-!
 # Sierpiński's $5/n$ Egyptian Fraction Conjecture
 
-Analogously to the $4/n$ problem (`Erdos242.erdos_242` in `FormalConjectures.ErdosProblems.«242»`),
+Analogously to the $4/n$ problem (`Erdos242.erdos_242` in `FormalConjectures.ErdosProblems.Erdos242`),
 Wacław Sierpiński [Si56] conjectured in 1956 that each integer $n \ge 2$ admits positive integers
 $x, y, z \ge 1$ satisfying $5 / n = 1 / x + 1 / y + 1 / z$ (see
 `Erdos242.erdos_242.variants.schinzel_generalization` for Andrzej Schinzel's asymptotic

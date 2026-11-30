@@ -41,7 +41,7 @@ Tarski monsters exist by a theorem of Klyachko, Olshanskii and Osin.
 
 @[expose] public section
 
-namespace Kourovka.«1.74»
+namespace Kourovka.Kourovka1_74
 
 /--
 A minimal topological group in Platonov's sense: a non-discrete Hausdorff
@@ -86,4 +86,4 @@ theorem kourovka_1_74.variants.tarski_monster :
       ¬ DiscreteTopology G := by
   sorry
 
-end Kourovka.«1.74»
+end Kourovka.Kourovka1_74

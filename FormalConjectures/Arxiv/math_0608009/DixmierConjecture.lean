@@ -66,7 +66,7 @@ side of the chain is stated in `PoissonConjecture.lean` in this directory.
 
 @[expose] public section
 
-namespace Arxiv.«math.0608009»
+namespace Arxiv.math_0608009
 
 open JacobianConjecture
 
@@ -162,4 +162,4 @@ theorem weylAlgebra_commutator (n : ℕ) (i : Fin n) :
 
 end Tests
 
-end Arxiv.«math.0608009»
+end Arxiv.math_0608009

@@ -37,7 +37,7 @@ $\frac{7}{5}|E|$.
 
 open Finset SimpleGraph
 
-namespace Arxiv.«2607.06396»
+namespace Arxiv.arXiv_2607_06396
 
 variable {V : Type*} [Fintype V] [DecidableEq V]
 
@@ -125,4 +125,4 @@ least three. This is what makes the `7/5` bound a real constraint rather than a 
 theorem three_le_length {G : SimpleGraph V} (c : Cycle G) : 3 ≤ c.length :=
   c.isCycle.three_le_length
 
-end Arxiv.«2607.06396»
+end Arxiv.arXiv_2607_06396

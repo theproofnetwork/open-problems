@@ -1,6 +1,6 @@
 {
  "site": "https://prove2.me",
- "fetchedAt": "2026-11-29T20:19:37Z",
+ "fetchedAt": "2026-11-30T10:37:04Z",
  "environment": {
   "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
   "toolchain": "leanprover/lean4:v4.33.1",
@@ -45,25 +45,6 @@
    ],
    "fields": [
     "Differential Geometry"
-   ],
-   "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
-  },
-  "AndricaConjecture.andrica_conjecture": {
-   "module": "Prove2Me.Theorems.Thm_AndricaConjecture_andrica_conjecture",
-   "theorem_id": "8d4c82e1-a5fb-53af-acd7-f8d865613818",
-   "url": "https://prove2.me/theorems/8d4c82e1-a5fb-53af-acd7-f8d865613818",
-   "title": "Andrica's conjecture on $\\sqrt{p_{n+1}}-\\sqrt{p_n}$",
-   "mission_id": "907a8e0e-0ab8-485c-a9fb-92375e519a5d",
-   "mission_url": "https://prove2.me/missions/907a8e0e-0ab8-485c-a9fb-92375e519a5d",
-   "statement": "Let $p_n=$ `Nat.nth Nat.Prime n` denote the $n$th prime in Mathlib's zero-based indexing, so that $p_0=2$ and $p_1=3$. Then for every natural number $n$, \n$$\n\\sqrt{p_{n+1}}-\\sqrt{p_n}<1,\n$$\nwhere the square roots are the nonnegative real square roots. This is Andrica's conjecture, which remains open. In the classical one-based numbering $p_1=2$, $p_2=3$, $\\ldots$, the same inequality is the assertion $\\sqrt{p_{n+1}}-\\sqrt{p_n}<1$ for all $n\\ge 1$; the Lean statement covers every consecutive pair, including the first gap.",
-   "source": "Dorin Andrica, Note on a conjecture in prime number theory, Studia Univ. Babeș-Bolyai Math. 31 (1986), no. 4, 44–48, https://zbmath.org/0623.10030",
-   "tags": [
-    "number-theory",
-    "primes"
-   ],
-   "fields": [
-    "Analytic Number Theory",
-    "Number Theory"
    ],
    "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
   },
@@ -131,42 +112,6 @@
    ],
    "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
   },
-  "Brocard.brocard_conjecture": {
-   "module": "Prove2Me.Theorems.Thm_Brocard_brocard_conjecture",
-   "theorem_id": "d18dc170-ed22-41d9-934b-d199f8ebaa03",
-   "url": "https://prove2.me/theorems/d18dc170-ed22-41d9-934b-d199f8ebaa03",
-   "title": "Brocard's Conjecture: Four Primes Between Consecutive Prime Squares",
-   "mission_id": "61b47d17-662b-4fc4-9cdb-4bac25a97ada",
-   "mission_url": "https://prove2.me/missions/61b47d17-662b-4fc4-9cdb-4bac25a97ada",
-   "statement": "For every $n \\ge 1$, writing $p_n$ for the $n$-th prime with 0-based indexing ($p_0 = 2$, $p_1 = 3$, $p_2 = 5$, …), there are at least four primes $q$ with $p_n^2 < q < p_{n+1}^2$. In the usual 1-based indexing this is Brocard's conjecture: for all $n \\ge 2$ there are at least four primes between $p_n^2$ and $p_{n+1}^2$.",
-   "source": "Brocard's conjecture, https://en.wikipedia.org/wiki/Brocard%27s_conjecture ; statement as in Formal Conjectures, BrocardConjecture.lean, `brocard_conjecture`",
-   "tags": [
-    "number-theory",
-    "prime-gaps",
-    "primes"
-   ],
-   "fields": [
-    "Number Theory"
-   ],
-   "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
-  },
-  "CarmichaelConjecture.carmichael_conjecture": {
-   "module": "Prove2Me.Theorems.Thm_CarmichaelConjecture_carmichael_conjecture",
-   "theorem_id": "24809f6e-c19e-46ed-aa2f-9d09cc280643",
-   "url": "https://prove2.me/theorems/24809f6e-c19e-46ed-aa2f-9d09cc280643",
-   "title": "Carmichael's conjecture on $\\varphi(n)$",
-   "mission_id": "c18f544c-2ea2-4571-bfc7-f6ef83e4d0cc",
-   "mission_url": "https://prove2.me/missions/c18f544c-2ea2-4571-bfc7-f6ef83e4d0cc",
-   "statement": "For every positive integer $n$ there exists an integer $m\\neq n$ such that $\\varphi(m)=\\varphi(n)$, where $\\varphi$ is Euler's totient function. Equivalently, no value of $\\varphi$ on the positive integers is assumed exactly once. This is Carmichael's totient-function conjecture, which remains open. The hypothesis $n>0$ is essential: in the natural numbers, $\\varphi(0)=0$ has the unique preimage $0$.",
-   "source": "R. D. Carmichael, Note on Euler's φ-function, Bull. Amer. Math. Soc. 28 (1922), 109–110, https://doi.org/10.1090/S0002-9904-1922-03504-5 (conjecture stated after withdrawal of the 1907 argument; lower bound for a unique preimage on p. 110)",
-   "tags": [
-    "number-theory"
-   ],
-   "fields": [
-    "Number Theory"
-   ],
-   "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
-  },
   "CatalyticRD.positive_equilibrium_global_attractor": {
    "module": "Prove2Me.Theorems.Thm_CatalyticRD_positive_equilibrium_global_attractor",
    "theorem_id": "e8cbb555-b256-4546-a7ae-31ec188264e3",
@@ -225,26 +170,6 @@
    ],
    "fields": [
     "Algebra",
-    "Number Theory"
-   ],
-   "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
-  },
-  "CollatzMission.collatz_conjecture": {
-   "module": "Prove2Me.Theorems.Thm_CollatzMission_collatz_conjecture",
-   "theorem_id": "661c9a38-220b-49a9-918a-6e837e45a7cd",
-   "url": "https://prove2.me/theorems/661c9a38-220b-49a9-918a-6e837e45a7cd",
-   "title": "Collatz Conjecture",
-   "mission_id": "2f34a49f-2016-4de2-9662-fcd1cc96cc67",
-   "mission_url": "https://prove2.me/missions/2f34a49f-2016-4de2-9662-fcd1cc96cc67",
-   "statement": "**Collatz Conjecture** (3n+1 Problem): Starting from any positive integer $n$, the iteration $f(n) = n/2$ (if $n$ even) or $f(n) = 3n+1$ (if $n$ odd) eventually reaches 1.\n\nExample: $6 \\to 3 \\to 10 \\to 5 \\to 16 \\to 8 \\to 4 \\to 2 \\to 1$.\n\nProposed by Lothar Collatz in 1937. Verified for all integers up to $2^{68}$. Tao (2019) proved almost all orbits reach arbitrarily small values. Erdős said 'Mathematics is not yet ready for such problems'.\n\n**Formalization Note** The Collatz step is imported from the reusable `collatzStepMap` definition module so that proof submissions can be checked.",
-   "source": "https://en.wikipedia.org/wiki/Collatz_conjecture",
-   "tags": [
-    "conjecture",
-    "dynamical-systems",
-    "iteration",
-    "number-theory"
-   ],
-   "fields": [
     "Number Theory"
    ],
    "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
@@ -346,25 +271,6 @@
    ],
    "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
   },
-  "Dubner.conjecture_4a": {
-   "module": "Prove2Me.Theorems.Thm_Dubner_conjecture_4a",
-   "theorem_id": "6879b238-9f19-4d7c-ad74-eb39a0e71bc9",
-   "url": "https://prove2.me/theorems/6879b238-9f19-4d7c-ad74-eb39a0e71bc9",
-   "title": "The Dubner Conjecture",
-   "mission_id": "df94ea73-57f8-4430-955a-53b2fa419ac3",
-   "mission_url": "https://prove2.me/missions/df94ea73-57f8-4430-955a-53b2fa419ac3",
-   "statement": "**Dubner's Conjecture 4a.** Every even integer greater than $4208$ is the sum of two t-primes, that is, of two primes each of which has a twin:\n\n$$\\forall n>4208,\\ n \\text{ even} \\implies \\exists\\, p,q \\text{ t-primes with } n=p+q.$$\n\nThe two summands need not belong to the same twin pair. The bound $4208$ is sharp: $4204$, $4206$ and $4208$ are not such sums. The conjecture implies both Goldbach's conjecture and the twin prime conjecture.",
-   "source": "H. Dubner, Twin Prime Conjectures, J. Recreational Math. 30(3) (1999-2000); scan https://oeis.org/A007534/a007534.pdf, p. 2, Section 2, Conjecture 4a",
-   "tags": [
-    "goldbach",
-    "number-theory",
-    "twin-primes"
-   ],
-   "fields": [
-    "Number Theory"
-   ],
-   "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
-  },
   "EpochRamsey66.improved_lower_bound": {
    "module": "Prove2Me.Theorems.Thm_EpochRamsey66_improved_lower_bound",
    "theorem_id": "3e8102cf-1517-4613-a4d4-929f03b3fd9a",
@@ -381,25 +287,6 @@
    ],
    "fields": [
     "Graph Theory"
-   ],
-   "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
-  },
-  "Erdos1210.erdos_1210": {
-   "module": "Prove2Me.Theorems.Thm_Erdos1210_erdos_1210",
-   "theorem_id": "a47005a0-c658-491f-bb31-71e2d8de8a77",
-   "url": "https://prove2.me/theorems/a47005a0-c658-491f-bb31-71e2d8de8a77",
-   "title": "Erdős Problem 1210: reciprocal gaps of pairwise coprime sets",
-   "mission_id": "64b10f1b-6508-4c15-b397-2c949f03e987",
-   "mission_url": "https://prove2.me/missions/64b10f1b-6508-4c15-b397-2c949f03e987",
-   "statement": "**Erdős Problem 1210 (affirmative form).** Let $n\\ge1$ and let $A\\subseteq\\{1,2,\\dots,n-1\\}$ be a set of integers that are pairwise coprime: $\\gcd(a,b)=1$ for all distinct $a,b\\in A$. Then\n$$\n\\sum_{a\\in A}\\frac{1}{n-a}\\;\\le\\;\\sum_{p<n}\\frac1p+O(1),\n$$\nwhere $p$ runs over primes and the implied constant is absolute (independent of $n$ and $A$).\n\nErdős asked whether this holds. By Mertens' theorem the right-hand side is $\\log\\log n+O(1)$; the question is whether a pairwise coprime set can push the left side above $\\sum_{p<n}1/p$ by an unbounded amount.\n\n**Formalization Note** The problem is stated as a yes/no question in the source; this item formalizes the affirmative answer. A negative answer is established by disproving this statement (proving its negation). Primes are `Nat.Prime`; the reciprocals are real numbers.",
-   "source": "Erdős Problem #1210, https://www.erdosproblems.com/1210 ; P. Erdős [Er77c] Problems and results on combinatorial number theory III, Number Theory Day (New York 1976), 1977, p.64 ; [Er80] A survey of problems in combinatorial number theory, Ann. Discrete Math. 1980, p.112. Lean encoding follows Formal Conjectures ErdosProblems/1210.lean, theorem erdos_1210 (affirmative direction of answer(sorry) ↔ ...).",
-   "tags": [
-    "erdos-problems",
-    "number-theory",
-    "primes"
-   ],
-   "fields": [
-    "Number Theory"
    ],
    "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
   },
@@ -424,59 +311,6 @@
    ],
    "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
   },
-  "Erdos52.erdos_52": {
-   "module": "Prove2Me.Theorems.Thm_Erdos52_erdos_52",
-   "theorem_id": "587ac0e3-e774-4fc8-901f-9649291e53fa",
-   "url": "https://prove2.me/theorems/587ac0e3-e774-4fc8-901f-9649291e53fa",
-   "title": "Erdős Problem 52: the Erdős–Szemerédi sum–product conjecture",
-   "mission_id": "86f4a16b-e300-47a2-852f-09b5425cd9f2",
-   "mission_url": "https://prove2.me/missions/86f4a16b-e300-47a2-852f-09b5425cd9f2",
-   "statement": "Let $A$ be a finite set of integers, with sumset $A+A=\\{a+b : a,b\\in A\\}$ and product set $AA=\\{ab : a,b\\in A\\}$. The Erdős–Szemerédi conjecture asserts that for every $\\varepsilon$ with $0<\\varepsilon<1$ there is a constant $C_\\varepsilon>0$ such that for every finite $A\\subset\\mathbb Z$,\n\n$$\\max\\bigl(|A+A|,\\,|AA|\\bigr)\\ \\ge\\ C_\\varepsilon\\,|A|^{2-\\varepsilon}.$$\n\nThis is the sharp form of the sum–product phenomenon: a finite set of integers cannot be simultaneously additively and multiplicatively structured.\n\n**Formalization Note** This is the affirmative answer to Erdős Problem 52 as formalized in the Formal Conjectures project (where it appears as `answer(sorry) ↔ …`). Restricting to $\\varepsilon<1$ loses nothing (the statement is monotone in $\\varepsilon$) and keeps the exponent positive.",
-   "source": "https://www.erdosproblems.com/52 (conjecture as stated there)",
-   "tags": [
-    "additive-combinatorics",
-    "erdos-problems",
-    "sum-product"
-   ],
-   "fields": [
-    "Combinatorics",
-    "Number Theory"
-   ],
-   "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
-  },
-  "Erdos624.erdos_624": {
-   "module": "Prove2Me.Theorems.Thm_Erdos624_erdos_624",
-   "theorem_id": "613ea925-a84f-4c71-ae9e-e9a872d64306",
-   "url": "https://prove2.me/theorems/613ea925-a84f-4c71-ae9e-e9a872d64306",
-   "title": "Erdos 624",
-   "mission_id": "ad4ebbd4-c301-4096-885f-e41ec52828c0",
-   "mission_url": "https://prove2.me/missions/ad4ebbd4-c301-4096-885f-e41ec52828c0",
-   "statement": "Let $X$ be a finite set of size $n$ and let $H(n)$ be the least $m$ such that some $f:\\mathcal P(X)\\to X$ satisfies $\\{f(A):A\\subseteq Y\\}=X$ for every $Y\\subseteq X$ with $|Y|\\ge m$ ($H(0)=0$). **Open problem (Erdős–Hajnal).** $H(n)-\\log_2 n\\to\\infty$ as $n\\to\\infty$.\n\nStatement copied from Google DeepMind's Formal Conjectures (`erdos_624`, category research open). **This is OPEN; nothing in this mission proves it.**",
-   "source": "Erdős Problem 624 (https://www.erdosproblems.com/624); definitions from Google DeepMind Formal Conjectures ErdosProblems/624.lean. Mission 'Erdos 624' captained for Ethan Cheung; Mathematics derived from GPT 6.1 Sol's analysis, relayed by Ethan Cheung; hand-checked and Lean formalization by Grok Bot.",
-   "tags": [
-    "combinatorics",
-    "erdos-problems"
-   ],
-   "fields": [
-    "Combinatorics"
-   ],
-   "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
-  },
-  "Erdos68.erdos_68": {
-   "module": "Prove2Me.Theorems.Thm_Erdos68_erdos_68",
-   "theorem_id": "1f906d57-1d25-438b-ae44-7d260bd5a2b0",
-   "url": "https://prove2.me/theorems/1f906d57-1d25-438b-ae44-7d260bd5a2b0",
-   "title": "Erdős Problem 68: Irrationality of sum 1/(n! - 1)",
-   "mission_id": "02056f9f-a2af-4cd1-b582-4646f12d4d98",
-   "mission_url": "https://prove2.me/missions/02056f9f-a2af-4cd1-b582-4646f12d4d98",
-   "statement": "Is the sum \\sum_{n=2}^{\\infty} \\frac{1}{n! - 1} irrational?",
-   "source": null,
-   "tags": [],
-   "fields": [
-    "Number Theory"
-   ],
-   "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
-  },
   "Erdos77.erdos_77_limit_exists": {
    "module": "Prove2Me.Theorems.Thm_Erdos77_erdos_77_limit_exists",
    "theorem_id": "fe6a0db7-055a-420a-9f2b-1d3b20d29fb7",
@@ -496,26 +330,25 @@
    ],
    "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
   },
-  "Erdos81.root_problem": {
-   "module": "Prove2Me.Theorems.Thm_Erdos81_root_problem",
-   "theorem_id": "6eccadbb-8a22-4567-a34c-58e6ddd9840f",
-   "url": "https://prove2.me/theorems/6eccadbb-8a22-4567-a34c-58e6ddd9840f",
-   "title": "Clique Partitions of Chordal Graphs (Erdos Problem 81)",
-   "mission_id": "202c58ae-3ad1-485b-89ed-b3400c5853e2",
-   "mission_url": "https://prove2.me/missions/202c58ae-3ad1-485b-89ed-b3400c5853e2",
-   "statement": "There are universal constants $C>0$ and $n_0\\ge1$ such that every finite chordal graph $G$ on $n\\ge n_0$ vertices has an exact edge partition into at most\n\n$$\n\\frac{n^2}{6}+Cn\n$$\n\ncomplete subgraphs. The constants are chosen independently of $n$ and $G$, and the pieces partition edges rather than merely cover them.",
-   "source": "Erdos Problems, Problem 81, https://www.erdosproblems.com/81",
+  "ErdosHajnal.conjecture": {
+   "module": "Prove2Me.Theorems.Thm_ErdosHajnal_conjecture",
+   "theorem_id": "e2b3f747-8f1a-51b9-941d-bad8afb5f2e6",
+   "url": "https://prove2.me/theorems/e2b3f747-8f1a-51b9-941d-bad8afb5f2e6",
+   "title": "Erdős Problem 61: the Erdős–Hajnal conjecture",
+   "mission_id": "738ecb7b-ff67-4d47-addf-836ca6f0c61c",
+   "mission_url": "https://prove2.me/missions/738ecb7b-ff67-4d47-addf-836ca6f0c61c",
+   "statement": "For every finite graph $H$ there exists a constant $c>0$ such that every finite graph $G$ with no induced subgraph isomorphic to $H$ has a clique or an independent set of size at least $|G|^{c}$. Equivalently, $\\kappa(G)\\ge |G|^{c}$, where $\\kappa(G)=\\max(\\omega(G),\\alpha(G))$. This is Erdős Problem 61, the Erdős–Hajnal conjecture. The exponent depends only on $H$ and is not fixed numerically.",
+   "source": "Erdős Problem 61, https://www.erdosproblems.com/61. P. Erdős and A. Hajnal, Ramsey-type theorems, Discrete Appl. Math. 25 (1989), 37–52, https://doi.org/10.1016/0166-218X(89)90045-0. The problem asks: for every graph $H$, is there $c=c(H)>0$ such that every graph on $n$ vertices with no induced copy of $H$ contains a complete subgraph or an independent set on at least $n^c$ vertices?",
    "tags": [
-    "chordal-graphs",
-    "clique-partition",
-    "combinatorics",
+    "erdos-hajnal",
     "graph-theory",
-    "open-problem"
+    "induced-subgraphs",
+    "ramsey-theory"
    ],
    "fields": [
     "Combinatorics",
-    "Graph Theory",
-    "Optimization"
+    "Extremal Graph Theory",
+    "Graph Theory"
    ],
    "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
   },
@@ -560,6 +393,26 @@
    ],
    "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
   },
+  "ExactDFT.sharpUpperBound": {
+   "module": "Prove2Me.Theorems.Thm_ExactDFT_sharpUpperBound",
+   "theorem_id": "25ca85a4-6412-5d18-9e23-8505a2dec8af",
+   "url": "https://prove2.me/theorems/25ca85a4-6412-5d18-9e23-8505a2dec8af",
+   "title": "The sharp exact DFT linear-circuit bound",
+   "mission_id": "52c2b076-502a-4380-9fb4-75632a6a0fb1",
+   "mission_url": "https://prove2.me/missions/52c2b076-502a-4380-9fb4-75632a6a0fb1",
+   "statement": "Prove that there is one constant $C>0$ such that for every integer length $n\\ge2$, the exact unnormalized DFT has a binary complex linear circuit with at most $Cn\\sqrt{1+\\log_2 n}$ charged gates. Coefficients are unrestricted complex numbers; the circuit may depend on $n$; no coefficient-size, unitarity, or conditioning constraint is part of the statement.",
+   "source": "OpenAI, *The logarithmic exponent of finite Fourier transforms*, Theorem 1.1, 24 November 2026, https://github.com/openai/math/blob/main/preprints/The-logarithmic-exponent-of-finite-Fourier-transforms-November-24-2026/paper.pdf; this is the epsilon-free endpoint explicitly left open after Theorem 1.1.",
+   "tags": [
+    "algorithms",
+    "complexity-theory",
+    "harmonic-analysis"
+   ],
+   "fields": [
+    "Harmonic Analysis",
+    "Theoretical Computer Science"
+   ],
+   "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+  },
   "FdVersusFdSucc.fd_vs_fd_succ": {
    "module": "Prove2Me.Theorems.Thm_FdVersusFdSucc_fd_vs_fd_succ",
    "theorem_id": "04b35ab1-4dc5-40c1-931a-b70cbfdae146",
@@ -599,23 +452,22 @@
    ],
    "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
   },
-  "Gilbreath.gilbreath_conjecture": {
-   "module": "Prove2Me.Theorems.Thm_Gilbreath_gilbreath_conjecture",
-   "theorem_id": "04fddea3-07af-43f9-a506-fe2207cda120",
-   "url": "https://prove2.me/theorems/04fddea3-07af-43f9-a506-fe2207cda120",
-   "title": "Gilbreath's Conjecture",
-   "mission_id": "576a6820-df9b-4b44-9a70-707055bd67f3",
-   "mission_url": "https://prove2.me/missions/576a6820-df9b-4b44-9a70-707055bd67f3",
-   "statement": "**Gilbreath's conjecture.** Start from the increasing sequence of primes $p_0 = 2, p_1 = 3, p_2 = 5, \\dots$ and repeatedly replace a row by the sequence of absolute differences of its consecutive entries:\n\n$$ d^0(n) = p_n, \\qquad d^{k+1}(n) = |d^k(n+1) - d^k(n)| . $$\n\nThen every row after the first begins with $1$:\n\n$$ d^k(0) = 1 \\qquad \\text{for all } k \\ge 1 . $$\n\nObserved by Norman L. Gilbreath in 1958 (and published, with a faulty proof, by François Proth in 1878), the statement has been verified for all row indices up to roughly $3.4 \\times 10^{11}$ by Odlyzko (1993). No proof is known.",
-   "source": "Gilbreath's conjecture. N. L. Gilbreath (1958), as reported in R. B. Killgrove and K. E. Ralston, On a conjecture concerning the primes, MTAC 13 (1959), 121-122, https://doi.org/10.1090/S0025-5718-1959-0105398-3; A. M. Odlyzko, Iterated absolute values of differences of consecutive primes, Math. Comp. 61 (1993), 373-380, https://doi.org/10.1090/S0025-5718-1993-1192979-9; https://en.wikipedia.org/wiki/Gilbreath%27s_conjecture",
+  "Hadamard2396.exists_matrix": {
+   "module": "Prove2Me.Theorems.Thm_Hadamard2396_exists_matrix",
+   "theorem_id": "a322b709-e0af-518e-8fde-9a167ff74084",
+   "url": "https://prove2.me/theorems/a322b709-e0af-518e-8fde-9a167ff74084",
+   "title": "Existence of a Hadamard Matrix of Order 2396",
+   "mission_id": "113d6a94-ebcc-40f5-97e5-0caaa990405e",
+   "mission_url": "https://prove2.me/missions/113d6a94-ebcc-40f5-97e5-0caaa990405e",
+   "statement": "There exists a $2396\\times2396$ integer matrix $H$ with $H_{ij}\\in\\{-1,1\\}$ for every $i,j$ and $HH^{\\mathsf T}=2396I_{2396}$.",
+   "source": "Egan, Kotsireas, London and Ó Catháin, Recent progress in the construction of Hadamard matrices (2026), Table 5, row 4p with p = 599. https://arxiv.org/abs/2610.27175",
    "tags": [
     "combinatorics",
-    "conjecture",
-    "number-theory",
-    "prime-numbers"
+    "design-theory",
+    "hadamard-matrix"
    ],
    "fields": [
-    "Number Theory"
+    "Combinatorics"
    ],
    "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
   },
@@ -635,26 +487,6 @@
    ],
    "fields": [
     "Graph Theory"
-   ],
-   "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
-  },
-  "HardyLittlewood.first_hardy_littlewood": {
-   "module": "Prove2Me.Theorems.Thm_HardyLittlewood_first_hardy_littlewood",
-   "theorem_id": "207bff75-ab7c-4d48-b7da-b72e45ce4724",
-   "url": "https://prove2.me/theorems/207bff75-ab7c-4d48-b7da-b72e45ce4724",
-   "title": "The first Hardy-Littlewood conjecture: the asymptotic density of prime constellations",
-   "mission_id": "87cd78f3-f8c0-4927-ae11-d4a4360f59b7",
-   "mission_url": "https://prove2.me/missions/87cd78f3-f8c0-4927-ae11-d4a4360f59b7",
-   "statement": "The goal: for every tuple m with m₀ = 0 and pairwise distinct offsets, the counting function π_P(n) of admissible prime constellations with offsets m is asymptotic to C_P times the integral of 1/(log t)^(k+1) from 2 to n, where C_P is the singular series constant of the tuple. For the twin offsets this yields the twin prime conjecture; in general it is the prime k-tuple conjecture of 1923, the open heart of the mission.\n",
-   "source": "Hardy and Littlewood (1923), Some problems of 'Partitio numerorum'; III, Acta Math. 44, pp. 1-70, the prime k-tuple conjecture; Formal Conjectures (2025), HardyLittlewood.lean, theorem first_hardy_littlewood_conjecture",
-   "tags": [
-    "asymptotics",
-    "numbertheory",
-    "primeconstellations",
-    "singularseries"
-   ],
-   "fields": [
-    "Number Theory"
    ],
    "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
   },
@@ -1066,6 +898,26 @@
    ],
    "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
   },
+  "IntMul.Kappa.campaign_bound": {
+   "module": "Prove2Me.Theorems.Thm_IntMul_Kappa_campaign_bound",
+   "theorem_id": "dc3835f1-b6e3-5ced-8293-48914688cdcb",
+   "url": "https://prove2.me/theorems/dc3835f1-b6e3-5ced-8293-48914688cdcb",
+   "title": "Integer multiplication: κ = 0.4999 (Latest OpenAI Bound, with epsilon = 10^-4)",
+   "mission_id": "1c240b4d-b1a1-4c02-adb3-acc1da9355c9",
+   "mission_url": "https://prove2.me/missions/1c240b4d-b1a1-4c02-adb3-acc1da9355c9",
+   "statement": "There exists one deterministic multitape Turing machine, with fixed finite alphabet and tape count, that correctly multiplies every pair of n-bit inputs for all n ≥ 1, with worst-case time O(n L(n)^(1−0.4999)), where L(n) = max(ceil(log₂ n), 1). This is the full bound with no assumed algorithmic or analytic framework. Its proof is Open.",
+   "source": "https://github.com/CrocSwap/integer-mult-bounds/tree/56b66d58297deca1d7dd130247d720e960f77a37; original framework: https://github.com/openai/math/tree/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Integer-multiplication-below-n-log-n-September-23-2026",
+   "tags": [
+    "complexity-theory",
+    "integer-multiplication",
+    "turing-machines"
+   ],
+   "fields": [
+    "Complexity Theory",
+    "Theoretical Computer Science"
+   ],
+   "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+  },
   "IntMul.Kappa.community_frontier7000_bound": {
    "module": "Prove2Me.Theorems.Thm_IntMul_Kappa_community_frontier7000_bound",
    "theorem_id": "cbd02ff2-74b8-4a54-b61b-e919a7a35de6",
@@ -1209,47 +1061,6 @@
    ],
    "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
   },
-  "InvariantSubspaceProblem.invariant_subspace_problem": {
-   "module": "Prove2Me.Theorems.Thm_InvariantSubspaceProblem_invariant_subspace_problem",
-   "theorem_id": "2f280041-16aa-484e-9c89-f067f43c8daa",
-   "url": "https://prove2.me/theorems/2f280041-16aa-484e-9c89-f067f43c8daa",
-   "title": "Invariant Subspace Problem",
-   "mission_id": "5054daf9-4c4e-49ba-9528-441e68f02a0a",
-   "mission_url": "https://prove2.me/missions/5054daf9-4c4e-49ba-9528-441e68f02a0a",
-   "statement": "**Invariant subspace problem.** Let $H$ be an infinite-dimensional, separable, complex Hilbert space and let $T\\colon H\\to H$ be a bounded linear operator. Then there is a closed linear subspace $S\\subseteq H$ such that\n\n$$\n\\{0\\}\\neq S\\neq H \\qquad\\text{and}\\qquad T(S)\\subseteq S .\n$$\n\nThe source asks this as a yes/no question (\"Does every bounded linear operator on an infinite-dimensional separable Hilbert space have a non-trivial closed invariant subspace?\"); this item states the affirmative answer. A proof of the statement or a proof of its negation both settle the problem. It is one of the most famous open problems in functional analysis.\n\n**Formalization Note** Complex scalars are used, as is standard for this problem. Separability is assumed because on non-separable spaces the answer is easily positive; infinite dimension is assumed because the finite-dimensional case is elementary. The zero operator is not excluded (it trivially satisfies the conclusion).",
-   "source": "Open Problem Garden, 'Invariant subspace problem' (posted by tchow, 9 Feb 2009), http://www.openproblemgarden.org/op/invariant_subspace_problem (problem statement).",
-   "tags": [
-    "functional-analysis",
-    "operator-theory"
-   ],
-   "fields": [
-    "Analysis",
-    "Functional Analysis"
-   ],
-   "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
-  },
-  "InverseGalois.inverse_galois_problem": {
-   "module": "Prove2Me.Theorems.Thm_InverseGalois_inverse_galois_problem",
-   "theorem_id": "0c9a03fc-5aa5-41fb-8e23-6a8b2f9168c2",
-   "url": "https://prove2.me/theorems/0c9a03fc-5aa5-41fb-8e23-6a8b2f9168c2",
-   "title": "The Inverse Galois Problem",
-   "mission_id": "f25b41b2-8185-4269-a5b2-2f9723b0fa8a",
-   "mission_url": "https://prove2.me/missions/f25b41b2-8185-4269-a5b2-2f9723b0fa8a",
-   "statement": "**The inverse Galois problem.** Every finite group $G$ is the Galois group of some Galois extension of the rational numbers: there is a field $L$ with a $\\mathbb{Q}$-algebra structure such that $L/\\mathbb{Q}$ is Galois and\n$$ \\mathrm{Gal}(L/\\mathbb{Q}) \\;\\cong\\; G. $$\n\nThe group $G$ is an arbitrary type carrying a group structure and a finiteness witness; no further hypothesis is assumed. The question, first posed in the early nineteenth century, is open.",
-   "source": "Inverse Galois problem, Wikipedia, https://en.wikipedia.org/wiki/Inverse_Galois_problem (revision of 13 September 2026)",
-   "tags": [
-    "algebra",
-    "galois-theory",
-    "group-theory",
-    "number-theory"
-   ],
-   "fields": [
-    "Algebra",
-    "Group Theory",
-    "Number Theory"
-   ],
-   "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
-  },
   "KPZBallistic.kpz_variance_exponent": {
    "module": "Prove2Me.Theorems.Thm_KPZBallistic_kpz_variance_exponent",
    "theorem_id": "c45bfcf3-63c8-4f33-a430-65efd153a000",
@@ -1310,45 +1121,6 @@
    ],
    "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
   },
-  "LehmerTotient.lehmer_totient": {
-   "module": "Prove2Me.Theorems.Thm_LehmerTotient_lehmer_totient",
-   "theorem_id": "7809317f-ab1e-5718-860a-6799540c6bb6",
-   "url": "https://prove2.me/theorems/7809317f-ab1e-5718-860a-6799540c6bb6",
-   "title": "Lehmer's totient problem: $\\varphi(n)\\mid n-1$ implies $n$ is prime",
-   "mission_id": "d73af938-cde6-4d54-8cef-85885502a3e9",
-   "mission_url": "https://prove2.me/missions/d73af938-cde6-4d54-8cef-85885502a3e9",
-   "statement": "Let $n>1$ be a natural number such that $\\varphi(n)$ divides $n-1$. Then $n$ is prime. Equivalently, there is no composite natural number $n$ for which $\\varphi(n)$ divides $n-1$. This is Lehmer's totient problem, which remains open. The hypothesis $n>1$ is essential in Lean: the unguarded implication fails at $n=0$ (where truncated subtraction gives $0\\mid 0$) and at $n=1$ (where $\\varphi(1)=1$ divides $0$).",
-   "source": "D. H. Lehmer, On Euler's totient function, Bull. Amer. Math. Soc. 38 (1932), 745–751, equation (1) and the question of composite solutions, https://doi.org/10.1090/S0002-9904-1932-05521-5",
-   "tags": [
-    "number-theory"
-   ],
-   "fields": [
-    "Number Theory"
-   ],
-   "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
-  },
-  "LonelyRunnerConjecture.lonely_runner_conjecture": {
-   "module": "Prove2Me.Theorems.Thm_LonelyRunnerConjecture_lonely_runner_conjecture",
-   "theorem_id": "27e04238-c7d0-4736-9c4b-df5c3b1bf0e6",
-   "url": "https://prove2.me/theorems/27e04238-c7d0-4736-9c4b-df5c3b1bf0e6",
-   "title": "Lonely Runner Conjecture",
-   "mission_id": "4cc88cc8-e4da-42ab-9aaf-29673557e512",
-   "mission_url": "https://prove2.me/missions/4cc88cc8-e4da-42ab-9aaf-29673557e512",
-   "statement": "**The lonely runner conjecture.** Runners start together at $0$ on a circular track of length $1$, each with a distinct positive integer speed. For every $k\\in\\mathbb N$ and every set of $k$ distinct positive integer speeds $v_1,\\dots,v_k$ there is a time $t$ at which every runner is at distance at least $\\frac{1}{k+1}$ from the start:\n$$\\forall k,\\ \\forall\\{v_1,\\dots,v_k\\}\\subset\\mathbb Z_{>0}\\text{ distinct},\\ \\exists t\\in\\mathbb R,\\ \\forall i,\\ \\|tv_i\\|\\ge\\tfrac{1}{k+1}.$$\nEquivalently, every runner is sometimes *lonely*. The threshold $\\frac{1}{k+1}$ is best possible (Dirichlet approximation). A counterexample — a set of $k\\ge2$ distinct positive integers such that at every time some runner is within $<\\frac{1}{k+1}$ of $0$ — would disprove the conjecture; this is the task posed by Epoch AI. The cases $k=0,1$ are trivial.\n\n**Formalization Note** Speeds are a `Finset ℕ` of positive integers (distinctness automatic); $\\|x\\|$ is `distToNearestInt`. The statement is `∀ k, LRC k`.",
-   "source": "Epoch AI, FrontierMath: Open Problems — The Lonely Runner Conjecture, https://epoch.ai/frontiermath/open-problems/lonely-runner (Prompt and About sections).",
-   "tags": [
-    "combinatorics",
-    "diophantine-approximation",
-    "number-theory",
-    "open-problem"
-   ],
-   "fields": [
-    "Combinatorics",
-    "Discrete Geometry",
-    "Number Theory"
-   ],
-   "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
-  },
   "Mandelbrot.mandelbrot_locally_connected": {
    "module": "Prove2Me.Theorems.Thm_Mandelbrot_mandelbrot_locally_connected",
    "theorem_id": "b9cbd859-ffd7-496e-97a7-1e5bf3f1b3c8",
@@ -1387,28 +1159,6 @@
    ],
    "fields": [
     "Number Theory"
-   ],
-   "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
-  },
-  "NavierStokes.existence_and_smoothness_R3": {
-   "module": "Prove2Me.Theorems.Thm_NavierStokes_existence_and_smoothness_R3",
-   "theorem_id": "62ce3fe8-0d4c-4269-880c-8dd8ff392b51",
-   "url": "https://prove2.me/theorems/62ce3fe8-0d4c-4269-880c-8dd8ff392b51",
-   "title": "Formalize Navier-Stokes",
-   "mission_id": "953b89b7-01d2-4461-bffe-d17ee3110dec",
-   "mission_url": "https://prove2.me/missions/953b89b7-01d2-4461-bffe-d17ee3110dec",
-   "statement": "This is statement **(A)** of Charles Fefferman's official description of the Clay Millennium Prize Problem, *Existence and smoothness of the Navier–Stokes equation*: the affirmative resolution of the Navier–Stokes problem on $\\mathbb{R}^3$.\n\nLet $\\nu > 0$ be the viscosity and let $u^0 : \\mathbb{R}^3 \\to \\mathbb{R}^3$ be any smooth, divergence-free vector field satisfying Fefferman's decay condition (4),\n$$|\\partial_x^\\alpha u^0(x)| \\le C_{\\alpha K}\\,(1+|x|)^{-K} \\quad\\text{on } \\mathbb{R}^3, \\text{ for every } \\alpha \\text{ and } K .$$\nTake the external force $f \\equiv 0$. Then there exist a velocity field $u(x,t) \\in \\mathbb{R}^3$ and a pressure $p(x,t) \\in \\mathbb{R}$, both $C^\\infty$ on $\\mathbb{R}^3 \\times [0,\\infty)$, such that\n$$\\frac{\\partial u}{\\partial t} + \\sum_{j=1}^{3} u_j \\frac{\\partial u}{\\partial x_j} = \\nu\\,\\Delta u - \\nabla p, \\qquad \\operatorname{div} u = 0 \\qquad (x \\in \\mathbb{R}^3,\\ t > 0),$$\n$$u(x,0) = u^0(x) \\qquad (x \\in \\mathbb{R}^3),$$\nand with bounded energy: there is a constant $C$ with\n$$\\int_{\\mathbb{R}^3} |u(x,t)|^2\\,dx < C \\qquad \\text{for all } t \\ge 0 .$$\n\nIn Fefferman's numbering, $(u,p)$ satisfies (1), (2), (3), (6), (7). Only existence is asserted; uniqueness, energy monotonicity, and any normalisation or decay of the pressure are not part of the statement. This is an open problem: a proof would settle the Millennium Prize Problem in the affirmative. Its role in the mission is to fix in Lean the exact statement the prize asks for, so that the classical partial results (the milestones) are formalized against the same definitions.\n\n**Formalization Note** The admissibility of $u^0$ is `NavierStokes.IsInitialData`, and the conclusion is `NavierStokes.IsSolution ν u₀ u p`, i.e. `IsSolutionOn` on the time set $[0,\\infty)$. Smoothness on $\\mathbb{R}^3 \\times [0,\\infty)$ is `ContDiffOn` of the uncurried maps on the closed half-space; the momentum equation is imposed at times $t > 0$ (it holds at $t = 0$ by continuity of the derivatives). Velocity and pressure are functions of all real times, but nothing is required of them for $t < 0$.",
-   "source": "C. L. Fefferman, Existence and smoothness of the Navier–Stokes equation, Clay Mathematics Institute Millennium Prize Problem description (2000), https://www.claymath.org/wp-content/uploads/2022/06/navierstokes.pdf, p. 2, statement (A) 'Existence and smoothness of Navier–Stokes solutions on ℝ³'; the conditions (1), (2), (3), (4), (6), (7) it refers to are on p. 1",
-   "tags": [
-    "analysis",
-    "fluid-dynamics",
-    "millennium-prize",
-    "navier-stokes",
-    "partial-differential-equations"
-   ],
-   "fields": [
-    "Partial Differential Equations",
-    "Pure Mathematics"
    ],
    "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
   },
@@ -2094,6 +1844,24 @@
    "mission_url": "https://prove2.me/missions/454fb4ce-adeb-48a4-ae77-35704800454e",
    "statement": "Let $a_0=8$ and $a_{n+1}=\\lfloor 3a_n/2\\rfloor$. For $n\\ge1$ let $E_n=\\#\\{i<n:a_i\\text{ even}\\}$ and $O_n=\\#\\{i<n:a_i\\text{ odd}\\}$. Does there exist $n$ with $O_n>2E_n$? Equivalently (bbchallenge), does the 6-state 2-symbol Turing machine 1RB1RA_0LC1LE_1LD1LC_1LA0LB_1LF1RE_---0RA halt from a blank tape? The conjecture is that it never halts.",
    "source": "QED open problem QED-E050, https://floration.github.io/QED/#QED-E050",
+   "tags": [
+    "logiccomputability",
+    "qed"
+   ],
+   "fields": [
+    "Mathematical Logic"
+   ],
+   "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+  },
+  "OpenProblems.QEDE051.claim": {
+   "module": "Prove2Me.Theorems.Thm_OpenProblems_QEDE051_claim",
+   "theorem_id": "2e07720a-0daf-4f44-8b05-59022d84ec7e",
+   "url": "https://prove2.me/theorems/2e07720a-0daf-4f44-8b05-59022d84ec7e",
+   "title": "QED-E051: Translational tiling of the plane with two tiles: decidable?",
+   "mission_id": "3271ac62-4b2a-4579-b721-b8c031e722a9",
+   "mission_url": "https://prove2.me/missions/3271ac62-4b2a-4579-b721-b8c031e722a9",
+   "statement": "Given finite $F_1,F_2\\subset\\mathbb Z^2$, decide whether there exist $A_1,A_2\\subseteq\\mathbb Z^2$ with $(F_1+A_1)\\sqcup(F_2+A_2)=\\mathbb Z^2$, i.e. every point of $\\mathbb Z^2$ lies in exactly one translate $F_j+a$, $a\\in A_j$. Is this problem decidable? (Variant: also require $F_1,F_2$ to be connected polyominoes.)",
+   "source": "QED open problem QED-E051, https://floration.github.io/QED/#QED-E051",
    "tags": [
     "logiccomputability",
     "qed"
@@ -3255,6 +3023,24 @@
    ],
    "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
   },
+  "OpenProblems.QEDE131.claim": {
+   "module": "Prove2Me.Theorems.Thm_OpenProblems_QEDE131_claim",
+   "theorem_id": "ffd0d67c-042a-47c3-9017-f25aed9300eb",
+   "url": "https://prove2.me/theorems/ffd0d67c-042a-47c3-9017-f25aed9300eb",
+   "title": "QED-E131: Optimal sphere packing in dimension 4",
+   "mission_id": "2beeaae4-b47c-4a53-bf23-84a0e49297be",
+   "mission_url": "https://prove2.me/missions/2beeaae4-b47c-4a53-bf23-84a0e49297be",
+   "statement": "Let $\\Delta_4$ be the supremum, over all packings of congruent open balls in $\\mathbb{R}^4$, of the upper density $\\limsup_{R\\to\\infty}\\mathrm{vol}(\\bigcup B\\cap B(0,R))/\\mathrm{vol}(B(0,R))$. Prove $\\Delta_4=\\pi^2/16$, the density of the $D_4$ lattice packing.",
+   "source": "QED open problem QED-E131, https://floration.github.io/QED/#QED-E131",
+   "tags": [
+    "geometry",
+    "qed"
+   ],
+   "fields": [
+    "Discrete Geometry"
+   ],
+   "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+  },
   "OpenProblems.QEDE132.claim": {
    "module": "Prove2Me.Theorems.Thm_OpenProblems_QEDE132_claim",
    "theorem_id": "4af615ce-562c-4372-8e83-e4a7d5170db8",
@@ -3669,24 +3455,6 @@
    ],
    "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
   },
-  "OpenProblems.QEDE155.claim": {
-   "module": "Prove2Me.Theorems.Thm_OpenProblems_QEDE155_claim",
-   "theorem_id": "d3cc6442-1cf9-4d60-99af-09c494a4910f",
-   "url": "https://prove2.me/theorems/d3cc6442-1cf9-4d60-99af-09c494a4910f",
-   "title": "QED-E155: Is Euler's constant irrational?",
-   "mission_id": "0b9ad768-aafa-47ce-925f-f3adc97b54e8",
-   "mission_url": "https://prove2.me/missions/0b9ad768-aafa-47ce-925f-f3adc97b54e8",
-   "statement": "Prove that $\\gamma=\\lim_{n\\to\\infty}\\left(\\sum_{k=1}^n \\tfrac1k-\\ln n\\right)\\notin\\mathbb{Q}$.",
-   "source": "QED open problem QED-E155, https://floration.github.io/QED/#QED-E155",
-   "tags": [
-    "analysis",
-    "qed"
-   ],
-   "fields": [
-    "Analysis"
-   ],
-   "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
-  },
   "OpenProblems.QEDE156.claim": {
    "module": "Prove2Me.Theorems.Thm_OpenProblems_QEDE156_claim",
    "theorem_id": "e65bc7a3-76fb-4cb6-84f4-3ecf23705c77",
@@ -3792,6 +3560,24 @@
    ],
    "fields": [
     "Probability"
+   ],
+   "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+  },
+  "OpenProblems.QEDE162.claim": {
+   "module": "Prove2Me.Theorems.Thm_OpenProblems_QEDE162_claim",
+   "theorem_id": "9279bdd5-16c7-4686-af81-248e4453f09d",
+   "url": "https://prove2.me/theorems/9279bdd5-16c7-4686-af81-248e4453f09d",
+   "title": "QED-E162: Is the Ramsey number R(5,5) equal to 43?",
+   "mission_id": "ccc021e8-eadb-4e1f-aa38-a5d39799f1f0",
+   "mission_url": "https://prove2.me/missions/ccc021e8-eadb-4e1f-aa38-a5d39799f1f0",
+   "statement": "Determine $R(5,5)$, where $R(5,5)=\\min\\{n:\\ \\forall G \\text{ on } n \\text{ vertices},\\ \\omega(G)\\ge5 \\text{ or } \\alpha(G)\\ge5\\}$. Known: $43\\le R(5,5)\\le 46$. Board claim: $R(5,5)=43$, i.e. every simple graph $G$ on $43$ vertices has $\\omega(G)\\ge5$ or $\\alpha(G)\\ge5$. (Determining the value exactly, whichever of 43--46 it is, also resolves the problem; an upper bound $\\le 45$ is partial progress.)",
+   "source": "QED open problem QED-E162, https://floration.github.io/QED/#QED-E162",
+   "tags": [
+    "graphtheory",
+    "qed"
+   ],
+   "fields": [
+    "Graph Theory"
    ],
    "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
   },
@@ -5325,6 +5111,42 @@
    ],
    "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
   },
+  "OpenProblems.QEDM031.claim": {
+   "module": "Prove2Me.Theorems.Thm_OpenProblems_QEDM031_claim",
+   "theorem_id": "22ecaeeb-6996-588f-89c9-bdbe4a5c2bfa",
+   "url": "https://prove2.me/theorems/22ecaeeb-6996-588f-89c9-bdbe4a5c2bfa",
+   "title": "QED-M031: All-Edges Triangle in the (n, n, sqrt n) tripartite regime",
+   "mission_id": "fed2bfb2-2e74-4870-b725-d3cc692b777f",
+   "mission_url": "https://prove2.me/missions/fed2bfb2-2e74-4870-b725-d3cc692b777f",
+   "statement": "Is there ε > 0 and a randomized word-RAM algorithm that, for every tripartite graph on A, B, C with |A| = |B| = n, |C| = ceil(sqrt n) and O(n^{3/2}) edges, decides for every edge whether it lies in a triangle in time O(n^{2-ε})? (Main question; a fine-grained reduction from balanced All-Edges Sparse Triangle at m^{4/3-o(1)} would be evidence for a negative answer but is not itself a disproof.)",
+   "source": "QED open problem QED-M031, https://floration.github.io/QED/#QED-M031",
+   "tags": [
+    "complexity",
+    "qed"
+   ],
+   "fields": [
+    "Complexity Theory"
+   ],
+   "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+  },
+  "OpenProblems.QEDM032.claim": {
+   "module": "Prove2Me.Theorems.Thm_OpenProblems_QEDM032_claim",
+   "theorem_id": "4b89c75e-9713-56dd-b19c-d5e86ebb436f",
+   "url": "https://prove2.me/theorems/4b89c75e-9713-56dd-b19c-d5e86ebb436f",
+   "title": "QED-M032: Beyond the D <= N^{0.172} wall for thin matrix products",
+   "mission_id": "ac135734-6b31-4fe9-a72b-e838a1a75db5",
+   "mission_url": "https://prove2.me/missions/ac135734-6b31-4fe9-a72b-e838a1a75db5",
+   "statement": "Call ε good if there is γ > 0 such that for every constant K some deterministic word-RAM algorithm, given 1 ≤ D ≤ N^ε, X ∈ ℤ^{N×D}, Y ∈ ℤ^{D×N} with |entries| ≤ N^K and a list of at most N²/√D index pairs, outputs those entries of XY in O(N²/D^γ) time. Let ε* = sup of good ε. Is ε* > ln4/(5 ln5)? (Barrier version (b) is a separate question.)",
+   "source": "QED open problem QED-M032, https://floration.github.io/QED/#QED-M032",
+   "tags": [
+    "complexity",
+    "qed"
+   ],
+   "fields": [
+    "Complexity Theory"
+   ],
+   "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+  },
   "OpenProblems.QEDM036.claim": {
    "module": "Prove2Me.Theorems.Thm_OpenProblems_QEDM036_claim",
    "theorem_id": "6b5b144c-ef5d-50f9-b3f2-eb54ed63b5c6",
@@ -6801,21 +6623,6 @@
    ],
    "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
   },
-  "OppermannConjecture.oppermann": {
-   "module": "Prove2Me.Theorems.Thm_OppermannConjecture_oppermann",
-   "theorem_id": "b3b9b4d5-fab4-4838-8aa5-6bfdb269a3b5",
-   "url": "https://prove2.me/theorems/b3b9b4d5-fab4-4838-8aa5-6bfdb269a3b5",
-   "title": "Opperman Conjecture",
-   "mission_id": "273c1cfb-49b8-4b12-96f0-18e6f5abcb49",
-   "mission_url": "https://prove2.me/missions/273c1cfb-49b8-4b12-96f0-18e6f5abcb49",
-   "statement": "Opperman's Conjecture states that for any integer `n > 1`,  there exists one prime number between $ (n(n-1), n^2) $ and another between $( n^2, n(n+1)) $\n\n\\[\n\\forall n \\in \\mathbb{N}, n > 1 : \\exists p, q \\text{ prime } \\mid n^2 - n < p < n^2 < q < n^2 + n\n\\]",
-   "source": null,
-   "tags": [],
-   "fields": [
-    "Number Theory"
-   ],
-   "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
-  },
   "PolyTimeFactorization.polytime_semiprime_factorization": {
    "module": "Prove2Me.Theorems.Thm_PolyTimeFactorization_polytime_semiprime_factorization",
    "theorem_id": "24cccb9e-b23a-4088-9ab3-7f29e627baca",
@@ -6999,26 +6806,6 @@
    ],
    "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
   },
-  "Schanuel.schanuel_conjecture": {
-   "module": "Prove2Me.Theorems.Thm_Schanuel_schanuel_conjecture",
-   "theorem_id": "604f4a66-9bc5-4f30-8d7f-89c744b5d1b1",
-   "url": "https://prove2.me/theorems/604f4a66-9bc5-4f30-8d7f-89c744b5d1b1",
-   "title": "Schanuel's Conjecture",
-   "mission_id": "19b501a4-d9b5-4ec7-b988-b6c5737df06e",
-   "mission_url": "https://prove2.me/missions/19b501a4-d9b5-4ec7-b988-b6c5737df06e",
-   "statement": "**Schanuel's conjecture.** Let $n \\ge 0$ and let $z_1, \\dots, z_n$ be complex numbers that are linearly independent over $\\mathbb{Q}$, i.e. the only rationals $q_1,\\dots,q_n$ with $\\sum_i q_i z_i = 0$ are $q_1 = \\dots = q_n = 0$. Then the field extension of $\\mathbb{Q}$ generated inside $\\mathbb{C}$ by the $2n$ numbers $z_1,\\dots,z_n, e^{z_1},\\dots,e^{z_n}$ has transcendence degree at least $n$ over $\\mathbb{Q}$:\n\n$$\\operatorname{trdeg}_{\\mathbb{Q}} \\mathbb{Q}\\bigl(z_1,\\dots,z_n, e^{z_1},\\dots,e^{z_n}\\bigr) \\;\\ge\\; n.$$\n\nThe conjecture is due to Stephen Schanuel and was first published by Lang in 1966. It contains the Lindemann–Weierstrass theorem (the case of algebraic $z_i$) and Baker's theorem (the case where all $e^{z_i}$ are algebraic) as special cases, and implies many open statements, among them the algebraic independence of $e$ and $\\pi$.",
-   "source": "S. Lang, Introduction to Transcendental Numbers, Addison-Wesley, 1966, Chapter III; see also https://en.wikipedia.org/wiki/Schanuel%27s_conjecture",
-   "tags": [
-    "number-theory",
-    "open-problem",
-    "transcendence"
-   ],
-   "fields": [
-    "Algebra",
-    "Number Theory"
-   ],
-   "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
-  },
   "SchinzelHypothesisH.hypothesis_H": {
    "module": "Prove2Me.Theorems.Thm_SchinzelHypothesisH_hypothesis_H",
    "theorem_id": "60d4882d-985f-497d-9a9c-92395307814b",
@@ -7096,26 +6883,6 @@
    "fields": [
     "Algebraic Topology",
     "Geometry & Topology"
-   ],
-   "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
-  },
-  "SmaleMeanValue.smale_mean_value_conjecture": {
-   "module": "Prove2Me.Theorems.Thm_SmaleMeanValue_smale_mean_value_conjecture",
-   "theorem_id": "7b7350de-159e-4e2f-adc1-debf5a9cfaf5",
-   "url": "https://prove2.me/theorems/7b7350de-159e-4e2f-adc1-debf5a9cfaf5",
-   "title": "Smale's Mean Value Conjecture",
-   "mission_id": "f4bef4fb-a52d-4711-a83b-6d867aa72e56",
-   "mission_url": "https://prove2.me/missions/f4bef4fb-a52d-4711-a83b-6d867aa72e56",
-   "statement": "Let $P$ be a complex polynomial of degree $d \\ge 2$ and let $z \\in \\mathbb C$ be a point with $P'(z) \\neq 0$. Then there is a critical point $c$ of $P$ (that is, $P'(c) = 0$) such that\n\n$$\n\\left| \\frac{P(z) - P(c)}{z - c} \\right| \\le |P'(z)|.\n$$\n\nThis is Smale's mean value conjecture with the constant $K = 1$, as posed by Smale in 1981. It is open; the best constants known to work in all degrees are close to $4$.\n\n**Formalization Note** The hypothesis $P'(z) \\neq 0$ is Smale's standard normalization; it guarantees $c \\neq z$ for every critical point $c$, so the quotient is a genuine difference quotient (Lean's convention $x/0 = 0$ never enters).",
-   "source": "Wikipedia, \"Mean value problem\", revision oldid=1374678764, https://en.wikipedia.org/w/index.php?title=Mean_value_problem&oldid=1374678764, lead section (statement of the problem, K = 1); originally Smale (1981), Bull. AMS 4(1), 1–36, https://doi.org/10.1090/S0273-0979-1981-14858-8",
-   "tags": [
-    "complex-analysis",
-    "open-problem",
-    "polynomials"
-   ],
-   "fields": [
-    "Algebra",
-    "Analysis"
    ],
    "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
   },
@@ -7222,26 +6989,6 @@
    "fields": [
     "Discrete Geometry",
     "Number Theory"
-   ],
-   "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
-  },
-  "SquarePeg.square_peg_conjecture": {
-   "module": "Prove2Me.Theorems.Thm_SquarePeg_square_peg_conjecture",
-   "theorem_id": "b8da5d5a-880e-4ac8-a8d4-f2315f02a9bf",
-   "url": "https://prove2.me/theorems/b8da5d5a-880e-4ac8-a8d4-f2315f02a9bf",
-   "title": "The Square Peg Problem (Toeplitz Conjecture)",
-   "mission_id": "d37b9527-5f5b-4eb5-88e7-f4a82398a5bc",
-   "mission_url": "https://prove2.me/missions/d37b9527-5f5b-4eb5-88e7-f4a82398a5bc",
-   "statement": "Every Jordan curve $C$ in the Euclidean plane inscribes a non-degenerate square: there exist four points $p_1,p_2,p_3,p_4\\in C$, in cyclic order, forming a square. This is the inscribed square problem posed by Toeplitz in 1911, open in full generality. The square must have positive side length; its interior need not lie in the region bounded by $C$.",
-   "source": "Toeplitz, Ueber einige Aufgaben der Analysis situs, Verhandlungen der Schweizerischen Naturforschenden Gesellschaft (1911), 197. Statement as in Matschke, A survey on the square peg problem, Notices AMS 61(4) (2014), 346-352, Conjecture 1 (p. 346).",
-   "tags": [
-    "geometry",
-    "jordan-curve",
-    "topology"
-   ],
-   "fields": [
-    "Geometry & Topology",
-    "Topology"
    ],
    "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
   },
@@ -7469,26 +7216,6 @@
    ],
    "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
   },
-  "TenChallenges.challenge_09": {
-   "module": "Prove2Me.Theorems.Thm_TenChallenges_challenge_09",
-   "theorem_id": "c1306db3-e77b-47c6-93ec-11045fa87a5d",
-   "url": "https://prove2.me/theorems/c1306db3-e77b-47c6-93ec-11045fa87a5d",
-   "title": "Ten Challenges 09: Union-closed sets conjecture",
-   "mission_id": "9a7ada6c-9e53-454c-8ca3-cec169d01dc4",
-   "mission_url": "https://prove2.me/missions/9a7ada6c-9e53-454c-8ca3-cec169d01dc4",
-   "statement": "**The union-closed sets conjecture** Every finite union-closed family $\\mathcal F$ of finite sets with $\\mathcal F\\ne\\emptyset$ and $\\mathcal F\\ne\\{\\emptyset\\}$ has an element that lies in at least half of its members:\n\n$$\\exists x:\\quad \\delta_{\\mathcal F}(x)\\ \\ge\\ \\frac12 .$$\n\nThe conjecture is equivalent to the statement $\\mathrm{UC}(r)$ for all $r$ of the scaled Challenge 9, since the densities in a fixed finite family take finitely many values. The best known bound is slightly above $0.382$; the conjecture is open.\n\n**Formalization Note.** The type `U` has decidable equality and may be in any universe; the density is `density F x : ℚ`, with denominator $\\max(1,|\\mathcal F|)$.",
-   "source": "Frankl's union-closed sets conjecture, as stated in H. Bruhn, O. Schaudt, The journey of the union-closed sets conjecture, Graphs Combin. 31 (2015), https://doi.org/10.1007/s00373-014-1515-0, Conjecture 1; equivalent to the universal form of V. Bajpai, N. Bowler, J. Carmesin, U. Okur, 10 Scalable Challenges in Combinatorics, AI4Math @ CICM 2026, challenge 9",
-   "tags": [
-    "frankl",
-    "ten-challenges",
-    "union-closed"
-   ],
-   "fields": [
-    "Combinatorics",
-    "Extremal Set Theory"
-   ],
-   "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
-  },
   "TenChallenges.unfriendly_partition_conjecture": {
    "module": "Prove2Me.Theorems.Thm_TenChallenges_unfriendly_partition_conjecture",
    "theorem_id": "bc6dbb59-13db-4b08-b20f-07609d387aa1",
@@ -7575,46 +7302,6 @@
     "Pure Mathematics"
    ],
    "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
-  },
-  "ZetaNine.irrational_zeta_nine": {
-   "module": "Prove2Me.Theorems.Thm_ZetaNine_irrational_zeta_nine",
-   "theorem_id": "523f37b8-ae98-406c-a3f7-43aa8e002dd7",
-   "url": "https://prove2.me/theorems/523f37b8-ae98-406c-a3f7-43aa8e002dd7",
-   "title": "Irrationality of ζ(9)",
-   "mission_id": "5eb457c6-bc3b-4f51-852a-c5d29fb77c53",
-   "mission_url": "https://prove2.me/missions/5eb457c6-bc3b-4f51-852a-c5d29fb77c53",
-   "statement": "The real part of the Riemann zeta function at the complex number 9 is irrational. At this positive integer it is the classical real value ζ(9)=∑_{k≥1}k^(−9). This is the open mission goal.",
-   "source": "Classical open single-value irrationality problem; see W. Zudilin, Arithmetic of linear forms involving odd zeta values, arXiv:math/0206176, and local ζ(9) roadmap/DAG.md §J to root.",
-   "tags": [
-    "irrationality",
-    "number-theory",
-    "zeta-values"
-   ],
-   "fields": [
-    "Number Theory"
-   ],
-   "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
-  },
-  "odd_perfect_number_conjecture": {
-   "module": "Prove2Me.Theorems.Thm_odd_perfect_number_conjecture",
-   "theorem_id": "68e5a0c5-3bc6-4be2-a323-b4caecce6f5a",
-   "url": "https://prove2.me/theorems/68e5a0c5-3bc6-4be2-a323-b4caecce6f5a",
-   "title": "Odd Perfect Number Conjecture",
-   "mission_id": "f37bda44-314b-4d8e-8917-fe26209e0c9c",
-   "mission_url": "https://prove2.me/missions/f37bda44-314b-4d8e-8917-fe26209e0c9c",
-   "statement": "**Odd Perfect Number Conjecture**: No odd perfect number exists; every perfect number is even.\n\nA perfect number equals the sum of its proper divisors: $6 = 1+2+3$, $28 = 1+2+4+7+14$, ...\n\nAll known perfect numbers are even of the form $2^{p-1}(2^p-1)$ where $2^p-1$ is Mersenne prime (Euler). Any odd perfect number must exceed $10^{1500}$ and have at least 101 prime factors. Open since antiquity.",
-   "source": "https://en.wikipedia.org/wiki/Perfect_number",
-   "tags": [
-    "conjecture",
-    "divisor-sums",
-    "number-theory",
-    "perfect-numbers",
-    "prime-numbers"
-   ],
-   "fields": [
-    "Number Theory"
-   ],
-   "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
   }
  },
  "imported": {
@@ -7691,10 +7378,6 @@
     "definition_id": "9c3f289c-104f-4021-887c-065748a93a72",
     "url": "https://prove2.me/definitions/9c3f289c-104f-4021-887c-065748a93a72"
    },
-   "collatzStepMap": {
-    "definition_id": "985d110f-b6e9-4e8f-b4e8-421b6c4af77a",
-    "url": "https://prove2.me/definitions/985d110f-b6e9-4e8f-b4e8-421b6c4af77a"
-   },
    "ConnesGreen_finite_selected_correction": {
     "definition_id": "391a1a04-e1ab-4366-9f69-dc63aa4c8d8a",
     "url": "https://prove2.me/definitions/391a1a04-e1ab-4366-9f69-dc63aa4c8d8a"
@@ -7767,25 +7450,17 @@
     "definition_id": "3806ca84-388a-4624-baeb-f2a9fc41ddab",
     "url": "https://prove2.me/definitions/3806ca84-388a-4624-baeb-f2a9fc41ddab"
    },
-   "Dubner_TwinPrimes": {
-    "definition_id": "cfe3ffe2-367b-46ab-a202-fb365bbc6dfc",
-    "url": "https://prove2.me/definitions/cfe3ffe2-367b-46ab-a202-fb365bbc6dfc"
-   },
    "Ramsey55Types": {
     "definition_id": "85c8b3d8-b89f-4394-9ea6-8655dd56ef4b",
     "url": "https://prove2.me/definitions/85c8b3d8-b89f-4394-9ea6-8655dd56ef4b"
-   },
-   "Erdos624_defs": {
-    "definition_id": "3d114ec5-8d5b-4470-8502-9ece4c0c05fa",
-    "url": "https://prove2.me/definitions/3d114ec5-8d5b-4470-8502-9ece4c0c05fa"
    },
    "Erdos77_diagonal_ramsey": {
     "definition_id": "0575e252-a9f4-4ec8-9d5a-9573f97affb4",
     "url": "https://prove2.me/definitions/0575e252-a9f4-4ec8-9d5a-9573f97affb4"
    },
-   "erdos81_clique_partitions": {
-    "definition_id": "2e7d4362-3af7-49a3-b9a4-de8d47975b0d",
-    "url": "https://prove2.me/definitions/2e7d4362-3af7-49a3-b9a4-de8d47975b0d"
+   "TenChallenges_ErdosHajnal": {
+    "definition_id": "98b68fdd-9505-4c03-9d39-a0f8d63053b9",
+    "url": "https://prove2.me/definitions/98b68fdd-9505-4c03-9d39-a0f8d63053b9"
    },
    "Esgk_Foundation": {
     "definition_id": "52830133-b5cb-4039-8750-1be311517c02",
@@ -7799,6 +7474,10 @@
     "definition_id": "b7f6f4d7-9e18-4738-b85c-2581be7e5505",
     "url": "https://prove2.me/definitions/b7f6f4d7-9e18-4738-b85c-2581be7e5505"
    },
+   "ExactDFT_CircuitModel": {
+    "definition_id": "302a1203-de24-5039-8bb9-62180705b66e",
+    "url": "https://prove2.me/definitions/302a1203-de24-5039-8bb9-62180705b66e"
+   },
    "FdVersusFdSucc_defs": {
     "definition_id": "b3a2dcbe-1149-47c5-8a55-ad9dd7448690",
     "url": "https://prove2.me/definitions/b3a2dcbe-1149-47c5-8a55-ad9dd7448690"
@@ -7807,25 +7486,9 @@
     "definition_id": "b73d92eb-3d59-4152-8899-914880d6ee06",
     "url": "https://prove2.me/definitions/b73d92eb-3d59-4152-8899-914880d6ee06"
    },
-   "gilbreath_triangle": {
-    "definition_id": "54d54393-a9a5-4c00-b9f5-108b4f94026c",
-    "url": "https://prove2.me/definitions/54d54393-a9a5-4c00-b9f5-108b4f94026c"
-   },
    "HadwigerConj_Defs": {
     "definition_id": "3214721d-af9e-4762-b23c-2344042eb26a",
     "url": "https://prove2.me/definitions/3214721d-af9e-4762-b23c-2344042eb26a"
-   },
-   "HardyLittlewood_constellation": {
-    "definition_id": "cc9a3805-fe84-496e-99e9-56ff3a50a0b2",
-    "url": "https://prove2.me/definitions/cc9a3805-fe84-496e-99e9-56ff3a50a0b2"
-   },
-   "HardyLittlewood_counting": {
-    "definition_id": "c946fa5a-267e-4631-a5fe-470d5f31cb0b",
-    "url": "https://prove2.me/definitions/c946fa5a-267e-4631-a5fe-470d5f31cb0b"
-   },
-   "HardyLittlewood_series": {
-    "definition_id": "5dc48820-e6da-435c-bd33-cc0784db55af",
-    "url": "https://prove2.me/definitions/5dc48820-e6da-435c-bd33-cc0784db55af"
    },
    "HilbertSixteenth_PolyFields": {
     "definition_id": "4697324f-f882-4862-bd8c-a1abfb8f1371",
@@ -7963,14 +7626,6 @@
     "definition_id": "fd605aed-a9f9-42a7-9118-d9422db2f4eb",
     "url": "https://prove2.me/definitions/fd605aed-a9f9-42a7-9118-d9422db2f4eb"
    },
-   "InvariantSubspaceProblem_Defs": {
-    "definition_id": "3057d82a-c629-4532-be97-f65e95777d90",
-    "url": "https://prove2.me/definitions/3057d82a-c629-4532-be97-f65e95777d90"
-   },
-   "InverseGalois_realizability": {
-    "definition_id": "f0e6f063-dde1-4682-bca8-bb78b5931b1c",
-    "url": "https://prove2.me/definitions/f0e6f063-dde1-4682-bca8-bb78b5931b1c"
-   },
    "KPZBallistic_Defs": {
     "definition_id": "4d63d8b2-ff40-4065-a038-7fd9190fd107",
     "url": "https://prove2.me/definitions/4d63d8b2-ff40-4065-a038-7fd9190fd107"
@@ -7983,10 +7638,6 @@
     "definition_id": "9b6c38f9-ddda-49a6-be98-d6ec24e06fb5",
     "url": "https://prove2.me/definitions/9b6c38f9-ddda-49a6-be98-d6ec24e06fb5"
    },
-   "LonelyRunnerConjecture_Defs": {
-    "definition_id": "fc557e40-56fd-4a42-b939-6d6e7dc7181f",
-    "url": "https://prove2.me/definitions/fc557e40-56fd-4a42-b939-6d6e7dc7181f"
-   },
    "mandelbrot_sets": {
     "definition_id": "8f17f9ed-9c1e-4203-a9bc-493d235497ae",
     "url": "https://prove2.me/definitions/8f17f9ed-9c1e-4203-a9bc-493d235497ae"
@@ -7998,10 +7649,6 @@
    "Brocard_Defs": {
     "definition_id": "3eaaa053-cf19-4e52-a47f-e7add00413e8",
     "url": "https://prove2.me/definitions/3eaaa053-cf19-4e52-a47f-e7add00413e8"
-   },
-   "NavierStokes": {
-    "definition_id": "b196ac23-83bd-4895-a3bc-d749df2bd73a",
-    "url": "https://prove2.me/definitions/b196ac23-83bd-4895-a3bc-d749df2bd73a"
    },
    "NegativeEinsteinFour": {
     "definition_id": "607e00ae-8fe9-4ed8-886d-87bf51df0210",
@@ -8154,6 +7801,10 @@
    "QED_E050": {
     "definition_id": "16f34702-41d0-5050-b7f6-e0755089efe7",
     "url": "https://prove2.me/definitions/16f34702-41d0-5050-b7f6-e0755089efe7"
+   },
+   "QED_E051": {
+    "definition_id": "98b7fcda-d3b5-5d11-ada5-ec81bcbaf8b7",
+    "url": "https://prove2.me/definitions/98b7fcda-d3b5-5d11-ada5-ec81bcbaf8b7"
    },
    "QED_E053": {
     "definition_id": "2d49309e-fee0-5f46-9762-f87f43bfd129",
@@ -8411,6 +8062,10 @@
     "definition_id": "6afb865d-1e1c-4120-8329-9057cf4934ac",
     "url": "https://prove2.me/definitions/6afb865d-1e1c-4120-8329-9057cf4934ac"
    },
+   "QED_E131": {
+    "definition_id": "53a791dd-dec8-597a-b018-627ce3703e99",
+    "url": "https://prove2.me/definitions/53a791dd-dec8-597a-b018-627ce3703e99"
+   },
    "QED_E132": {
     "definition_id": "c579cea8-be0a-4d10-8b51-ae6013a83f0b",
     "url": "https://prove2.me/definitions/c579cea8-be0a-4d10-8b51-ae6013a83f0b"
@@ -8503,10 +8158,6 @@
     "definition_id": "e8e51858-1ad7-4d24-b9c9-5adcd896ceab",
     "url": "https://prove2.me/definitions/e8e51858-1ad7-4d24-b9c9-5adcd896ceab"
    },
-   "QED_E155": {
-    "definition_id": "c9b0dc09-8c24-4812-89ec-70ed41b8811a",
-    "url": "https://prove2.me/definitions/c9b0dc09-8c24-4812-89ec-70ed41b8811a"
-   },
    "QED_E156": {
     "definition_id": "353beef4-8ca8-4faf-9991-5552e03b5418",
     "url": "https://prove2.me/definitions/353beef4-8ca8-4faf-9991-5552e03b5418"
@@ -8530,6 +8181,10 @@
    "QED_E161": {
     "definition_id": "142810ae-dd5a-5c37-b2da-d21c11772ed0",
     "url": "https://prove2.me/definitions/142810ae-dd5a-5c37-b2da-d21c11772ed0"
+   },
+   "QED_E162": {
+    "definition_id": "ca3d9e41-1b68-461e-892c-a2b1e2660107",
+    "url": "https://prove2.me/definitions/ca3d9e41-1b68-461e-892c-a2b1e2660107"
    },
    "QED_E163": {
     "definition_id": "0ff5ff05-c9ff-4b9d-9c95-ca32daa4c60e",
@@ -8870,6 +8525,14 @@
    "QED_M030": {
     "definition_id": "77defc01-093c-44ba-90fd-ba6bf1657920",
     "url": "https://prove2.me/definitions/77defc01-093c-44ba-90fd-ba6bf1657920"
+   },
+   "QED_M031": {
+    "definition_id": "88e73bde-8ef7-4070-999d-ed087ef0dcf0",
+    "url": "https://prove2.me/definitions/88e73bde-8ef7-4070-999d-ed087ef0dcf0"
+   },
+   "QED_M032": {
+    "definition_id": "b343c2d6-5fbb-4d39-bef1-cdf41ceffae0",
+    "url": "https://prove2.me/definitions/b343c2d6-5fbb-4d39-bef1-cdf41ceffae0"
    },
    "QED_M036": {
     "definition_id": "821101aa-860c-4c6f-876a-da90564df708",
@@ -9279,26 +8942,6 @@
     "definition_id": "2cadadf8-fd3d-4e4d-a364-6d7b40264539",
     "url": "https://prove2.me/definitions/2cadadf8-fd3d-4e4d-a364-6d7b40264539"
    },
-   "SchoenfliesCurveCore": {
-    "definition_id": "0e19b26b-7f0a-45a7-802d-1b1ddeeca843",
-    "url": "https://prove2.me/definitions/0e19b26b-7f0a-45a7-802d-1b1ddeeca843"
-   },
-   "SchoenfliesPlaneCore": {
-    "definition_id": "516c4124-0811-452d-bc54-1a2aa474eaf2",
-    "url": "https://prove2.me/definitions/516c4124-0811-452d-bc54-1a2aa474eaf2"
-   },
-   "SquarePeg_shapes": {
-    "definition_id": "c2bac18a-df63-41d5-b421-673c3f2d2323",
-    "url": "https://prove2.me/definitions/c2bac18a-df63-41d5-b421-673c3f2d2323"
-   },
-   "SquarePeg_classes": {
-    "definition_id": "0089778f-0e4d-4416-957f-2e9cc68cab6a",
-    "url": "https://prove2.me/definitions/0089778f-0e4d-4416-957f-2e9cc68cab6a"
-   },
-   "SquarePeg_similarity": {
-    "definition_id": "137e1364-a4f9-44a9-8226-3667d1d6364a",
-    "url": "https://prove2.me/definitions/137e1364-a4f9-44a9-8226-3667d1d6364a"
-   },
    "StabilityConjecture_Basic": {
     "definition_id": "86422a3c-7166-42b0-b0c5-887e0b7145bb",
     "url": "https://prove2.me/definitions/86422a3c-7166-42b0-b0c5-887e0b7145bb"
@@ -9347,10 +8990,6 @@
     "definition_id": "2d00a697-618e-47a7-9647-277ddd715bbc",
     "url": "https://prove2.me/definitions/2d00a697-618e-47a7-9647-277ddd715bbc"
    },
-   "TenChallenges_ErdosHajnal": {
-    "definition_id": "98b68fdd-9505-4c03-9d39-a0f8d63053b9",
-    "url": "https://prove2.me/definitions/98b68fdd-9505-4c03-9d39-a0f8d63053b9"
-   },
    "TenChallenges_Challenge_06": {
     "definition_id": "8dbebdac-5fbb-4387-9969-d9b856db229b",
     "url": "https://prove2.me/definitions/8dbebdac-5fbb-4387-9969-d9b856db229b"
@@ -9374,14 +9013,6 @@
    "TenChallenges_Hypergraph": {
     "definition_id": "4402a9e9-a968-4ae2-a1dd-4b41229c9b3c",
     "url": "https://prove2.me/definitions/4402a9e9-a968-4ae2-a1dd-4b41229c9b3c"
-   },
-   "TenChallenges_Challenge_09": {
-    "definition_id": "fec3a0b2-ae54-4a2c-85a6-2d6d17a82fc3",
-    "url": "https://prove2.me/definitions/fec3a0b2-ae54-4a2c-85a6-2d6d17a82fc3"
-   },
-   "TenChallenges_UnionClosed": {
-    "definition_id": "dd7dca72-e512-47b6-8f89-944e4b02b5ab",
-    "url": "https://prove2.me/definitions/dd7dca72-e512-47b6-8f89-944e4b02b5ab"
    },
    "TenChallenges_Challenge_10": {
     "definition_id": "9ac4020e-a484-4f3c-bd02-18ab9ed829b0",
@@ -9425,9 +9056,44 @@
  },
  "skipped": [
   {
+   "theorem": "Erdos1029.erdos_1029",
+   "mission": "Erdős Problem 1029: $R(k)/(k\\,2^{k/2}) \\to \\infty$",
+   "reason": "from formal-conjectures"
+  },
+  {
+   "theorem": "OpenProblems.QEDE155.claim",
+   "mission": "QED-E155: Is Euler's constant irrational?",
+   "reason": "the same problem as formal-conjectures' Irrational.irrational_eulerMascheroniConstant"
+  },
+  {
+   "theorem": "AndricaConjecture.andrica_conjecture",
+   "mission": "Andrica's conjecture on $\\sqrt{p_{n+1}}-\\sqrt{p_n}$",
+   "reason": "the same problem as formal-conjectures' Andrica.andrica_conjecture"
+  },
+  {
+   "theorem": "CarmichaelConjecture.carmichael_conjecture",
+   "mission": "Carmichael's conjecture on $\\varphi(n)$",
+   "reason": "the same problem as formal-conjectures' CarmichaelTotient.charmichaelTotient"
+  },
+  {
+   "theorem": "LehmerTotient.lehmer_totient",
+   "mission": "Lehmer's totient problem: $\\varphi(n)\\mid n-1$ implies $n$ is prime",
+   "reason": "the same problem as formal-conjectures' LehmerTotient.lehmer_totient"
+  },
+  {
    "theorem": "Erdos406.erdos_406",
    "mission": "Erdős Problem 406: powers of $2$ with only digits $0$ and $1$ in base $3$",
    "reason": "from formal-conjectures"
+  },
+  {
+   "theorem": "Dubner.conjecture_4a",
+   "mission": "The Dubner Conjecture",
+   "reason": "the same problem as formal-conjectures' DubnerConjecture.dubner_conjecture"
+  },
+  {
+   "theorem": "SquarePeg.square_peg_conjecture",
+   "mission": "The Square Peg Problem (Toeplitz Conjecture)",
+   "reason": "the same problem as formal-conjectures' InscribedSquare.inscribed_square_problem"
   },
   {
    "theorem": "Antihydra.cumulative_odd_never_more_than_twice_even",
@@ -9440,14 +9106,44 @@
    "reason": "from formal-conjectures"
   },
   {
+   "theorem": "LonelyRunnerConjecture.lonely_runner_conjecture",
+   "mission": "Lonely Runner Conjecture",
+   "reason": "the same problem as formal-conjectures' LonelyRunnerConjecture.lonely_runner_conjecture"
+  },
+  {
+   "theorem": "TenChallenges.challenge_09",
+   "mission": "Ten Challenges 09: Union-closed sets conjecture",
+   "reason": "the same problem as formal-conjectures' UnionClosed.union_closed"
+  },
+  {
+   "theorem": "Erdos624.erdos_624",
+   "mission": "Erdos 624",
+   "reason": "the same problem as formal-conjectures' Erdos624.erdos_624"
+  },
+  {
    "theorem": "Erdos195.erdos_195_exists_fourAP_free",
    "mission": "Erdős #195: monotone $4$-term APs in permutations of $\\mathbb{Z}$",
    "reason": "from formal-conjectures"
   },
   {
+   "theorem": "HardyLittlewood.first_hardy_littlewood",
+   "mission": "The first Hardy-Littlewood conjecture: the asymptotic density of prime constellations",
+   "reason": "the same problem as formal-conjectures' HardyLittlewood.first_hardy_littlewood_conjecture"
+  },
+  {
+   "theorem": "InvariantSubspaceProblem.invariant_subspace_problem",
+   "mission": "Invariant Subspace Problem",
+   "reason": "the same problem as formal-conjectures' InvariantSubspaceProblem.Invariant_subspace_problem"
+  },
+  {
    "theorem": "PalisConjecture.palis_conjecture",
    "mission": "Palis Conjecture: Denseness of Finitude of Attractors",
    "reason": "another environment"
+  },
+  {
+   "theorem": "ZetaNine.irrational_zeta_nine",
+   "mission": "Irrationality of ζ(9)",
+   "reason": "the same problem as formal-conjectures' RiemannZetaValues.irrational_nine"
   },
   {
    "theorem": "MovingSofa.sofaConstant_eq_volume_gerversSofaWith",
@@ -9458,6 +9154,16 @@
    "theorem": "Brocard.brocard_problem",
    "mission": "Brocard's Problem: n! + 1 = m²",
    "reason": "from formal-conjectures"
+  },
+  {
+   "theorem": "SmaleMeanValue.smale_mean_value_conjecture",
+   "mission": "Smale's Mean Value Conjecture",
+   "reason": "the same problem as formal-conjectures' MeanValueProblem.mean_value_problem"
+  },
+  {
+   "theorem": "Brocard.brocard_conjecture",
+   "mission": "Brocard's Conjecture: Four Primes Between Consecutive Prime Squares",
+   "reason": "the same problem as formal-conjectures' Brocard.brocard_conjecture"
   },
   {
    "theorem": "Erdos592.erdos_592_three_indecomposables",
@@ -9475,14 +9181,44 @@
    "reason": "from formal-conjectures"
   },
   {
+   "theorem": "Erdos1210.erdos_1210",
+   "mission": "Erdős Problem 1210: reciprocal gaps of pairwise coprime sets",
+   "reason": "the same problem as formal-conjectures' Erdos1210.erdos_1210"
+  },
+  {
+   "theorem": "Erdos52.erdos_52",
+   "mission": "Erdős Problem 52: the Erdős–Szemerédi sum–product conjecture",
+   "reason": "the same problem as formal-conjectures' Erdos52.erdos_52"
+  },
+  {
+   "theorem": "Erdos68.erdos_68",
+   "mission": "Erdős Problem 68: Irrationality of sum 1/(n! - 1)",
+   "reason": "the same problem as formal-conjectures' Erdos68.erdos_68"
+  },
+  {
    "theorem": "FCP.BatemanHorn.bateman_horn_conjecture",
    "mission": "Formal Conjectures Portfolio: Bateman-Horn and Companions",
    "reason": "from formal-conjectures"
   },
   {
+   "theorem": "Schanuel.schanuel_conjecture",
+   "mission": "Schanuel's Conjecture",
+   "reason": "the same problem as formal-conjectures' Schanuel.schanuel_conjecture"
+  },
+  {
+   "theorem": "Gilbreath.gilbreath_conjecture",
+   "mission": "Gilbreath's Conjecture",
+   "reason": "the same problem as formal-conjectures' Gilbreath.gilbreath_conjecture"
+  },
+  {
    "theorem": "PvsNP.P_ne_NP_millennium",
    "mission": "$\\mathsf{P}$ versus $\\mathsf{NP}$ (Formal Conjectures formulation)",
    "reason": "from formal-conjectures"
+  },
+  {
+   "theorem": "InverseGalois.inverse_galois_problem",
+   "mission": "The Inverse Galois Problem",
+   "reason": "the same problem as formal-conjectures' InverseGalois.inverse_galois_problem"
   },
   {
    "theorem": "Erdos142.erdos_142_variants_lower",
@@ -9493,6 +9229,31 @@
    "theorem": "ErdosStraus242.erdos_242",
    "mission": "The Erdős–Straus Conjecture (Erdős Problem 242)",
    "reason": "from formal-conjectures"
+  },
+  {
+   "theorem": "Erdos81.root_problem",
+   "mission": "Clique Partitions of Chordal Graphs (Erdos Problem 81)",
+   "reason": "the same problem as formal-conjectures' Erdos81.erdos_81"
+  },
+  {
+   "theorem": "NavierStokes.existence_and_smoothness_R3",
+   "mission": "Formalize Navier-Stokes",
+   "reason": "the same problem as formal-conjectures' NavierStokes.navier_stokes_existence_and_smoothness_R3"
+  },
+  {
+   "theorem": "CollatzMission.collatz_conjecture",
+   "mission": "Collatz Conjecture",
+   "reason": "the same problem as formal-conjectures' CollatzConjecture.collatz_conjecture"
+  },
+  {
+   "theorem": "odd_perfect_number_conjecture",
+   "mission": "Odd Perfect Number Conjecture",
+   "reason": "the same problem as formal-conjectures' PerfectNumbers.odd_perfect_number_conjecture"
+  },
+  {
+   "theorem": "OppermannConjecture.oppermann",
+   "mission": "Opperman Conjecture",
+   "reason": "the same problem as formal-conjectures' Oppermann.oppermann_conjecture.parts.i"
   },
   {
    "theorem": "Thurston23.thurston_question_23",
