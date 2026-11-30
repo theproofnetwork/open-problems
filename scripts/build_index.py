@@ -120,8 +120,24 @@ def title_of(module_doc, theorem, siblings):
     return base[:300]
 
 
-def reasons(row):
+# erdosproblems.com statuses (metadata/erdos.json) under which a market makes no sense: a proof in Lean is linked there
+# (any status ending in "(Lean)"), the problem is disproved, or it can't be proved. The status is the whole problem's,
+# so a variant that is still open is left out too: cautious, and listed in excluded.json.
+ERDOS_SETTLED = re.compile(r"\(Lean\)$|^disproved$|^not provable$|^independent$")
+# Solved on paper without a Lean proof: kept (a market asks whether someone formalizes it), and said in a tag.
+ERDOS_ON_PAPER = {"proved", "solved"}
+
+
+def erdos_meta(row, erdos):
+    m = re.fullmatch(r"FormalConjectures\.ErdosProblems\.Erdos(\d+)", row["module"])
+    return erdos.get(m.group(1)) if m else None
+
+
+def reasons(row, erdos=None):
     out = []
+    meta = erdos_meta(row, erdos or {})
+    if meta and ERDOS_SETTLED.search(meta.get("status") or ""):
+        out.append(f"erdosproblems.com lists it as {meta['status']}")
     if not MODULE.match(row["module"]):
         out.append("module name not supported")
     if not NAME.match(row["theorem"]):
@@ -164,12 +180,12 @@ def main():
     ams = ams_names()
     per_module = {}  # module → how many theorems of it are in the index without `variants` in their name
     for row in raw["theorems"]:
-        if not reasons(row) and "variants" not in row["theorem"].split("."):
+        if not reasons(row, erdos) and "variants" not in row["theorem"].split("."):
             per_module.setdefault(row["module"], {"main": 0})["main"] += 1
 
     entries, excluded = [], []
     for row in sorted(raw["theorems"], key=lambda r: (r["module"], r["line"] or 0)):
-        why = reasons(row)
+        why = reasons(row, erdos)
         if why:
             excluded.append({"module": row["module"], "theorem": row["theorem"], "reasons": why})
             continue
@@ -200,10 +216,10 @@ def main():
             dup = None
             title = title_of(raw["moduleDocs"].get(row["module"]), row["theorem"], per_module.get(row["module"], {}))
         tags += [tag(ams[s]) for s in row["subjects"] if s in ams]
-        m = re.fullmatch(r"FormalConjectures\.ErdosProblems\.Erdos(\d+)", row["module"])
-        meta = erdos.get(m.group(1)) if m else None
-        if meta:  # erdosproblems.com's own tags, and whether a prize is offered
-            tags += [tag(x) for x in meta["tags"]] + (["erdos prize"] if meta["prize"] else [])
+        meta = erdos_meta(row, erdos)
+        if meta:  # erdosproblems.com's own tags, whether a prize is offered, and whether it is solved on paper
+            tags += ((["solved on paper"] if meta.get("status") in ERDOS_ON_PAPER else [])
+                     + [tag(x) for x in meta["tags"]] + (["erdos prize"] if meta["prize"] else []))
         found = topics(row.get("uses") or [])
         if not found and len(tags) <= 1:
             found = topics(row.get("uses") or [], FALLBACK_TOPICS)

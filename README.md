@@ -44,6 +44,7 @@ verifier can take as a challenge and that a proof could ever settle:
   declaration of its own module;
 - it has no formal proof recorded upstream;
 - it isn't a question for a value (a `<theorem>.answer` left as `sorry`, which no proof can fill).
+- for an Erdős problem, erdosproblems.com doesn't list it as settled: a Lean proof linked there (a status ending in "(Lean)"), disproved, not provable or independent ([`metadata/erdos.json`](metadata/erdos.json)). One solved on paper stays, tagged `solved on paper`.
 
 Everything else is in [`excluded.json`](excluded.json), with the reasons. A Prove2Me mission that states a problem formal-conjectures already has is left out, so each problem is here once ([`Prove2Me/duplicates.json`](Prove2Me/duplicates.json), kept by hand); where the two statements may differ, the Prove2Me entry stays and its index entry names the other one under `possibleDuplicateOf`. An entry with `"question": "yes_no"` is one of
 the two answers to a yes-or-no question and may be false; then no proof exists and its market resolves NO.
