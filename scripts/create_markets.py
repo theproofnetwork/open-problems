@@ -137,11 +137,17 @@ def main():
 
     # The platform lets one account have 10 checks waiting or running at once (429 too_many_runs). So: submit while
     # that allows, wait for checks to finish, go on. Safe to run again: markets already pending (or opened from
-    # this run's earlier attempt) are found by challenge title and due date, and not made twice.
-    titles = [e["title"] for e in entries]
-    if len(set(titles)) != len(titles):
-        print("warning: two selected entries share a title; the second may be taken for a market that exists", file=sys.stderr)
-    entry_of = {e["title"]: e for e in entries}
+    # this run's earlier attempt) are found by challenge title and due date, or by locator, and not made twice.
+    # A market is told apart by its challenge's module and theorem (the site returns the locator), not by its title:
+    # two problems may have the same title. A pending market comes back without its locator, so only a title that
+    # one entry has is recognised there.
+    def key(e):
+        return (e["module"], e["theorem"])
+
+    entry_of = {}
+    for e in entries:
+        entry_of.setdefault(e["title"], []).append(e)
+    selected = {key(e) for e in entries}
     tagged, existing, waiting = set(), set(), []  # waiting: (entry, pending market id)
 
     def set_tags(e, problem):
@@ -154,10 +160,11 @@ def main():
 
     def adopt(row):
         """A pending market that exists already (from an earlier run)."""
-        e = entry_of.get(row["challenge"]["title"])
-        if e is None or row["status"] not in ("checking", "opened"):
+        found = entry_of.get(row["challenge"]["title"], [])
+        if len(found) != 1 or row["status"] not in ("checking", "opened"):
             return
-        existing.add((e["title"], row["dueAt"][:10]))
+        e = found[0]
+        existing.add((key(e), row["dueAt"][:10]))
         if row["status"] == "checking":
             waiting.append((e, row["id"]))
         elif row.get("market"):
@@ -165,14 +172,15 @@ def main():
             set_tags(e, market["problem"]["id"])
 
     if a.write:
-        # Markets on the site already (by problem title and due date): not made twice, however long ago.
+        # Markets on the site already (by module, theorem and due date): not made twice, however long ago.
         cursor, seen = None, 0
         while True:
             _, page = call(base, token, "GET", "/markets?status=all&limit=200" + (f"&cursor={cursor}" if cursor else ""))
             for m in (page or {}).get("items", []):
                 seen += 1
-                if m["problem"]["title"] in entry_of:
-                    existing.add((m["problem"]["title"], m["dueAt"][:10]))
+                params = ((m.get("challenge") or {}).get("locator") or {}).get("params") or {}
+                if (params.get("module"), params.get("theorem")) in selected:
+                    existing.add(((params["module"], params["theorem"]), m["dueAt"][:10]))
             cursor = (page or {}).get("nextCursor")
             if not cursor or not (page or {}).get("items"):
                 break
@@ -192,28 +200,28 @@ def main():
                          "locator": {"git": {"repoUrl": REPO_URL, "commit": a.commit},
                                      "params": {"module": e["module"], "theorem": e["theorem"]}}}
             for due in dues:
-                if (e["title"], due[:10]) in existing:
+                if (key(e), due[:10]) in existing:
                     continue
                 body = {"newChallenge": challenge, "verifier": verifier, "dueAt": due}
                 if not a.write:
                     print(json.dumps(body, indent=1, ensure_ascii=False))
-                    existing.add((e["title"], due[:10]))
+                    existing.add((key(e), due[:10]))
                     continue
                 status, res = call(base, token, "POST", "/markets", body)
                 if status == 201:
                     print(f"opened {e['theorem']} (due {due[:10]}): {res['url']}")
-                    existing.add((e["title"], due[:10]))
+                    existing.add((key(e), due[:10]))
                     set_tags(e, res["problem"]["id"])
                 elif status == 202:
                     print(f"checking {e['theorem']} (due {due[:10]}): {res['url']}")
-                    existing.add((e["title"], due[:10]))
+                    existing.add((key(e), due[:10]))
                     waiting.append((e, res["id"]))
                 elif status == 429 and (res or {}).get("error", {}).get("code") == "too_many_runs":
                     blocked = True
                     break
                 else:
                     print(f"refused {e['theorem']} (due {due[:10]}): {status} {json.dumps(res)[:500]}")
-                    existing.add((e["title"], due[:10]))  # not tried again in this run
+                    existing.add((key(e), due[:10]))  # not tried again in this run
             if blocked:
                 break
             todo.remove(e)

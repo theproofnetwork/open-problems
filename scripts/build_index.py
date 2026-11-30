@@ -11,6 +11,7 @@ Runs `lake exe index` over all modules of FormalConjectures/ and Prove2Me/, then
   proof can fill).
 Everything left out is in `excluded.json` with the reasons.
 """
+import collections
 import json
 import re
 import subprocess
@@ -249,6 +250,13 @@ def main():
         "verifier": {"lean": "v4.34.0-rc2", "mathlib": "85e3a25e006c35636f0e53b0e9296caca2685bc0"},
         "entries": entries}, indent=1, ensure_ascii=False) + "\n")
     (ROOT / "excluded.json").write_text(json.dumps(excluded, indent=1, ensure_ascii=False) + "\n")
+    # Two theorems of one file can end in the same name (`riemannZeta.simple_prop_lt`, `DirichletCharacter.simple_prop_lt`):
+    # such a title names the theorem in full, so every title is its own, except the hand-set ones.
+    count = collections.Counter(e["title"] for e in entries)
+    for e in entries:
+        last = "(" + e["theorem"].split(".")[-1] + ")"
+        if count[e["title"]] > 1 and e["theorem"] not in TITLE_OVERRIDES and e["title"].endswith(last):
+            e["title"] = e["title"][:-len(last)] + "(" + e["theorem"] + ")"
     print(f"{len(entries)} entries, {len(excluded)} excluded", file=sys.stderr)
 
 
