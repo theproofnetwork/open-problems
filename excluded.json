@@ -1,257 +1,11 @@
 [
  {
   "module": "FormalConjectures.Arxiv.arXiv_0805_3777.TensorRank",
-  "theorem": "Arxiv.0805.3777.isGenericRank_of_le_critical",
+  "theorem": "Arxiv.arXiv_0805_3777.isMaxRank_cube",
   "reasons": [
-   "theorem name not supported"
-  ]
- },
- {
-  "module": "FormalConjectures.Arxiv.arXiv_0805_3777.TensorRank",
-  "theorem": "Arxiv.0805.3777.isMaxRank_cube",
-  "reasons": [
-   "theorem name not supported",
    "rests on sorry",
    "rests on axioms sorryAx",
    "asks for a value (the answer is left as sorry)"
-  ]
- },
- {
-  "module": "FormalConjectures.Arxiv.arXiv_0912_2382.CurlingNumberConjecture",
-  "theorem": "Arxiv.0912.2382.curling_number_conjecture",
-  "reasons": [
-   "theorem name not supported"
-  ]
- },
- {
-  "module": "FormalConjectures.Arxiv.arXiv_1207_5099.SubprimeFibonacci",
-  "theorem": "Arxiv.1207.5099.conjecture",
-  "reasons": [
-   "theorem name not supported"
-  ]
- },
- {
-  "module": "FormalConjectures.Arxiv.arXiv_1601_03081.UniqueCrystalComponents",
-  "theorem": "Arxiv.1601.03081.crystals_components_unique",
-  "reasons": [
-   "theorem name not supported"
-  ]
- },
- {
-  "module": "FormalConjectures.Arxiv.arXiv_1609_08688.sIncreasingrTuples",
-  "theorem": "Arxiv.1609.08688.maximalLength_le_strong",
-  "reasons": [
-   "theorem name not supported"
-  ]
- },
- {
-  "module": "FormalConjectures.Arxiv.arXiv_1701_08900.SecondMoment",
-  "theorem": "Arxiv.1701.08900.second_moment",
-  "reasons": [
-   "theorem name not supported"
-  ]
- },
- {
-  "module": "FormalConjectures.Arxiv.arXiv_1701_08900.SecondMoment",
-  "theorem": "Arxiv.1701.08900.second_moment_one_extra_worker",
-  "reasons": [
-   "theorem name not supported"
-  ]
- },
- {
-  "module": "FormalConjectures.Arxiv.arXiv_2106_03214.StabilizerRank",
-  "theorem": "Arxiv.2106.03214.StabilizerRank.superpolynomial_stabilizer_rank",
-  "reasons": [
-   "theorem name not supported"
-  ]
- },
- {
-  "module": "FormalConjectures.Arxiv.arXiv_2107_12475.CollatzLike",
-  "theorem": "Arxiv.2107.12475.CollatzLike",
-  "reasons": [
-   "theorem name not supported"
-  ]
- },
- {
-  "module": "FormalConjectures.Arxiv.arXiv_2110_04263.MultiplicativePersistence",
-  "theorem": "Arxiv.2110.04263.multiplicative_persistence_conjecture",
-  "reasons": [
-   "theorem name not supported"
-  ]
- },
- {
-  "module": "FormalConjectures.Arxiv.arXiv_2211_10788.LucasFibonacciSumPrimes",
-  "theorem": "Arxiv.2211.10788.infinitely_many_lucas_fibonacci_sum_primes",
-  "reasons": [
-   "theorem name not supported"
-  ]
- },
- {
-  "module": "FormalConjectures.Arxiv.arXiv_2406_10319.StableMatchingHyperbola",
-  "theorem": "Arxiv.2406.10319.pittel_hyperbola_threshold",
-  "reasons": [
-   "theorem name not supported"
-  ]
- },
- {
-  "module": "FormalConjectures.Arxiv.arXiv_2501_03234.ArithmeticSumS",
-  "theorem": "Arxiv.2501.03234.conjecture_1_1",
-  "reasons": [
-   "theorem name not supported"
-  ]
- },
- {
-  "module": "FormalConjectures.Arxiv.arXiv_2501_03234.ArithmeticSumS",
-  "theorem": "Arxiv.2501.03234.conjecture_4_1",
-  "reasons": [
-   "theorem name not supported"
-  ]
- },
- {
-  "module": "FormalConjectures.Arxiv.arXiv_2501_03234.ArithmeticSumS",
-  "theorem": "Arxiv.2501.03234.conjecture_4_2",
-  "reasons": [
-   "theorem name not supported"
-  ]
- },
- {
-  "module": "FormalConjectures.Arxiv.arXiv_2501_03234.ArithmeticSumS",
-  "theorem": "Arxiv.2501.03234.conjecture_4_3",
-  "reasons": [
-   "theorem name not supported"
-  ]
- },
- {
-  "module": "FormalConjectures.Arxiv.arXiv_2501_03234.ArithmeticSumS",
-  "theorem": "Arxiv.2501.03234.conjecture_4_4",
-  "reasons": [
-   "theorem name not supported"
-  ]
- },
- {
-  "module": "FormalConjectures.Arxiv.arXiv_2507_17780.arXiv_3",
-  "theorem": "Arxiv.2507.17780.tx_graffiti_conjecture_3",
-  "reasons": [
-   "theorem name not supported"
-  ]
- },
- {
-  "module": "FormalConjectures.Arxiv.arXiv_2602_02349.IntegralBoxUniqueness",
-  "theorem": "Arxiv.2602.02349.minimum_surface_box_unique",
-  "reasons": [
-   "theorem name not supported"
-  ]
- },
- {
-  "module": "FormalConjectures.Arxiv.arXiv_2605_02731.DeanCycles",
-  "theorem": "Arxiv.2605.02731.dean_conjecture",
-  "reasons": [
-   "theorem name not supported"
-  ]
- },
- {
-  "module": "FormalConjectures.Arxiv.arXiv_2605_02731.DeanCycles",
-  "theorem": "Arxiv.2605.02731.dean_conjecture.variants.five",
-  "reasons": [
-   "theorem name not supported"
-  ]
- },
- {
-  "module": "FormalConjectures.Arxiv.arXiv_2606_03696.BondyLongestCycles",
-  "theorem": "Arxiv.2606.03696.bondy_conjecture",
-  "reasons": [
-   "theorem name not supported"
-  ]
- },
- {
-  "module": "FormalConjectures.Arxiv.arXiv_2607_05739.TanArctanSum",
-  "theorem": "Arxiv.2607.05739.tan_arctan_sum_not_integer",
-  "reasons": [
-   "theorem name not supported"
-  ]
- },
- {
-  "module": "FormalConjectures.Arxiv.arXiv_2607_06396.AlonTarsi",
-  "theorem": "Arxiv.2607.06396.alon_tarsi_short_cycle_cover",
-  "reasons": [
-   "theorem name not supported"
-  ]
- },
- {
-  "module": "FormalConjectures.Arxiv.arXiv_2607_08366.MinModulus",
-  "theorem": "Arxiv.2607.08366.min_modulus",
-  "reasons": [
-   "theorem name not supported"
-  ]
- },
- {
-  "module": "FormalConjectures.Arxiv.arXiv_2607_08630.BalisterGyoriSchelp",
-  "theorem": "Arxiv.2607.08630.balister_gyori_schelp_conjecture",
-  "reasons": [
-   "theorem name not supported"
-  ]
- },
- {
-  "module": "FormalConjectures.Arxiv.arXiv_2607_27197.MaxwellConjecture",
-  "theorem": "Arxiv.2607.27197.maxwell_conjecture.variants.three_charges",
-  "reasons": [
-   "theorem name not supported"
-  ]
- },
- {
-  "module": "FormalConjectures.Arxiv.arXiv_2607_27197.MaxwellConjecture",
-  "theorem": "Arxiv.2607.27197.maxwell_conjecture.variants.polynomial_bound",
-  "reasons": [
-   "theorem name not supported"
-  ]
- },
- {
-  "module": "FormalConjectures.Arxiv.arXiv_2610_08796.BayesianSecurityGames",
-  "theorem": "Arxiv.2610.08796.exists_isPolyTime_bayesNash",
-  "reasons": [
-   "theorem name not supported"
-  ]
- },
- {
-  "module": "FormalConjectures.Arxiv.math_0110202.BanachMazurRotation",
-  "theorem": "Arxiv.math.0110202.banach_mazur_rotation_problem",
-  "reasons": [
-   "theorem name not supported"
-  ]
- },
- {
-  "module": "FormalConjectures.Arxiv.math_0608009.DixmierConjecture",
-  "theorem": "Arxiv.math.0608009.dixmier_conjecture.variants.dimension_one",
-  "reasons": [
-   "theorem name not supported"
-  ]
- },
- {
-  "module": "FormalConjectures.Arxiv.math_0608009.DixmierConjecture",
-  "theorem": "Arxiv.math.0608009.dixmier_conjecture.variants.dimension_two",
-  "reasons": [
-   "theorem name not supported"
-  ]
- },
- {
-  "module": "FormalConjectures.Arxiv.math_0608009.PoissonConjecture",
-  "theorem": "Arxiv.math.0608009.poisson_conjecture.variants.dimension_one",
-  "reasons": [
-   "theorem name not supported"
-  ]
- },
- {
-  "module": "FormalConjectures.Arxiv.math_0703548.FarrellJonesConsequences",
-  "theorem": "Arxiv.math.0703548.projective_module_isStablyFree",
-  "reasons": [
-   "theorem name not supported"
-  ]
- },
- {
-  "module": "FormalConjectures.Arxiv.math_0703548.FarrellJonesConsequences",
-  "theorem": "Arxiv.math.0703548.bass_conjecture_integral_domain",
-  "reasons": [
-   "theorem name not supported"
   ]
  },
  {
@@ -297,6 +51,20 @@
    "rests on sorry",
    "rests on axioms sorryAx",
    "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos1044",
+  "theorem": "Erdos1044.erdos_1044.variants.fixed_degree",
+  "reasons": [
+   "erdosproblems.com lists it as solved (Lean)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos1050",
+  "theorem": "Erdos1050.erdos_1050.variants.transcendental",
+  "reasons": [
+   "erdosproblems.com lists it as proved (Lean)"
   ]
  },
  {
@@ -397,12 +165,27 @@
   ]
  },
  {
+  "module": "FormalConjectures.ErdosProblems.Erdos1180",
+  "theorem": "Erdos1180.erdos_1180.variants.optimal",
+  "reasons": [
+   "erdosproblems.com lists it as proved (Lean)"
+  ]
+ },
+ {
   "module": "FormalConjectures.ErdosProblems.Erdos1182",
   "theorem": "Erdos1182.erdos_1182.parts.i",
   "reasons": [
+   "erdosproblems.com lists it as open (Lean)",
    "rests on sorry",
    "rests on axioms sorryAx",
    "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos1182",
+  "theorem": "Erdos1182.erdos_1182.variants.brandt_expects",
+  "reasons": [
+   "erdosproblems.com lists it as open (Lean)"
   ]
  },
  {
@@ -478,6 +261,62 @@
   ]
  },
  {
+  "module": "FormalConjectures.ErdosProblems.Erdos123",
+  "theorem": "Erdos123.erdos_123.variants.powers_2_3_5_snug",
+  "reasons": [
+   "erdosproblems.com lists it as proved (Lean)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos125",
+  "theorem": "Erdos125.erdos_125.variants.positive_upper_density",
+  "reasons": [
+   "erdosproblems.com lists it as disproved (Lean)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos125",
+  "theorem": "Erdos125.erdos_125.variants.zero_density",
+  "reasons": [
+   "erdosproblems.com lists it as disproved (Lean)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos125",
+  "theorem": "Erdos125.erdos_125.variants.zero_lower_positive_upper_density",
+  "reasons": [
+   "erdosproblems.com lists it as disproved (Lean)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos126",
+  "theorem": "Erdos126.erdos_126.variants.isLittleO",
+  "reasons": [
+   "erdosproblems.com lists it as proved (Lean)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos13",
+  "theorem": "Erdos13.erdos_13.variants.general",
+  "reasons": [
+   "erdosproblems.com lists it as proved (Lean)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos133",
+  "theorem": "Erdos133.erdos_133.variants.asymptotic",
+  "reasons": [
+   "erdosproblems.com lists it as disproved (Lean)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos138",
+  "theorem": "Erdos138.erdos_138.variants.quotient",
+  "reasons": [
+   "erdosproblems.com lists it as open (Lean)"
+  ]
+ },
+ {
   "module": "FormalConjectures.ErdosProblems.Erdos142",
   "theorem": "Erdos142.erdos_142",
   "reasons": [
@@ -502,6 +341,13 @@
    "rests on sorry",
    "rests on axioms sorryAx",
    "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos147",
+  "theorem": "Erdos147.erdos_147.variants.janzer_conjecture",
+  "reasons": [
+   "erdosproblems.com lists it as disproved (Lean)"
   ]
  },
  {
@@ -594,6 +440,13 @@
   ]
  },
  {
+  "module": "FormalConjectures.ErdosProblems.Erdos189",
+  "theorem": "Erdos189.erdos_189.variants.parallelogram",
+  "reasons": [
+   "erdosproblems.com lists it as disproved (Lean)"
+  ]
+ },
+ {
   "module": "FormalConjectures.ErdosProblems.Erdos195",
   "theorem": "Erdos195.erdos_195",
   "reasons": [
@@ -603,12 +456,47 @@
   ]
  },
  {
+  "module": "FormalConjectures.ErdosProblems.Erdos205",
+  "theorem": "Erdos205.erdos_205.variants.odd_counterexamples",
+  "reasons": [
+   "erdosproblems.com lists it as disproved (Lean)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos21",
+  "theorem": "Erdos21.erdos_21.variants.three_n",
+  "reasons": [
+   "erdosproblems.com lists it as proved (Lean)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos211",
+  "theorem": "Erdos211.erdos_211.variants.one_sixth",
+  "reasons": [
+   "erdosproblems.com lists it as proved (Lean)"
+  ]
+ },
+ {
   "module": "FormalConjectures.ErdosProblems.Erdos217",
   "theorem": "Erdos217.erdos_217",
   "reasons": [
    "rests on sorry",
    "rests on axioms sorryAx",
    "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos267",
+  "theorem": "Erdos267.erdos_267.variants.generalisation_ratio_limit_to_infinity",
+  "reasons": [
+   "erdosproblems.com lists it as open (Lean)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos270",
+  "theorem": "Erdos270.erdos_270.variants.monotone",
+  "reasons": [
+   "erdosproblems.com lists it as disproved (Lean)"
   ]
  },
  {
@@ -643,6 +531,13 @@
    "rests on sorry",
    "rests on axioms sorryAx",
    "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos308",
+  "theorem": "Erdos308.erdos_308.variants.all_N",
+  "reasons": [
+   "erdosproblems.com lists it as proved (Lean)"
   ]
  },
  {
@@ -745,6 +640,13 @@
   ]
  },
  {
+  "module": "FormalConjectures.ErdosProblems.Erdos344",
+  "theorem": "Erdos344.erdos_344.variants.sqrt_two",
+  "reasons": [
+   "erdosproblems.com lists it as proved (Lean)"
+  ]
+ },
+ {
   "module": "FormalConjectures.ErdosProblems.Erdos349",
   "theorem": "Erdos349.erdos_349",
   "reasons": [
@@ -844,6 +746,20 @@
   ]
  },
  {
+  "module": "FormalConjectures.ErdosProblems.Erdos358",
+  "theorem": "Erdos358.erdos_358.variants.prime_set",
+  "reasons": [
+   "erdosproblems.com lists it as proved (Lean)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos358",
+  "theorem": "Erdos358.erdos_358.variants.prime_set_density_representation",
+  "reasons": [
+   "erdosproblems.com lists it as proved (Lean)"
+  ]
+ },
+ {
   "module": "FormalConjectures.ErdosProblems.Erdos36",
   "theorem": "Erdos36.erdos_36.variants.lower",
   "reasons": [
@@ -886,6 +802,27 @@
    "rests on sorry",
    "rests on axioms sorryAx",
    "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos390",
+  "theorem": "Erdos390.erdos_390",
+  "reasons": [
+   "erdosproblems.com lists it as open (Lean)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos394",
+  "theorem": "Erdos394.erdos_394.variants.hall_conjecture",
+  "reasons": [
+   "erdosproblems.com lists it as open (Lean)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos394",
+  "theorem": "Erdos394.erdos_394.variants.factorial_gap_conjecture",
+  "reasons": [
+   "erdosproblems.com lists it as open (Lean)"
   ]
  },
  {
@@ -988,12 +925,33 @@
   ]
  },
  {
+  "module": "FormalConjectures.ErdosProblems.Erdos418",
+  "theorem": "Erdos418.erdos_418.variants.odd_noncototient",
+  "reasons": [
+   "erdosproblems.com lists it as proved (Lean)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos418",
+  "theorem": "Erdos418.erdos_418.variants.density",
+  "reasons": [
+   "erdosproblems.com lists it as proved (Lean)"
+  ]
+ },
+ {
   "module": "FormalConjectures.ErdosProblems.Erdos422",
   "theorem": "Erdos422.erdos_422.variants.growth_rate",
   "reasons": [
    "rests on sorry",
    "rests on axioms sorryAx",
    "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos424",
+  "theorem": "Erdos424.erdos_424.variants.exact_density",
+  "reasons": [
+   "erdosproblems.com lists it as open (Lean)"
   ]
  },
  {
@@ -1012,6 +970,34 @@
    "rests on sorry",
    "rests on axioms sorryAx",
    "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos457",
+  "theorem": "Erdos457.erdos_457.variants.one_sub",
+  "reasons": [
+   "erdosproblems.com lists it as proved (Lean)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos477",
+  "theorem": "Erdos477.erdos_477.variants.X_pow_three",
+  "reasons": [
+   "erdosproblems.com lists it as solved (Lean)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos49",
+  "theorem": "Erdos49.erdos_49.variants.primes_maximal",
+  "reasons": [
+   "erdosproblems.com lists it as proved (Lean)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos490",
+  "theorem": "Erdos490.erdos_490.variants.limit",
+  "reasons": [
+   "erdosproblems.com lists it as proved (Lean)"
   ]
  },
  {
@@ -1123,6 +1109,20 @@
   ]
  },
  {
+  "module": "FormalConjectures.ErdosProblems.Erdos542",
+  "theorem": "Erdos542.erdos_542.variants.one_add_little_o",
+  "reasons": [
+   "erdosproblems.com lists it as solved (Lean)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos542",
+  "theorem": "Erdos542.erdos_542.variants.only_two",
+  "reasons": [
+   "erdosproblems.com lists it as solved (Lean)"
+  ]
+ },
+ {
   "module": "FormalConjectures.ErdosProblems.Erdos545",
   "theorem": "Erdos545.erdos_545",
   "reasons": [
@@ -1166,6 +1166,20 @@
   ]
  },
  {
+  "module": "FormalConjectures.ErdosProblems.Erdos59",
+  "theorem": "Erdos59.erdos_59.variants.c4",
+  "reasons": [
+   "erdosproblems.com lists it as disproved (Lean)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos59",
+  "theorem": "Erdos59.erdos_59.variants.big_o",
+  "reasons": [
+   "erdosproblems.com lists it as disproved (Lean)"
+  ]
+ },
+ {
   "module": "FormalConjectures.ErdosProblems.Erdos592",
   "theorem": "Erdos592.erdos_592",
   "reasons": [
@@ -1196,9 +1210,38 @@
   "module": "FormalConjectures.ErdosProblems.Erdos601",
   "theorem": "Erdos601.erdos_601",
   "reasons": [
+   "erdosproblems.com lists it as not provable",
    "rests on sorry",
    "rests on axioms sorryAx",
    "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos601",
+  "theorem": "Erdos601.erdos_601.variants.universal",
+  "reasons": [
+   "erdosproblems.com lists it as not provable"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos601",
+  "theorem": "Erdos601.erdos_601.variants.omega_1_omega_plus_2",
+  "reasons": [
+   "erdosproblems.com lists it as not provable"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos604",
+  "theorem": "Erdos604.erdos_604.variants.sqrt_log",
+  "reasons": [
+   "erdosproblems.com lists it as open (Lean)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos604",
+  "theorem": "Erdos604.erdos_604.variants.average",
+  "reasons": [
+   "erdosproblems.com lists it as open (Lean)"
   ]
  },
  {
@@ -1238,6 +1281,13 @@
   ]
  },
  {
+  "module": "FormalConjectures.ErdosProblems.Erdos623",
+  "theorem": "Erdos623.erdos_623",
+  "reasons": [
+   "erdosproblems.com lists it as independent"
+  ]
+ },
+ {
   "module": "FormalConjectures.ErdosProblems.Erdos629",
   "theorem": "Erdos629.erdos_629",
   "reasons": [
@@ -1253,6 +1303,20 @@
    "rests on sorry",
    "rests on axioms sorryAx",
    "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos649",
+  "theorem": "Erdos649.erdos_649.variants.tong_question",
+  "reasons": [
+   "erdosproblems.com lists it as disproved (Lean)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos664",
+  "theorem": "Erdos664.erdos_664.variants.block_design",
+  "reasons": [
+   "erdosproblems.com lists it as disproved (Lean)"
   ]
  },
  {
@@ -1304,9 +1368,17 @@
   "module": "FormalConjectures.ErdosProblems.Erdos692",
   "theorem": "Erdos692.erdos_692.parts.ii",
   "reasons": [
+   "erdosproblems.com lists it as disproved (Lean)",
    "rests on sorry",
    "rests on axioms sorryAx",
    "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos694",
+  "theorem": "Erdos694.erdos_694.variants.carmichael",
+  "reasons": [
+   "erdosproblems.com lists it as solved (Lean)"
   ]
  },
  {
@@ -1382,6 +1454,48 @@
   ]
  },
  {
+  "module": "FormalConjectures.ErdosProblems.Erdos733",
+  "theorem": "Erdos733.erdos_733.variants.limit_exists",
+  "reasons": [
+   "erdosproblems.com lists it as proved (Lean)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos739",
+  "theorem": "Erdos739.erdos_739",
+  "reasons": [
+   "erdosproblems.com lists it as not provable"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos739",
+  "theorem": "Erdos739.erdos_739.variants.gch",
+  "reasons": [
+   "erdosproblems.com lists it as not provable"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos74",
+  "theorem": "Erdos74.erdos_74.variants.sqrt",
+  "reasons": [
+   "erdosproblems.com lists it as disproved (Lean)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos740",
+  "theorem": "Erdos740.erdos_740",
+  "reasons": [
+   "erdosproblems.com lists it as not provable"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos741",
+  "theorem": "Erdos741.erdos_741.variants.lower",
+  "reasons": [
+   "erdosproblems.com lists it as solved (Lean)"
+  ]
+ },
+ {
   "module": "FormalConjectures.ErdosProblems.Erdos757",
   "theorem": "Erdos757.erdos_757",
   "reasons": [
@@ -1409,12 +1523,26 @@
   ]
  },
  {
+  "module": "FormalConjectures.ErdosProblems.Erdos769",
+  "theorem": "Erdos769.erdos_769.variants.growth_rate",
+  "reasons": [
+   "erdosproblems.com lists it as open (Lean)"
+  ]
+ },
+ {
   "module": "FormalConjectures.ErdosProblems.Erdos77",
   "theorem": "Erdos77.erdos_77",
   "reasons": [
    "rests on sorry",
    "rests on axioms sorryAx",
    "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos785",
+  "theorem": "Erdos785.erdos_785.variants.chen_conjecture",
+  "reasons": [
+   "erdosproblems.com lists it as proved (Lean)"
   ]
  },
  {
@@ -1469,6 +1597,13 @@
    "rests on sorry",
    "rests on axioms sorryAx",
    "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos824",
+  "theorem": "Erdos824.erdos_824.variants.squarefree",
+  "reasons": [
+   "erdosproblems.com lists it as open (Lean)"
   ]
  },
  {
@@ -1553,6 +1688,13 @@
   ]
  },
  {
+  "module": "FormalConjectures.ErdosProblems.Erdos865",
+  "theorem": "Erdos865.erdos_865.variants.sos",
+  "reasons": [
+   "erdosproblems.com lists it as proved (Lean)"
+  ]
+ },
+ {
   "module": "FormalConjectures.ErdosProblems.Erdos875",
   "theorem": "Erdos875.erdos_875",
   "reasons": [
@@ -1598,6 +1740,27 @@
   ]
  },
  {
+  "module": "FormalConjectures.ErdosProblems.Erdos895",
+  "theorem": "Erdos895.erdos_895.variants.hindman",
+  "reasons": [
+   "erdosproblems.com lists it as proved (Lean)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos897",
+  "theorem": "Erdos897.erdos_897.variants.parts.i",
+  "reasons": [
+   "erdosproblems.com lists it as disproved (Lean)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos897",
+  "theorem": "Erdos897.erdos_897.variants.parts.ii",
+  "reasons": [
+   "erdosproblems.com lists it as disproved (Lean)"
+  ]
+ },
+ {
   "module": "FormalConjectures.ErdosProblems.Erdos901",
   "theorem": "Erdos901.erdos_901",
   "reasons": [
@@ -1613,6 +1776,20 @@
    "rests on sorry",
    "rests on axioms sorryAx",
    "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos910",
+  "theorem": "Erdos910.erdos_910.parts.i",
+  "reasons": [
+   "erdosproblems.com lists it as disproved"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos910",
+  "theorem": "Erdos910.erdos_910.parts.ii",
+  "reasons": [
+   "erdosproblems.com lists it as disproved"
   ]
  },
  {
@@ -1634,12 +1811,26 @@
   ]
  },
  {
+  "module": "FormalConjectures.ErdosProblems.Erdos94",
+  "theorem": "Erdos94.erdos_94.variants.regular_ngon",
+  "reasons": [
+   "erdosproblems.com lists it as proved (Lean)"
+  ]
+ },
+ {
   "module": "FormalConjectures.ErdosProblems.Erdos959",
   "theorem": "Erdos959.erdos_959",
   "reasons": [
    "rests on sorry",
    "rests on axioms sorryAx",
    "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos96",
+  "theorem": "Erdos96.erdos_96",
+  "reasons": [
+   "erdosproblems.com lists it as disproved"
   ]
  },
  {
@@ -1660,6 +1851,20 @@
   ]
  },
  {
+  "module": "FormalConjectures.ErdosProblems.Erdos967",
+  "theorem": "Erdos967.erdos_967.variants.finite",
+  "reasons": [
+   "erdosproblems.com lists it as disproved (Lean)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos967",
+  "theorem": "Erdos967.erdos_967.variants.two_three_five",
+  "reasons": [
+   "erdosproblems.com lists it as disproved (Lean)"
+  ]
+ },
+ {
   "module": "FormalConjectures.ErdosProblems.Erdos969",
   "theorem": "Erdos969.erdos_969",
   "reasons": [
@@ -1675,6 +1880,13 @@
    "rests on sorry",
    "rests on axioms sorryAx",
    "asks for a value (the answer is left as sorry)"
+  ]
+ },
+ {
+  "module": "FormalConjectures.ErdosProblems.Erdos977",
+  "theorem": "Erdos977.erdos_977.variants.factorial",
+  "reasons": [
+   "erdosproblems.com lists it as proved (Lean)"
   ]
  },
  {
@@ -1993,41 +2205,12 @@
   ]
  },
  {
-  "module": "FormalConjectures.Kourovka.Kourovka1_35c",
-  "theorem": "Kourovka.1.35c.kourovka_1_35c",
-  "reasons": [
-   "theorem name not supported"
-  ]
- },
- {
-  "module": "FormalConjectures.Kourovka.Kourovka1_40",
-  "theorem": "Kourovka.1.40.kourovka_1_40",
-  "reasons": [
-   "theorem name not supported"
-  ]
- },
- {
   "module": "FormalConjectures.Kourovka.Kourovka1_74",
-  "theorem": "Kourovka.1.74.kourovka_1_74",
+  "theorem": "Kourovka.Kourovka1_74.kourovka_1_74",
   "reasons": [
-   "theorem name not supported",
    "rests on sorry",
    "rests on axioms sorryAx",
    "asks for a value (the answer is left as sorry)"
-  ]
- },
- {
-  "module": "FormalConjectures.Kourovka.Kourovka20_51",
-  "theorem": "Kourovka.20.51.kourovka_20_51",
-  "reasons": [
-   "theorem name not supported"
-  ]
- },
- {
-  "module": "FormalConjectures.Kourovka.Kourovka8_8",
-  "theorem": "Kourovka.8.8.kourovka_8_8b",
-  "reasons": [
-   "theorem name not supported"
   ]
  },
  {
@@ -2446,13 +2629,6 @@
   "theorem": "FortuneConjecture.fortune_conjecture",
   "reasons": [
    "rests on private declarations _private.FormalConjectures.Wikipedia.FortuneConjecture.0.FortuneConjecture.exists_one_lt_prime_add._proof_1_2, _private.FormalConjectures.Wikipedia.FortuneConjecture.0.FortuneConjecture.exists_one_lt_prime_add._proof_1_1"
-  ]
- },
- {
-  "module": "FormalConjectures.Wikipedia.Hadamard",
-  "theorem": "Hadamard.HadamardConjecture.variants.167",
-  "reasons": [
-   "theorem name not supported"
   ]
  },
  {

@@ -126,6 +126,18 @@ def main():
         verifier = official[0]["slug"]
         print(f"verifier: {verifier} ({official[0]['name']})", file=sys.stderr)
 
+    # First every request, then the checks together: the verifier runs them side by side.
+    waiting = []  # (entry, pending market id)
+    tagged = set()
+
+    def set_tags(e, problem):
+        if problem in tagged or not e["tags"]:
+            return
+        tagged.add(problem)
+        status, res = call(base, token, "PUT", f"/problems/{problem}/tags", {"tags": e["tags"]})
+        if status != 200:
+            print(f"  tags of {e['theorem']} not set: {status} {json.dumps(res)[:300]}")
+
     for e in entries:
         challenge = {"title": e["title"], "description": description(e),
                      "locator": {"git": {"repoUrl": REPO_URL, "commit": a.commit},
@@ -136,36 +148,34 @@ def main():
         if not a.write:
             print(json.dumps(bodies, indent=1, ensure_ascii=False))
             continue
-        problem, pending = None, []
         for body in bodies:
             status, res = call(base, token, "POST", "/markets", body)
             if status == 201:
-                problem = res["problem"]["id"]
                 print(f"opened {e['theorem']} (due {body['dueAt'][:10]}): {res['url']}")
+                set_tags(e, res["problem"]["id"])
             elif status == 202:
                 print(f"checking {e['theorem']} (due {body['dueAt'][:10]}): {res['url']}")
-                pending.append(res["id"])
+                waiting.append((e, res["id"]))
             else:
                 print(f"refused {e['theorem']} (due {body['dueAt'][:10]}): {status} {json.dumps(res)[:500]}")
-        deadline = time.time() + a.wait
-        while pending and time.time() < deadline:
-            time.sleep(15)
-            for pid in list(pending):
-                _, res = call(base, token, "GET", f"/pending-markets/{pid}")
-                if res and res["status"] == "opened":
-                    _, market = call(base, token, "GET", f"/markets/{res['market']['id']}")
-                    problem = market["problem"]["id"]
-                    print(f"  opened: {res['market']['url']}")
-                    pending.remove(pid)
-                elif res and res["status"] in ("failed", "cancelled"):
-                    print(f"  {res['status']}: {res.get('reason')}: {res.get('message')}")
-                    pending.remove(pid)
-        if pending and a.wait:
-            print(f"  {len(pending)} still checking; set the problem's tags once they open")
-        if problem and e["tags"]:
-            status, res = call(base, token, "PUT", f"/problems/{problem}/tags", {"tags": e["tags"]})
-            if status != 200:
-                print(f"  tags not set: {status} {json.dumps(res)[:300]}")
+
+    deadline = time.time() + a.wait
+    while waiting and time.time() < deadline:
+        time.sleep(20)
+        for e, pid in list(waiting):
+            _, res = call(base, token, "GET", f"/pending-markets/{pid}")
+            if res and res["status"] == "opened":
+                _, market = call(base, token, "GET", f"/markets/{res['market']['id']}")
+                print(f"  opened {e['theorem']}: {res['market']['url']}")
+                set_tags(e, market["problem"]["id"])
+                waiting.remove((e, pid))
+            elif res and res["status"] in ("failed", "cancelled"):
+                print(f"  {res['status']} {e['theorem']}: {res.get('reason')}: {res.get('message')}")
+                waiting.remove((e, pid))
+    if waiting:
+        print(f"{len(waiting)} still checking: " + ", ".join(sorted({e['theorem'] for e, _ in waiting}))
+              + "; run again later to set their tags")
+
 
 if __name__ == "__main__":
     main()
