@@ -139,7 +139,8 @@ def main():
         verifier = official[0]["slug"]
         print(f"verifier: {verifier} ({official[0]['name']})", file=sys.stderr)
 
-    # The platform lets one account have 10 checks waiting or running at once (429 too_many_runs). So: submit while
+    # The platform limits how many checks (429 too_many_runs) and repository copies (429 too_many_snapshots) an account has
+    # waiting or running at once. So: submit while
     # that allows, wait for checks to finish, go on. Safe to run again: markets already pending (or opened from
     # this run's earlier attempt) are found by challenge title and due date, or by locator, and not made twice.
     # A market is told apart by its challenge's module and theorem (the site returns the locator), not by its title:
@@ -220,7 +221,7 @@ def main():
                     print(f"checking {e['theorem']} (due {due[:10]}): {res['url']}")
                     existing.add((key(e), due[:10]))
                     waiting.append((e, res["id"]))
-                elif status == 429 and (res or {}).get("error", {}).get("code") == "too_many_runs":
+                elif status == 429 and (res or {}).get("error", {}).get("code") in ("too_many_runs", "too_many_snapshots"):
                     blocked = True
                     break
                 else:
