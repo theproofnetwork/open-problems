@@ -20,6 +20,7 @@ own account only after deciding so). It is read from the environment, never from
 """
 import argparse
 import json
+import random
 import os
 import subprocess
 import sys
@@ -33,9 +34,10 @@ REPO_URL = "https://github.com/theproofnetwork/open-problems"
 
 
 def call(base, token, method, path, body=None):
-    """One API request; a network failure (DNS, timeout, reset) is retried with a pause, never fatal at once."""
-    last = None
-    for attempt in range(8):
+    """One API request. A network failure (DNS, timeout, reset) is retried with a pause, never fatal at once; so is the
+    account's rate limit (429 rate_limited), after the time the site names."""
+    last, attempt, limited = None, 0, 0
+    while attempt < 8:
         req = urllib.request.Request(f"{base}/api/v1{path}", method=method,
                                      data=None if body is None else json.dumps(body).encode(),
                                      headers={"Authorization": f"Bearer {token}", "Content-Type": "application/json",
@@ -45,12 +47,19 @@ def call(base, token, method, path, body=None):
                 return res.status, json.loads(res.read() or b"null")
         except urllib.error.HTTPError as e:
             try:
-                return e.code, json.loads(e.read() or b"null")
+                payload = json.loads(e.read() or b"null")
             except ValueError:
-                return e.code, None
+                payload = None
+            error = (payload or {}).get("error") or {}
+            if e.code == 429 and error.get("code") == "rate_limited" and limited < 600:
+                limited += 1
+                time.sleep(float((error.get("details") or {}).get("retryAfterSeconds") or 1) + random.random())
+                continue
+            return e.code, payload
         except (urllib.error.URLError, OSError) as e:  # includes timeouts and name-resolution failures
             last = e
             time.sleep(min(60, 5 * 2 ** attempt))
+            attempt += 1
     raise SystemExit(f"{method} {path}: the network failed 8 times in a row ({last}); run again, it picks up where it was")
 
 
