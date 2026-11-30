@@ -25,7 +25,8 @@
   "SquarePeg.square_peg_conjecture": "InscribedSquare.inscribed_square_problem",
   "TenChallenges.challenge_09": "UnionClosed.union_closed",
   "ZetaNine.irrational_zeta_nine": "RiemannZetaValues.irrational_nine",
-  "odd_perfect_number_conjecture": "PerfectNumbers.odd_perfect_number_conjecture"
+  "odd_perfect_number_conjecture": "PerfectNumbers.odd_perfect_number_conjecture",
+  "PvsNP.P_ne_NP": "ComplexityTheory.P_ne_NP"
  },
  "possible": {
   "BSD.birch_swinnerton_dyer": {

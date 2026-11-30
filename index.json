@@ -59724,46 +59724,6 @@
    }
   },
   {
-   "module": "Prove2Me.Theorems.Thm_PvsNP_P_ne_NP",
-   "theorem": "PvsNP.P_ne_NP",
-   "title": "P ≠ NP",
-   "file": "Prove2Me/Theorems/Thm_PvsNP_P_ne_NP.lean",
-   "line": 10,
-   "endLine": 10,
-   "statement": "theorem P_ne_NP : P ≠ NP := by sorry",
-   "docstring": "Cook's **Problem Statement** (p. 2) reads: *Does $\\mathbf{P} = \\mathbf{NP}$?* This theorem asserts the negative answer,\n$$\\mathbf{P} \\neq \\mathbf{NP}:$$\nthe class of languages over $\\{0,1\\}$ that are decided by some multi-stack machine within a polynomial number of steps is not the same as the class of languages that have a polynomial-time checking relation with polynomially bounded certificates. Since $\\mathbf{P} \\subseteq \\mathbf{NP}$ (Cook, p. 2; a milestone of this mission), the statement is equivalent to the existence of a language $L$ with a polynomial-time checking relation $R$ and an exponent $k$ such that $w \\in L \\iff \\exists y\\,(|y| \\le |w|^k \\wedge R(w,y))$ for all $w$, but with no polynomial-time decision procedure.\n\nCook (p. 7): \"Most complexity theorists believe that $\\mathbf{P} \\neq \\mathbf{NP}$.\" The Millennium Prize is offered for a proof of either answer; this theorem is the conjectured one. It is open: a proof would settle the Millennium Prize Problem and, by Cook's Proposition 1(c), show that none of the $\\mathbf{NP}$-complete problems (Satisfiability, 3-SAT, Karp's 21 problems, and the hundreds catalogued since) has a polynomial-time algorithm. Its role in the mission is to fix in Lean the exact statement the prize asks about, so that the classical partial results (the milestones) are formalized against the same definitions.\n\n**Formalization Note** `P` and `NP` are the sets of languages `PvsNP.P`, `PvsNP.NP : Set (Language Bool)` of the definition bundle, defined via Mathlib's `Turing.TM2ComputableInPolyTime` over the multi-stack machine model, which is polynomially equivalent to Turing machines. The statement is the inequality of these two sets. If $\\mathbf{P} = \\mathbf{NP}$ is in fact true, this theorem is false; its negation is not an item of the mission.",
-   "moduleDoc": "",
-   "subjects": [],
-   "question": null,
-   "constructive": true,
-   "tags": [
-    "prove2me",
-    "complexity theory",
-    "pure mathematics",
-    "theoretical computer science",
-    "millennium prize",
-    "np completeness",
-    "p vs np",
-    "polynomial time",
-    "satisfiability",
-    "turing machines"
-   ],
-   "license": "Apache-2.0",
-   "source": {
-    "name": "prove2me",
-    "id": "e5057ff7-f9b2-4abc-a48d-e64d71a0bfc7",
-    "url": "https://prove2.me/theorems/e5057ff7-f9b2-4abc-a48d-e64d71a0bfc7",
-    "mathlibRev": "0df444a360eaa60ab8c11dca51a86af692955474",
-    "origin": "S. Cook, The P versus NP problem, Clay Mathematics Institute Millennium Prize Problem description (2000), https://www.claymath.org/wp-content/uploads/2022/06/pvsnp.pdf, p. 2, 'Problem Statement. Does P = NP?', with the definitions of P and NP on the same page; p. 7, Section 3, 'Most complexity theorists believe that P ≠ NP'",
-    "openLemmas": [
-     "PvsNP.RecordedQuasiClockRay.cofinal_diagonalization"
-    ],
-    "openLemmasTotal": 1,
-    "openLemmasAt": "2026-11-30",
-    "mission": "https://prove2.me/missions/2961110f-d56a-4c92-892e-56ffd4ebaed5"
-   }
-  },
-  {
    "module": "Prove2Me.Theorems.Thm_RamseyValues_ramsey_five_five",
    "theorem": "RamseyValues.ramsey_five_five",
    "title": "The value of $R(5,5)$",

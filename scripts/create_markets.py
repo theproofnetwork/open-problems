@@ -101,6 +101,7 @@ def main():
     ap.add_argument("--write", action="store_true", help="really create the markets")
     ap.add_argument("--wait", type=int, default=0, help="seconds to wait for each checked challenge to open")
     ap.add_argument("--limit", type=int, default=20, help="at most this many markets per run (default 20)")
+    ap.add_argument("--shard", help="I/N: only every Nth selected problem, from the Ith (0-based): run N copies side by side")
     ap.add_argument("select", nargs="+")
     a = ap.parse_args()
     base = a.base.rstrip("/")
@@ -120,6 +121,9 @@ def main():
             sys.exit(f"{w} is in more than one module ({', '.join(sorted(modules))}): name the module instead")
     if not entries:
         sys.exit("no entry matches")
+    if a.shard:
+        i, n = (int(x) for x in a.shard.split("/"))
+        entries = entries[i::n]
     if len(entries) > a.limit:
         sys.exit(f"{len(entries)} entries match, more than --limit {a.limit}")
     token = os.environ.get("QEDMARKET_TOKEN", "")
