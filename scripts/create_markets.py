@@ -98,6 +98,10 @@ def main():
         sys.exit(f"the checkout is at {head or '?'}{' with changes to index.json' if dirty else ''}, not {a.commit}: "
                  "check out that commit so the index matches it")
     entries = select(json.loads((ROOT / "index.json").read_text())["entries"], a.select)
+    for w in a.select:
+        modules = {e["module"] for e in entries if e["theorem"] == w}
+        if len(modules) > 1:
+            sys.exit(f"{w} is in more than one module ({', '.join(sorted(modules))}): name the module instead")
     if not entries:
         sys.exit("no entry matches")
     if len(entries) > a.limit:

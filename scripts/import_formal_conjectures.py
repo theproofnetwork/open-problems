@@ -12,7 +12,8 @@ What it copies, from the checkout's current commit:
   that the verifier compiles it once into a shared archive, not again for every challenge. After changing it, commit
   and push it there, and point `rev` in this repository's lakefile.toml (and lake-manifest.json) at that commit.
 
-Module names are made plain dotted identifiers, as the official verifier and the platform take them
+Module names, and name parts written with `«»` in the statements, are made plain dotted identifiers, as the official
+verifier and the platform take them
 (`[A-Za-z_][A-Za-z0-9_]*` per segment): `ErdosProblems/61.lean` becomes `ErdosProblems/Erdos61.lean`,
 `Arxiv/2610.08796/` becomes `Arxiv/arXiv_2610_08796/`. Imports are rewritten to match; nothing else in a file
 changes, except for the patches (`patches/formal-conjectures/` here, `patches/` in the support repository), applied
@@ -35,6 +36,11 @@ LIBS = ("FormalConjectures", "FormalConjecturesUtil", "FormalConjecturesForMathl
 PREFIX = {"ErdosProblems": "Erdos", "GreensOpenProblems": "Green", "OEIS": "A", "Arxiv": "arXiv_",
           "HilbertProblems": "Hilbert", "Kourovka": "Kourovka", "Mathoverflow": "MO", "LittProblems": "Litt",
           "OpenQuantumProblems": "OQP", "OptimizationConstants": "C", "WrittenOnTheWallII": "WOWII"}
+# A dotted name with at least one «…» segment (`Arxiv.«0805.3777».conjecture`, `FormalConjectures.OEIS.«111291»`).
+SEG = r"(?:[A-Za-z_][A-Za-z0-9_'!?]*|«[^»\n]+»)"
+QUOTED = re.compile(rf"(?<![\w.»]){SEG}(?:\.{SEG})*")
+# The prefix for a namespace segment that starts with a digit, by the segment before it.
+NS_PREFIX = {"Arxiv": "arXiv_", "Kourovka": "Kourovka", "variants": "v"}
 IMPORT = re.compile(r"^((?:(?:public|private|meta)\s+)*import\s+)(\S+)(.*)$")
 OPEN = re.compile(r"@\[[^\]]*category\s+research\s+open")
 IDENT = re.compile(r"^[A-Za-z_][A-Za-z0-9_]*$")
@@ -67,6 +73,30 @@ def plain(segs):
                 s = PREFIX.get(folder, "P") + s
         out.append(s)
     return out
+
+
+def unquote(text, modules):
+    """Names with «…» segments as plain identifiers, which the verifier and the platform take: a module reference
+    as the module is now called, any other name segment by segment (`Arxiv.«0805.3777»` → `Arxiv.arXiv_0805_3777`).
+    Segments with other characters (a notation's name such as `«term_≤_»`) are left alone."""
+    def fix(m):
+        name = m.group(0)
+        if "«" not in name:
+            return name
+        segs = segments(name)
+        if any(not IDENT.match(s) and not re.fullmatch(r"[A-Za-z0-9.]+", s) for s in segs):
+            return name
+        if tuple(segs) in modules:
+            return ".".join(modules[tuple(segs)])
+        out = []
+        for i, s in enumerate(segs):
+            if not IDENT.match(s):
+                s = re.sub(r"[^A-Za-z0-9_]", "_", s)
+                if s[0].isdigit():
+                    s = NS_PREFIX.get(segs[i - 1] if i else "", "P") + s
+            out.append(s)
+        return ".".join(out)
+    return QUOTED.sub(fix, text)
 
 
 def module_of(path):
@@ -146,6 +176,8 @@ def main(argv):
         out = home(m) / Path(*new[m]).with_suffix(".lean")
         out.parent.mkdir(parents=True, exist_ok=True)
         body = "\n".join(rewrite(line) for line in text[m].split("\n"))
+        if home(m) == ROOT:
+            body = unquote(body, new)
         out.write_text(body)
         (record if home(m) == ROOT else lib_record)[".".join(new[m])] = str(files[m])
     # The fixes that port the files to this Mathlib, made by hand: `git diff > patches/…` after a fix.

@@ -1,0 +1,60 @@
+{
+ "comment": "Prove2Me missions that state a problem formal-conjectures already has. `same`: left out of Prove2Me/ (the formal-conjectures statement stays). `possible`: kept, marked in index.json as a possible duplicate for review. Keys are Prove2Me theorem names; values formal-conjectures theorem names.",
+ "same": {
+  "AndricaConjecture.andrica_conjecture": "Andrica.andrica_conjecture",
+  "Brocard.brocard_conjecture": "Brocard.brocard_conjecture",
+  "CarmichaelConjecture.carmichael_conjecture": "CarmichaelTotient.charmichaelTotient",
+  "CollatzMission.collatz_conjecture": "CollatzConjecture.collatz_conjecture",
+  "Dubner.conjecture_4a": "DubnerConjecture.dubner_conjecture",
+  "Erdos1210.erdos_1210": "Erdos1210.erdos_1210",
+  "Erdos52.erdos_52": "Erdos52.erdos_52",
+  "Erdos624.erdos_624": "Erdos624.erdos_624",
+  "Erdos68.erdos_68": "Erdos68.erdos_68",
+  "Erdos81.root_problem": "Erdos81.erdos_81",
+  "Gilbreath.gilbreath_conjecture": "Gilbreath.gilbreath_conjecture",
+  "HardyLittlewood.first_hardy_littlewood": "HardyLittlewood.first_hardy_littlewood_conjecture",
+  "InvariantSubspaceProblem.invariant_subspace_problem": "InvariantSubspaceProblem.Invariant_subspace_problem",
+  "InverseGalois.inverse_galois_problem": "InverseGalois.inverse_galois_problem",
+  "LehmerTotient.lehmer_totient": "LehmerTotient.lehmer_totient",
+  "LonelyRunnerConjecture.lonely_runner_conjecture": "LonelyRunnerConjecture.lonely_runner_conjecture",
+  "NavierStokes.existence_and_smoothness_R3": "NavierStokes.navier_stokes_existence_and_smoothness_R3",
+  "OpenProblems.QEDE155.claim": "Irrational.irrational_eulerMascheroniConstant",
+  "OppermannConjecture.oppermann": "Oppermann.oppermann_conjecture.parts.i",
+  "Schanuel.schanuel_conjecture": "Schanuel.schanuel_conjecture",
+  "SmaleMeanValue.smale_mean_value_conjecture": "MeanValueProblem.mean_value_problem",
+  "SquarePeg.square_peg_conjecture": "InscribedSquare.inscribed_square_problem",
+  "TenChallenges.challenge_09": "UnionClosed.union_closed",
+  "ZetaNine.irrational_zeta_nine": "RiemannZetaValues.irrational_nine",
+  "odd_perfect_number_conjecture": "PerfectNumbers.odd_perfect_number_conjecture"
+ },
+ "possible": {
+  "BSD.birch_swinnerton_dyer": {
+   "of": "WeierstrassCurve.Affine.Rat.weakBSD",
+   "note": "formal-conjectures states the weak form"
+  },
+  "Erdos287.max_gap_ge_three": {
+   "of": "Erdos287.erdos_287.variants.prime_conjecture",
+   "note": "formal-conjectures has only a variant of Erdős 287 open"
+  },
+  "Esgk.general_position_distinct_distances_superlinear": {
+   "of": "Erdos98.erdos_98",
+   "note": "both about planar distinct distances (Erdős 98)"
+  },
+  "EulerMascheroni.gamma_transcendental": {
+   "of": "Irrational.irrational_eulerMascheroniConstant",
+   "note": "this one asks for transcendence too"
+  },
+  "RamseyValues.ramsey_five_five": {
+   "of": "Erdos1029.erdos_1029",
+   "note": "Ramsey numbers; R(5,5) as a value is excluded there"
+  },
+  "SchinzelHypothesisH.hypothesis_H": {
+   "of": "Erdos542.erdos_542.variants.only_two",
+   "note": "formal-conjectures has Schinzel variants of Erdős problems"
+  },
+  "TenChallenges.challenge_05": {
+   "of": "Erdos61.erdos_61",
+   "note": "Erdős–Hajnal for paths, a special case"
+  }
+ }
+}

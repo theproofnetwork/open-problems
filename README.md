@@ -27,7 +27,7 @@ verifier then compiles it once into a shared archive, as it does Mathlib, and a 
 
 formal-conjectures follows Mathlib's monthly releases, so its files are ported. The importer only renames modules and
 rewrites imports: `ErdosProblems/61.lean` becomes `ErdosProblems/Erdos61.lean`, because the verifier and the platform
-take dotted ASCII identifiers as module names. Theorem names and statements are unchanged. A file that doesn't compile
+take dotted ASCII identifiers as module names. For the same reason a name part written with `«»` gets the same treatment: `Arxiv.«0805.3777».conjecture` becomes `Arxiv.arXiv_0805_3777.conjecture`, and a docstring's reference to a module names it as it is now called. Statements are otherwise unchanged. A file that doesn't compile
 on this Mathlib is left out, together with every file that imports it (`dropped` in `upstream.json`).
 
 ## What is in the index
@@ -45,7 +45,7 @@ verifier can take as a challenge and that a proof could ever settle:
 - it has no formal proof recorded upstream;
 - it isn't a question for a value (a `<theorem>.answer` left as `sorry`, which no proof can fill).
 
-Everything else is in [`excluded.json`](excluded.json), with the reasons. An entry with `"question": "yes_no"` is one of
+Everything else is in [`excluded.json`](excluded.json), with the reasons. A Prove2Me mission that states a problem formal-conjectures already has is left out, so each problem is here once ([`Prove2Me/duplicates.json`](Prove2Me/duplicates.json), kept by hand); where the two statements may differ, the Prove2Me entry stays and its index entry names the other one under `possibleDuplicateOf`. An entry with `"question": "yes_no"` is one of
 the two answers to a yes-or-no question and may be false; then no proof exists and its market resolves NO.
 `"constructive": true` means the statement doesn't rest on `Classical.choice`.
 

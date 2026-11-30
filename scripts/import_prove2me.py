@@ -6,7 +6,8 @@
 "Open" on Prove2Me only means "not proved there yet", and almost all of its ~60,000 open theorems are lemmas of
 formalization projects. So this takes the main theorem of every mission of type `OpenProblem` whose main theorem is
 still open, in the default environment, public and not deprecated, and skips those whose source is formal-conjectures
-(already in FormalConjectures/).
+(already in FormalConjectures/) and those `Prove2Me/duplicates.json` lists as the same problem as a formal-conjectures
+statement.
 
 Each theorem becomes `Prove2Me/Theorems/Thm_<slug>.lean`: its `preamble` and `formal_statement` verbatim, with the
 platform's imports `Definitions.Def_<slug>` and `Theorems.Thm_<slug>` rewritten to this folder, and the definitions
@@ -66,6 +67,8 @@ def main(argv):
     env = next(e for e in client.get("/environments")["environments"] if e["is_default"])
     missions = client.pages("/missions", "missions", CACHE / "missions", limit=100)
 
+    # Problems formal-conjectures states already (Prove2Me/duplicates.json, kept by hand): its statement is reviewed.
+    same = json.loads((OUT / "duplicates.json").read_text())["same"]
     wanted, skipped = {}, []
     for m in missions:
         main_ = m.get("main_theorem") or {}
@@ -76,6 +79,7 @@ def main(argv):
         why = ("not public" if t.get("visibility") != "public" else
                "another environment" if t.get("mathlib_rev") != env["mathlib_rev"] else
                "from formal-conjectures" if "formal-conjectures" in (t.get("source") or "") else
+               f"the same problem as formal-conjectures' {same[t['theorem_name']]}" if t["theorem_name"] in same else
                "dropped" if t["theorem_name"] in drop else None)
         if why:
             skipped.append({"theorem": t["theorem_name"], "mission": m["name"], "reason": why})

@@ -46,13 +46,25 @@ def tag(text):
     return re.sub(r" +", " ", t).strip()[:40].strip()
 
 
+def plain_title(text):
+    """A heading as plain text: Markdown emphasis, code and links dropped, `--` as a dash. Math in `$…$` stays."""
+    text = re.sub(r"\[([^\]]*)\]\([^)]*\)", r"\1", text)  # [text](url)
+    text = re.sub(r"`([^`]*)`", r"\1", text)
+    text = re.sub(r"(\*\*|__|\*|(?<![\w$])_)(?=\S)(.+?)(?<=\S)\1(?![\w$])", r"\2", text)
+    return re.sub(r"\s+", " ", re.sub(r"\s+--\s+", " – ", text)).strip()
+
+
 def title_of(module_doc, theorem, siblings):
-    """The module docstring's first heading, with the variant when the module has several open theorems."""
+    """The module docstring's first heading. When the module has several open theorems, a variant
+    (`….variants.<name>`) gets "(variant <name>)" and any other theorem but the main one its last name part;
+    the main one, without `variants` in its name, keeps the plain title."""
     m = re.search(r"^#\s+(.+)$", module_doc or "", re.M)
-    base = m.group(1).strip() if m else theorem.split(".")[0]
-    base = re.sub(r"\s+--\s+", " – ", base)
-    if siblings > 1:
-        base += f" ({theorem.split('.', 1)[-1] if '.' in theorem else theorem})"
+    base = plain_title(m.group(1)) if m else theorem.split(".")[0]
+    parts = theorem.split(".")
+    if "variants" in parts:
+        base += f" (variant {'.'.join(parts[parts.index('variants') + 1:])})"
+    elif siblings.get("main", 0) > 1:
+        base += f" ({parts[-1]})"
     return base[:300]
 
 
@@ -79,6 +91,8 @@ def main():
     upstream = json.loads((ROOT / "upstream.json").read_text())
     p2m_path = ROOT / "Prove2Me/upstream.json"
     p2m = json.loads(p2m_path.read_text()) if p2m_path.exists() else {"theorems": {}}
+    dup_path = ROOT / "Prove2Me/duplicates.json"
+    possible = json.loads(dup_path.read_text())["possible"] if dup_path.exists() else {}
     # One run per library: their declarations needn't have distinct names across libraries.
     raw = {"theorems": [], "moduleDocs": {}}
     (ROOT / ".lake").mkdir(exist_ok=True)
@@ -94,10 +108,10 @@ def main():
         raw["theorems"] += part["theorems"]
         raw["moduleDocs"].update(part["moduleDocs"])
     ams = ams_names()
-    per_module = {}
+    per_module = {}  # module → how many theorems of it are in the index without `variants` in their name
     for row in raw["theorems"]:
-        if not reasons(row):
-            per_module[row["module"]] = per_module.get(row["module"], 0) + 1
+        if not reasons(row) and "variants" not in row["theorem"].split("."):
+            per_module.setdefault(row["module"], {"main": 0})["main"] += 1
 
     entries, excluded = [], []
     for row in sorted(raw["theorems"], key=lambda r: (r["module"], r["line"] or 0)):
@@ -116,6 +130,7 @@ def main():
             tags = ["prove2me"] + [tag(t) for t in info.get("fields") or []] + [tag(t) for t in info.get("tags") or []]
             title = info["title"][:300]
             row["docstring"] = row["docstring"] or info.get("statement")
+            dup = possible.get(row["theorem"])
         else:
             path = upstream["modules"][row["module"]]
             folder = path.split("/")[1]
@@ -125,7 +140,8 @@ def main():
             license_ = ("CC-BY-SA-4.0" if folder in SHARE_ALIKE else
                         "arXiv paper's licence (see the file)" if folder == "Arxiv" else "CC-BY-4.0")
             tags = [t for t in [SOURCE_TAG.get(folder, tag(folder))] if t]
-            title = title_of(raw["moduleDocs"].get(row["module"]), row["theorem"], per_module[row["module"]])
+            dup = None
+            title = title_of(raw["moduleDocs"].get(row["module"]), row["theorem"], per_module.get(row["module"], {}))
         tags += [tag(ams[s]) for s in row["subjects"] if s in ams]
         if row["question"] == "yes_no":
             tags.append("yes no question")
@@ -136,6 +152,7 @@ def main():
             "statement": statement, "docstring": row["docstring"], "moduleDoc": raw["moduleDocs"].get(row["module"]),
             "subjects": row["subjects"], "question": row["question"], "constructive": not row["classical"],
             "tags": tags, "license": license_, "source": source,
+            **({"possibleDuplicateOf": {"theorem": dup["of"], "note": dup["note"]}} if dup else {}),
         })
     (ROOT / "index.json").write_text(json.dumps({
         "repository": REPO,
