@@ -70,6 +70,9 @@ collateral. The verifier checks a new challenge before its market opens (`--wait
 problem's tags). On the website, the Create tab takes the same values: this repository, a full commit, the module and
 the theorem.
 
+To open every problem on a site, see [docs/SEEDING.md](docs/SEEDING.md) for what the site needs first (official
+account, funds, queue limits, node limits within the cloud quota).
+
 ## Proving one
 
 A submission is a Lake package of your own, on the same Lean, that requires this repository at the challenge's commit.
