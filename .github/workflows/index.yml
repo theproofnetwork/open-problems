@@ -17,6 +17,7 @@ on:
       - "lake-manifest.json"
       - "lean-toolchain"
       - "scripts/**"
+      - "metadata/**"
   workflow_dispatch:
 
 concurrency:
@@ -59,4 +60,12 @@ jobs:
           git config user.email "41898900+github-actions[bot]@users.noreply.github.com"
           git add index.json excluded.json
           git commit -m "index.json from ${GITHUB_SHA::7}"
-          git push
+          # main may have moved while this ran. If statements or scripts changed, a newer run makes the index from
+          # them: leave it to that one. Otherwise put this commit on top and push.
+          git fetch origin main
+          if ! git diff --quiet "$GITHUB_SHA" origin/main -- FormalConjectures Prove2Me lakefile.toml lake-manifest.json lean-toolchain scripts metadata; then
+            echo "main has newer statements or scripts; the run for them writes the index"
+            exit 0
+          fi
+          git rebase origin/main
+          git push origin HEAD:main
