@@ -174,7 +174,10 @@ def main():
             waiting.append((e, row["id"]))
         elif row.get("market"):
             _, market = call(base, token, "GET", f"/markets/{row['market']['id']}")
-            set_tags(e, market["problem"]["id"])
+            if market and market.get("problem"):
+                set_tags(e, market["problem"]["id"])
+            else:
+                print(f"  tags of {e['theorem']} not set: no problem in the market {row['market']['id']}")
 
     if a.write:
         # Markets on the site already (by module, theorem and due date): not made twice, however long ago.
@@ -240,7 +243,10 @@ def main():
             if res and res["status"] == "opened":
                 _, market = call(base, token, "GET", f"/markets/{res['market']['id']}")
                 print(f"  opened {e['theorem']}: {res['market']['url']}")
-                set_tags(e, market["problem"]["id"])
+                if market and market.get("problem"):
+                    set_tags(e, market["problem"]["id"])
+                else:
+                    print(f"  tags of {e['theorem']} not set: no problem in the market {res['market']['id']}")
                 waiting.remove((e, pid))
             elif res and res["status"] in ("failed", "cancelled"):
                 print(f"  {res['status']} {e['theorem']}: {res.get('reason')}: {res.get('message')}")
