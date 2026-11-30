@@ -3,7 +3,7 @@
 
     QEDMARKET_TOKEN=px_live_… python3 -I scripts/create_markets.py \
         --base https://staging.qedmarket.com --commit <full sha of this repository> --due 2026-12-27 --due 2027-06-30 \
-        [--verifier SLUG] [--write] [--wait 900] (THEOREM | MODULE | tag:TAG) …
+        [--verifier SLUG] [--write] [--wait 900] (THEOREM | MODULE | tag:TAG | all) …
 
 - Selects the entries whose theorem or module is named, or that have the tag (`tag:erdos problems`).
 - Without `--write` it only prints what it would send. With it, for each entry it posts `POST /api/v1/markets` with a
@@ -80,6 +80,8 @@ def description(e):
 
 
 def select(entries, wanted):
+    if wanted == ["all"]:
+        return list(entries)
     out = []
     for e in entries:
         for w in wanted:
@@ -163,6 +165,18 @@ def main():
             set_tags(e, market["problem"]["id"])
 
     if a.write:
+        # Markets on the site already (by problem title and due date): not made twice, however long ago.
+        cursor, seen = None, 0
+        while True:
+            _, page = call(base, token, "GET", "/markets?status=all&limit=200" + (f"&cursor={cursor}" if cursor else ""))
+            for m in (page or {}).get("items", []):
+                seen += 1
+                if m["problem"]["title"] in entry_of:
+                    existing.add((m["problem"]["title"], m["dueAt"][:10]))
+            cursor = (page or {}).get("nextCursor")
+            if not cursor or not (page or {}).get("items"):
+                break
+        print(f"{seen} markets on the site; {len(existing)} of them are for the selected problems")
         _, mine = call(base, token, "GET", "/me/pending-markets")
         for row in (mine or {}).get("items", []):
             adopt(row)
