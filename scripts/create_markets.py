@@ -53,8 +53,7 @@ def description(e):
     if e.get("docstring"):
         parts.append(e["docstring"].strip())
     if e.get("question") == "yes_no":
-        parts.append("The source asks this as a yes-or-no question; the statement is one of the two answers, and "
-                     "it may be false. A market on it never resolves YES if it is.")
+        parts.append("The source asks this as a yes-or-no question; so the statement may as well be false.")
     if src["name"] == "formal-conjectures":
         parts.append(f"Statement from [google-deepmind/formal-conjectures]({src['url']}) at commit "
                      f"`{src['commit'][:12]}`, licensed {e['license']}; ported to Lean v4.34.0-rc2 / Mathlib 85e3a25 "
@@ -62,7 +61,6 @@ def description(e):
     else:
         parts.append(f"Statement from [Prove2Me]({src['url']}) (theorem `{src['id']}`), licensed {e['license']}; "
                      f"copied into [open-problems]({REPO_URL}).")
-    parts.append("Whether the Lean statement says what the title says is for traders to judge: read it before trading.")
     return "\n\n".join(parts)[:20_000]
 
 
