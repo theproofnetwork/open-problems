@@ -125,7 +125,10 @@ def main():
         if row["module"].startswith("Prove2Me."):
             info = p2m["theorems"][row["theorem"]]
             source = {"name": "prove2me", "id": info["theorem_id"], "url": info["url"],
-                      "mathlibRev": info.get("mathlib_rev"), "origin": info.get("source")}
+                      "mathlibRev": info.get("mathlib_rev"), "origin": info.get("source"),
+                      **({"openLemmas": info["openLemmas"], "openLemmasTotal": info["openLemmasTotal"],
+                          "openLemmasAt": info["openLemmasAt"], "mission": info["mission_url"]}
+                         if info.get("openLemmas") else {})}
             license_ = "Apache-2.0"
             tags = ["prove2me"] + [tag(t) for t in info.get("fields") or []] + [tag(t) for t in info.get("tags") or []]
             title = info["title"][:300]

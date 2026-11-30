@@ -39,6 +39,20 @@ ANY_IMPORT = re.compile(r"^\s*(?:(?:public|private|meta)\s+)*import\s+\S+\s*$")
 IMPORT = re.compile(r"^(\s*(?:(?:public|private|meta)\s+)*import\s+)(Definitions|Theorems)\.(Def|Thm)_(\S+)(.*)$")
 
 
+# Paragraphs of a statement written for Prove2Me's agents, not for readers: where to work on the mission graph.
+AGENT_TEXT = re.compile(r"\*\*Status on the graph|Open leaves beneath|GET /|open-leaves`|Work there\.|submitting a direct proof")
+
+
+def for_readers(text):
+    """A statement without the paragraphs that instruct Prove2Me's agents, and without a `---` rule left before them."""
+    if not text:
+        return text
+    paras = [p for p in re.split(r"\n\s*\n", text) if not AGENT_TEXT.search(p)]
+    while paras and paras[-1].strip() == "---":
+        paras.pop()
+    return "\n\n".join(paras).strip()
+
+
 def slug(name):
     """Prove2Me's module slug: the name with `.` replaced by `_`."""
     return name.replace(".", "_")
@@ -171,10 +185,15 @@ def main(argv):
         if module is None:
             skipped.append({"theorem": name, "mission": m["name"], "reason": "imports something not found"})
             continue
+        # What it is proved from on Prove2Me: its open leaves, when they are other theorems than itself.
+        leaves = cached(client, "leaves-" + t["theorem_id"], f"/theorems/{t['theorem_id']}/open-leaves", limit=100)
+        lemmas = [x["theorem_name"] for x in leaves.get("open_leaves", []) if x["theorem_id"] != t["theorem_id"]]
         record[name] = {
             "module": module, "theorem_id": t["theorem_id"], "url": f"{SITE}/theorems/{t['theorem_id']}",
             "title": m["name"], "mission_id": m["id"], "mission_url": f"{SITE}/missions/{m['id']}",
-            "statement": t.get("natural_language_statement"), "source": t.get("source"), "tags": t.get("tags") or [],
+            "statement": for_readers(t.get("natural_language_statement")),
+            "openLemmas": lemmas, "openLemmasTotal": leaves.get("total", 0) if lemmas else 0,
+            "openLemmasAt": time.strftime("%Y-%m-%d", time.gmtime()), "source": t.get("source"), "tags": t.get("tags") or [],
             "fields": [f["name"] for f in m.get("fields") or []], "mathlib_rev": t.get("mathlib_rev"),
         }
     # Fixes that port files to this repository's Mathlib, made by hand (`git diff > patches/prove2me/…`).
