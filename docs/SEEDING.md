@@ -64,3 +64,10 @@ or a tag needs none of the big-run items (nodes, funds), only the account, the v
 
 The same list, on qedmarket.com: check each item there first, give the official account its play money and wallet
 credit, and open one problem before the rest to see that the verifier's archives match (`--limit 1`).
+
+### Without the site's nodes
+
+The nodes' check can be replaced by an export made on a trusted machine and registered directly, which is what was done
+for qedmarket.com's 1,985 problems (#170): about 85 GB of exports uploaded to R2, rows written to the database, and no
+job run. The procedure and its scripts are in [seeding/local-import](../seeding/local-import/README.md). It is a direct
+write with an operator's credentials, so the recorded check says so; the kernel checks of the verifier were not run.
